@@ -20,3 +20,8 @@
 - Vergleich nach je 25 Minuten auf 1 Kern (messwerte/stufeB.txt): PPO mit allwissendem Bewerter (lam 0,5) ist am staerksten. Es schlaegt dmc2k um 3,1 ± 0,2; dmc8k schlaegt dmc2k um 1,8 ± 0,2.
 - Messlatte festgelegt auf rechner:100:200:16. Mehr Verteilungen helfen mehr als mehr Durchspielungen.
 - GitHub ist nicht verbunden: 4 Schueler laufen vorerst auf diesem Rechner, bei null gestartet, je 1 Kern (schueler.txt). Nur eigene alte Staende als Zusatzgegner, damit die Schueler unabhaengig bleiben.
+
+**1.1.2027, Stufe C**
+- GitHub verbunden. Programm auf main, Netze alle 25 Minuten auf den Zweigen sicherung-NAME (je ein ueberschriebener Commit, damit das Repository klein bleibt). Ohne Adam-Zwischenwerte, die bauen sich nach einem Verlust neu auf.
+- Untersessions u1 bis u4 gestartet (16:07 Schweizer Zeit), je ein Schueler auf 4 Kernen, verschiedene Netzgroessen (steuerung/). Anhalten mit Datei steuerung/STOPP auf main.
+- Session-Nummern: u1 session_014PDoy5wXmF3gL1bHe28Fxe, u2 session_014PDoy6hKn3rrN99ztgJBLZ, u3 session_014PDoy3poeqsV37z14gpvyb, u4 session_014PDoy6VtgqdXcCf12No9GE

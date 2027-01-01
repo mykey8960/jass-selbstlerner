@@ -1,0 +1,9 @@
+-4.85 ± 1.21  (N=533 Verteilungen x2, 330.1s)  A=laeufe/ppo50/halb.bin  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 48/43/50/49/2/19/322
+-0.10 ± 1.20  (N=529 Verteilungen x2, 330.3s)  A=laeufe/dmc8k/stand.bin  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 45/40/45/51/8/29/311
++0.61 ± 1.24  (N=538 Verteilungen x2, 330.3s)  A=laeufe/ppo50/stand.bin  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 46/45/46/54/2/24/321
+-29.47 ± 1.36  (N=500 Verteilungen x2, 330.4s)  A=laeufe/dmc90k/stand.bin  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 50/51/41/65/11/46/236
+dmc90k/stand 90112
+ppo50/halb 344064
+ppo50/stand 831488
+dmc8k/stand 3096576
++83.77 ± 2.84  (N=184 Verteilungen x2, 60.1s)  A=rechner:100:200:16  B=random  Ansagen A S/H/K/E/Ob/Un/Schieb 16/22/26/27/8/18/67

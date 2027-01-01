@@ -27,3 +27,5 @@
 - Session-Nummern: u1 session_014PDoy5wXmF3gL1bHe28Fxe, u2 session_014PDoy6hKn3rrN99ztgJBLZ, u3 session_014PDoy3poeqsV37z14gpvyb, u4 session_014PDoy6VtgqdXcCf12No9GE
 - Etappe 1 (90 min, 4 Schueler je 1 Kern): s1 bis s4 schlagen ppo50 um 3,3 bis 4,4 ± 0,2. Gegen die Messlatte +0,5 bis +2,6 ± 1,1, im Schnitt +1,7. s2 (groesseres Netz) gestoppt, der vierte Kern wird zum Messen gebraucht.
 - Vorausdenken ("such:NETZ:W"): W Verteilungen passend zum bisherigen Spiel, Kandidaten mit dem eigenen Netz zu Ende spielen. Erster Test W=40: +8,3 ± 2,1 gegen dasselbe Netz. Wird mit neuen Karten wiederholt.
+- Vorausdenken bestaetigt (neue Karten, s1 nach Etappe 1): W=40 +4,0 ± 0,9, W=100 +7,3 ± 1,1 gegen dasselbe Netz ohne Vorausdenken. Der erste Wert (+8,3) war zu hoch. Gegen die Messlatte mit W=40 kein messbarer Vorsprung: +0,4 ± 1,3.
+- Gewinne sind nicht uebertragbar: wer A schlaegt, der B schlaegt, schlaegt B nicht um die Summe. Darum immer gegen mehrere Gegner messen.

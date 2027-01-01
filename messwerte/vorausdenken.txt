@@ -1,0 +1,3 @@
++4.00 ± 0.87  (N=561 Verteilungen x2, 300.2s)  A=such:laeufe/s1_e1.bin:40  B=laeufe/s1_e1.bin  
++7.29 ± 1.10  (N=307 Verteilungen x2, 400.5s)  A=such:laeufe/s1_e1.bin:100  B=laeufe/s1_e1.bin  
++0.35 ± 1.25  (N=510 Verteilungen x2, 500.9s)  A=such:laeufe/s1_e1.bin:40  B=rechner:100:200:16  

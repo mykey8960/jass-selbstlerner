@@ -34,3 +34,5 @@
 - u5 bis u8 dazu: andere Groessen und Einstellungen. u8 spielt von Anfang an auch mit fremden Partnern (pool-u8.txt), die uebrigen bleiben unabhaengig.
 - Etappe 3 (19:55): Rangliste messwerte/rang_e3.txt. u2 (25 Mio Spiele) vor u1 (18 Mio). u2 schlaegt seinen Stand von 18:12 um 2,9 ± 0,2. s1, s3 gegen die Messlatte +6,4 ± 1,1.
 - Mitteln von Staenden desselben Laufs (30 min Abstand): +0,27 ± 0,06 gegen den neuesten. Darum Gruppe g1 bis g4 (Rechner von u5 bis u8): Start von u1, alle 10 Minuten mitteln, mit fremden Mitspielern aus pool-g.txt. u1 laeuft allein weiter als Vergleich. u5 bis u8 bleiben mit ihrem letzten Stand auf ihren Zweigen.
+- u1 und u2 gegen die Messlatte (je zwei getrennte Kartensaetze): +9,0 ± 0,6 und +8,7 ± 0,6.
+- 20:07: Hauptrechner ist als g5 in der Gruppe. s1 und s3 angehalten bei 9,5 und 11,5 Mio Spielen, bleiben als unabhaengige Schueler fuer die Auswertung.

@@ -1,1 +1,1 @@
-verf=ppo ep=1 G=8192 mb=4096 lam=0.5 lrhalb=40e6 lrmin=0.00005 poolanteil=0.2 h=512,256
+verf=ppo ep=1 lr=0.001 G=8192 mb=4096 lam=0.5 lrhalb=40e6 lrmin=0.00005 poolanteil=0.2 h=512,256

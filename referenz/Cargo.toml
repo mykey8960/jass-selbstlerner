@@ -1,0 +1,11 @@
+[package]
+name = "referenz"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "referenz"
+path = "src/main.rs"
+
+# Eigener Workspace: unabhängig von einem allfälligen Projekt im Elternordner.
+[workspace]

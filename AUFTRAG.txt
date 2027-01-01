@@ -1,0 +1,97 @@
+AUFTRAG: Bau eine Jass-KI, die sich den Schieber selbst beibringt
+
+Ich heisse Max, jasse seit Jahrzehnten und bin kein Techniker. Ich will wissen, was eine KI über das Jassen herausfindet, wenn ihr niemand sagt, wie man gut spielt. Sie bekommt nur die Spielregeln, die Karten und die Punkte. Alles andere lernt sie, indem sie gegen sich selbst spielt (Reinforcement Learning mit Self-Play, Vorbild AlphaGo Zero). Vielleicht ist eine Regel, an die ich mich seit Jahren halte, falsch. Das will ich erfahren.
+
+Arbeite selbständig bis zum Schluss. Frag mich nur, wenn Du ohne mich wirklich nicht weiterkommst (zum Beispiel, wenn eine Freigabe fehlt). Kleine Entscheide triffst Du selbst und schreibst sie auf.
+
+
+1. DAS OBERSTE GEBOT: KEIN JASSWISSEN VON MENSCHEN
+
+- Im Training stecken nur die Spielregeln aus Abschnitt 2 und als Belohnung nur die Punkte am Ende des Spiels.
+- Verboten sind Jasstipps, Zeichen, Faustregeln, Partien von Menschen, Zusatzpunkte für «gute» Züge und fertige Jassprogramme. Auch Dein eigenes Jasswissen gehört nicht hinein.
+- Such vor Abschnitt 6 nichts übers Jassen im Internet und öffne meinen Jass-Trainer nicht. Über Lernverfahren für Kartenspiele darfst Du nachlesen.
+- Gib der KI die Karten neutral: eigene Hand, gespielte Karten mit Reihenfolge und Spieler, Trumpf, Ansager, geschoben oder nicht, Punkte und wer welche Farbe nicht mehr haben kann (nur was sich zwingend aus den Regeln ergibt).
+- Sie sieht beim Spielen NIE verdeckte Karten. Im Training darf ein Bewerter die verdeckten Karten kennen, der Spieler selbst nicht.
+
+
+2. DIE SPIELREGELN (vollständig)
+
+- 36 Karten: Schaufel, Herz, Kreuz, Ecken, je 6, 7, 8, 9, 10, Bauer, Dame, König, Ass. Vier Spieler, je 9 Karten. Wer sich gegenübersitzt, spielt zusammen. Gespielt wird nach rechts herum (Gegenuhrzeigersinn).
+- Ansage: Die Vorhand wählt eine der vier Farben als Trumpf, Obenabe, Undenufe, oder schiebt. Schiebt sie, muss ihr Partner wählen. Ausspielen tut immer die Vorhand. Die Vorhand wechselt jedes Spiel nach rechts.
+- Rangfolge normal (hoch nach tief): Ass, König, Dame, Bauer, 10, 9, 8, 7, 6. In der Trumpffarbe: Bauer, 9 (Nell), Ass, König, Dame, 10, 8, 7, 6. Bei Undenufe umgekehrt: 6 ist die höchste, Ass die tiefste.
+- Den Stich macht der höchste Trumpf, sonst die höchste Karte der ausgespielten Farbe. Wer den Stich macht, spielt aus.
+- Farbe angeben: Hat man die ausgespielte Farbe, gibt man sie an, oder man sticht mit Trumpf. Stechen darf man immer, auch wenn man die Farbe hat. Hat man sie nicht, ist man frei.
+- Untertrumpfen: Ist eine andere Farbe ausgespielt und schon gestochen, darf man keinen tieferen Trumpf legen, ausser man hat keine andere erlaubte Karte.
+- Ist Trumpf ausgespielt, muss man Trumpf angeben. Ausnahme: Hat man als einzigen Trumpf den Bauer, darf man frei spielen.
+- Bei Obenabe und Undenufe gibt es keinen Trumpf: Farbe angeben, wenn man sie hat, sonst frei.
+- Kartenpunkte: Ass 11, 10 = 10, König 4, Dame 3, Bauer 2, der Rest 0. Im Trumpf: Bauer 20, Nell 14, übrige Karten wie normal. Bei Obenabe und Undenufe zählt jede 8 acht Punkte. Bei Undenufe zählt die 6 elf und das Ass null.
+- Der letzte Stich zählt 5 extra. Zusammen immer 157 Punkte. Kein Weis, keine Stöck, kein Match, und alle Ansagen zählen einfach. Ziel ist, im Schnitt möglichst viele dieser Punkte zu machen.
+- Ist eine Regel trotzdem unklar, nimm die naheliegende Auslegung, schreib sie auf die Seite und frag mich dort. Bei Jassregeln entscheide ich.
+
+
+3. WO UND WIE DU ARBEITEST
+
+- Leg ein neues PRIVATES GitHub-Repository «jass-selbstlerner» an. Das ist hiermit ausdrücklich erlaubt. Häng es an diese Session an. Dort liegen Programm, Zwischenstände der KI, Messwerte und ein kurzes Logbuch. Geht GitHub nicht, sag mir in einem Satz, was ich anklicken muss, und arbeite inzwischen lokal weiter.
+- Sichere mindestens alle 30 Minuten dorthin. Der Rechner der Session kann verschwinden. Jedes Training muss sich vom letzten Stand fortsetzen lassen.
+- Miss zuerst, was der Rechner kann: Kerne, Speicher, Spiele pro Sekunde. Rechne mit wenigen Kernen und ohne Grafikkarte. Also: das Spiel in Rust oder C sehr schnell machen, kleines Netz, alle Kerne nutzen.
+- Lange Rechnungen laufen im Hintergrund. Schau selten nach, damit mein Claude-Kontingent reicht. Rechnen kostet fast nichts, ständiges Nachschauen schon.
+- Sorg dafür, dass Du nach jeder Rechnung von selbst wieder aufwachst, und stell zusätzlich eine geplante Kontrolle als Sicherheitsnetz ein.
+
+
+4. ABLAUF
+
+Stufe A: Fundament (nur Du, noch keine Untersessions)
+- Spiel programmieren. Dann ein zweites Mal unabhängig von einem Unteragenten, der nur Abschnitt 2 bekommt. Beide müssen auf mindestens 100'000 Zufallsspielen in jedem erlaubten Zug und jedem Punktestand übereinstimmen.
+- Test gegen Schummeln: Verdeckte Karten der anderen vertauschen, die Entscheidung muss gleich bleiben.
+- Messlatten bauen, ohne Jasstipps: (1) Zufallsspieler, (2) ein Rechner, der die verdeckten Karten viele Male passend verteilt, jede Verteilung durchrechnet und die im Schnitt beste Karte nimmt. Die zweite ist stark und der wichtigste Massstab. Sie dient nur zum Messen, nie als Lehrer.
+
+Stufe B: Erster Lauf
+- Ein Schüler spielt 100'000 Spiele gegen sich selbst und lernt Ansage und Kartenspiel. Er muss den Zufallsspieler klar schlagen. Sonst zuerst den Fehler suchen.
+- Probier in kurzen Läufen zwei oder drei Lernverfahren aus (zum Beispiel Deep Monte Carlo wie bei DouZero, oder PPO mit Self-Play) und nimm das, was pro Stunde am meisten bringt.
+
+Stufe C: Viele Schüler gleichzeitig
+- Starte jetzt Untersessions in der Cloud, falls Du das kannst, jede auf einem eigenen Rechner. Beginn mit 4. Läuft alles sauber, geh auf 8 bis 12, höchstens 20, solange es messbar etwas bringt und mein Kontingent reicht. Geht das nicht, trainierst Du die Schüler auf diesem Rechner nebeneinander.
+- Jede Untersession bekommt einen vollständigen, eigenen Auftrag mit Abschnitt 1, 2, 3 und 5, dem Link zum bestehenden Repository (kein neues anlegen) und einem eigenen Zweig. Sie startet selbst KEINE weiteren Sessions, baut keine Seite und fragt mich nichts. Sie meldet Dir nur Meilensteine und Probleme.
+- Jeder Schüler startet bei null mit anderem Zufall, ein paar auch mit anderer Netzgrösse oder anderem Verfahren. So sieht man, was alle unabhängig herausfinden und was nur Zufall ist.
+- Nach jeder Etappe holst Du die neuesten Stände und lässt sie gegeneinander spielen: neue gegen alte Stände, und Schüler aus verschiedenen Sessions gegeneinander. Die Starken trainieren weiter, auch gegen ältere Gegner, damit sie nichts verlernen. Schwache ersetzt Du.
+- WICHTIG: Lass auch Schüler als Partner zusammenspielen, die sich noch nie begegnet sind. Wer nur mit seinem eigenen Zwilling gut ist, hat eine Geheimsprache gelernt. Sie nützt einem Menschen am Tisch nichts. Der Endspieler muss mit fremden Partnern gut sein.
+- 100'000 Spiele sind nur der Anfang. Ziel sind viele Millionen, so viele der Rechner hergibt.
+
+Stufe D: Schluss
+- Hör auf, wenn drei Messungen hintereinander keinen klaren Fortschritt mehr zeigen, spätestens nach 48 Stunden. Dann friere den besten Spieler ein.
+- Beende alle Untersessions und geplanten Kontrollen, die Du gestartet hast. Alle Ergebnisse müssen vorher im Repository sein.
+
+
+5. EHRLICH MESSEN
+
+- Immer dieselben Karten zweimal spielen, mit vertauschten Parteien. So zählt das Können und nicht das Kartenglück.
+- Immer die Unsicherheit dazu angeben (Standardfehler). Ein Unterschied gilt erst, wenn er grösser als zwei Standardfehler ist UND sich mit ganz neuen Karten wiederholt. Genannt wird der zweite Wert.
+- Messspiele kommen nie ins Training. Für die Schlussmessung mindestens 20'000 neue Verteilungen zurücklegen, die vorher niemand benutzt.
+- Gleich stark wie vorher, schlechter oder misslungen: genau so hinschreiben. Nie etwas schönreden, nie Zahlen schätzen und als gemessen ausgeben.
+
+
+6. ERST WENN DER BESTE SPIELER EINGEFROREN IST: DIE ERKENNTNISSE
+
+- Vergleich mit meinem Jass-Trainer: Falls Du das Repository mykey8960/jass-trainer lesen kannst, lass den eingefrorenen Spieler gegen den Computer aus spielen.html antreten, gleiche Karten, Parteien vertauscht. Nur lesen, nichts ändern, nichts hochladen, keine Anmeldung auf der Webseite. Der Rechner steckt dort base64-verpackt in CODE und BIN und läuft lokal in Node.
+- Wie spielt die KI? Zeig Gewohnheiten, die die meisten unabhängigen Schüler gemeinsam haben: Was sagt sie mit welchen Händen an, wann schiebt sie, wann zieht sie Trumpf, was wirft sie weg, wann spielt sie das Ass?
+- Jassregeln auf dem Prüfstand: Nimm jetzt die bekannten Faustregeln (Trumpf ziehen, Ass anspielen, Ass nie wegwerfen, schmieren, Farbe des Partners zurückspielen, letzten Trumpf zeigen, zu zweit die 7 auf den Sechser bei Undenufe und weitere). Such für jede viele Spielsituationen, in denen sie gilt, und miss: In wie vielen von 100 Fällen ist sie besser, in wie vielen schlechter, um wie viele Punkte, und wovon hängt es ab?
+- Ein Zug wird nur danach beurteilt, was der Spieler in diesem Moment wissen konnte, samt Risiko. Nie danach, wie es zufällig ausging. Dazu die verdeckten Karten viele Male neu verteilen, passend zu dem, was bisher gespielt wurde.
+- Sag dazu, was nur unter Computern gilt und mit Menschen am Tisch anders sein kann, vor allem bei Zeichen zwischen Partnern.
+- Lass am Schluss einen frischen Unteragenten alle Zahlen und die zehn wichtigsten Erkenntnisse unabhängig gegenprüfen. Was er nicht bestätigt, fliegt raus oder heisst «unsicher».
+
+
+7. DIE SEITE FÜR MICH (Artefakt)
+
+- Erstelle EINE private Seite «Die KI lernt jassen», sobald Stufe B Zahlen liefert. Schick mir den Link. Danach aktualisierst Du immer dieselbe Seite: nach jeder Etappe, während des Trainings etwa alle zwei bis drei Stunden. Nur Du bearbeitest sie, keine Untersession.
+- Oben in zwei Sätzen: Wie gut ist die KI jetzt, und was hat sie zuletzt gelernt?
+- Dann: Stand und Uhrzeit, wie viele Spiele gespielt sind, wie viele Schüler laufen, eine Kurve der Stärke gegen die Messlatten, die ersten Erkenntnisse mit echten Beispielen als Kartenbilder, was nicht geklappt hat, was als Nächstes kommt und Fragen an mich.
+- Nur gemessene Zahlen. Frühe Erkenntnisse als «vorläufig» anschreiben.
+- Für jemanden ohne Technikwissen, der hervorragend jasst. Jede Zahl mit Bedeutung, zum Beispiel «3 Punkte pro Spiel mehr als die Messlatte». Hell, grosse Schrift, am Handy gut lesbar. Karten ausschreiben: Herz Bauer, Trumpf-Nell.
+- Am Schluss wird daraus der Endbericht: Was hat die KI herausgefunden, welche Regeln stimmen, welche nur manchmal, welche sind falsch, und was würde ich am Jass-Trainer ändern.
+
+
+8. SPRACHE
+
+Mit mir, auf der Seite und im Chat: Schweizer Hochdeutsch, «ss» statt Eszett, «Du» gross, kurze Sätze, Ergebnis zuerst, keine Fachwörter ohne Erklärung. Im Chat nur kurz melden, wenn die Seite zum ersten Mal da ist, wenn etwas Wichtiges herauskommt, wenn Du mich brauchst und am Schluss.
+
+Fang jetzt mit Stufe A an.

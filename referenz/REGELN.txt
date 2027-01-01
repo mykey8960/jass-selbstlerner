@@ -1,0 +1,32 @@
+2. DIE SPIELREGELN (vollständig)
+
+- 36 Karten: Schaufel, Herz, Kreuz, Ecken, je 6, 7, 8, 9, 10, Bauer, Dame, König, Ass. Vier Spieler, je 9 Karten. Wer sich gegenübersitzt, spielt zusammen. Gespielt wird nach rechts herum (Gegenuhrzeigersinn).
+- Ansage: Die Vorhand wählt eine der vier Farben als Trumpf, Obenabe, Undenufe, oder schiebt. Schiebt sie, muss ihr Partner wählen. Ausspielen tut immer die Vorhand. Die Vorhand wechselt jedes Spiel nach rechts.
+- Rangfolge normal (hoch nach tief): Ass, König, Dame, Bauer, 10, 9, 8, 7, 6. In der Trumpffarbe: Bauer, 9 (Nell), Ass, König, Dame, 10, 8, 7, 6. Bei Undenufe umgekehrt: 6 ist die höchste, Ass die tiefste.
+- Den Stich macht der höchste Trumpf, sonst die höchste Karte der ausgespielten Farbe. Wer den Stich macht, spielt aus.
+- Farbe angeben: Hat man die ausgespielte Farbe, gibt man sie an, oder man sticht mit Trumpf. Stechen darf man immer, auch wenn man die Farbe hat. Hat man sie nicht, ist man frei.
+- Untertrumpfen: Ist eine andere Farbe ausgespielt und schon gestochen, darf man keinen tieferen Trumpf legen, ausser man hat keine andere erlaubte Karte.
+- Ist Trumpf ausgespielt, muss man Trumpf angeben. Ausnahme: Hat man als einzigen Trumpf den Bauer, darf man frei spielen.
+- Bei Obenabe und Undenufe gibt es keinen Trumpf: Farbe angeben, wenn man sie hat, sonst frei.
+- Kartenpunkte: Ass 11, 10 = 10, König 4, Dame 3, Bauer 2, der Rest 0. Im Trumpf: Bauer 20, Nell 14, übrige Karten wie normal. Bei Obenabe und Undenufe zählt jede 8 acht Punkte. Bei Undenufe zählt die 6 elf und das Ass null.
+- Der letzte Stich zählt 5 extra. Zusammen immer 157 Punkte. Kein Weis, keine Stöck, kein Match, und alle Ansagen zählen einfach. Ziel ist, im Schnitt möglichst viele dieser Punkte zu machen.
+- Ist eine Regel trotzdem unklar, nimm die naheliegende Auslegung, schreib sie auf die Seite und frag mich dort. Bei Jassregeln entscheide ich.
+
+
+
+--- AUSTAUSCHFORMAT (technisch, keine Spielregel) ---
+Farben: 0=Schaufel 1=Herz 2=Kreuz 3=Ecken. Rang: 0=6 1=7 2=8 3=9 4=10 5=Bauer 6=Dame 7=Koenig 8=Ass.
+Karte = Farbe*9 + Rang (0..35). Sitze 0..3; rechts von Sitz s (= als naechster an der Reihe) ist (s+1)%4.
+Parteien: Sitze 0+2 = Partei 0, Sitze 1+3 = Partei 1.
+
+EINGABE (stdin), pro Zeile ein Spiel, 75 ganze Zahlen mit Leerzeichen:
+  36 Zahlen: Besitzer (Sitz) von Karte 0..35; dann Vorhand (Sitz); dann r1, r2 (Ansage); dann 36 Zufallszahlen z0..z35 (nichtnegativ, < 2^31).
+Ansagen: 0..3 = Trumpf in dieser Farbe, 4=Obenabe, 5=Undenufe, 6=schieben.
+  Vorhand waehlt Ansage r1 % 7. Ist das 6, waehlt ihr Partner r2 % 6.
+Spielen: beim k-ten Zug (k=0..35) die erlaubten Karten aufsteigend nach Kartennummer ordnen, gespielt wird Nummer (zk % Anzahl).
+
+AUSGABE (stdout), pro Spiel genau eine Zeile:
+  Spielart (0..5), dann fuer jeden der 36 Zuege ein Leerzeichen und
+  Sitz:ErlaubteMaske:Karte:P0:P1
+  ErlaubteMaske = 36-Bit-Zahl als Hex klein ohne 0x und ohne fuehrende Nullen (Bit i = Karte i erlaubt);
+  P0,P1 = Kartenpunkte der Parteien NACH diesem Zug (Stich wird mit der 4. Karte gutgeschrieben, letzter Stich samt 5 Extrapunkten).

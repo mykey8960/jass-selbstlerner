@@ -42,3 +42,6 @@
 - Reserviert fuer die Schlussmessung: Samen 990001 (20'000 Verteilungen). Nie vorher benutzen.
 - Vorausdenken mit g5 (W=100) gegen die Messlatte, messwerte/glaube.txt: GLAUBE=0.3 +14,7 +- 1,8 und +11,0 +- 2,0; GLAUBE=0 +11,5 +- 1,9 und +7,6 +- 2,1. Ohne Vorausdenken +8,7 +- 0,8. Also viel besser als GLAUBE=1. Muss mit neuen Karten bestaetigt werden (naechste Messung).
 - 2.1.2027: Max laesst das Repository oeffentlich, bis das Projekt fertig ist. Am Schluss daran erinnern, es auf privat zu stellen.
+- Etappe 5 (2.1., 00:15): Rangliste messwerte/runde_e5.txt. u1 und u2 vorn, schlagen ihren Stand e4 um 0,94 +- 0,13 und 0,68 +- 0,12. Gruppe trotz fuenf Rechnern rund 0,5 dahinter: groessere Schritte (lr 0.001) waren falsch. Jetzt kleine Schritte (lr rund 0.00015, lrhalb 15 Mio, lrmin 0.00003).
+- u3 (Netz 512,512) ist je Spiel besser als u1: mit 26,3 Mio Spielen +0,60 +- 0,14 gegen u1 mit 26,7 Mio. Groessere Netze koennten also weiter kommen.
+- Gegen die Messlatte (messwerte/etappe5.txt): g5 +9,4 +- 0,8, u2 +10,2 +- 0,8. Vorausdenken GLAUBE=0.3 W=100 mit g5 auf neuen Karten +13,7 +- 1,7 und +13,9 +- 1,9. Damit bestaetigt: der Endspieler denkt voraus.

@@ -34,7 +34,7 @@ struct CalcP:Player{int W,I,X;Solver sv;Uct u;CalcP(int w,int i,int x):W(w),I(i)
 };
 // Netz mit Vorausdenken: verdeckte Karten passend zum bisherigen Spiel verteilen (gewichtet damit, wie gut die bisherigen
 // Karten und Ansagen zu den Gewohnheiten des eigenen Netzes passen), jede Kandidatenkarte mit dem eigenen Netz zu Ende spielen.
-static const float GLAUBE=getenv("GLAUBE")?atof(getenv("GLAUBE")):1.f; // 1 = Gewichte voll, 0 = alle moeglichen Verteilungen gleich
+static const float GLAUBE=getenv("GLAUBE")?atof(getenv("GLAUBE")):0.3f; // 1 = Gewichte voll, 0 = alle moeglichen Verteilungen gleich
 struct Denker{const Brain*b;
   float prob(const Game&g,int c)const{u64 l=g.legal();int n=pc(l);if(n<2)return 1;float o[36],act[2400];u16 f[200];int k;View v;b->cards(g,g.turn(),o,act,f,k,v);float m=-1e9,z=0;u64 x=l;while(x){int q=lo(x);x&=x-1;m=std::max(m,o[q]);}x=l;float s=b->type?8.f:1.f;while(x){int q=lo(x);x&=x-1;z+=expf((o[q]-m)*s);}return 0.95f*expf((o[c]-m)*s)/z+0.05f/n;}
   static Game anfang(const Game&o){Game z=o;z.nh=0;z.np=0;z.trick=0;z.played=0;z.pts[0]=z.pts[1]=0;z.lead=z.win=o.fore;for(int p=0;p<4;p++)z.can[p]=ALL36;for(int i=0;i<o.nh;i++)z.hand[o.histp[i]]|=1ULL<<o.hist[i];return z;}

@@ -36,3 +36,7 @@
 - Mitteln von Staenden desselben Laufs (30 min Abstand): +0,27 ± 0,06 gegen den neuesten. Darum Gruppe g1 bis g4 (Rechner von u5 bis u8): Start von u1, alle 10 Minuten mitteln, mit fremden Mitspielern aus pool-g.txt. u1 laeuft allein weiter als Vergleich. u5 bis u8 bleiben mit ihrem letzten Stand auf ihren Zweigen.
 - u1 und u2 gegen die Messlatte (je zwei getrennte Kartensaetze): +9,0 ± 0,6 und +8,7 ± 0,6.
 - 20:07: Hauptrechner ist als g5 in der Gruppe. s1 und s3 angehalten bei 9,5 und 11,5 Mio Spielen, bleiben als unabhaengige Schueler fuer die Auswertung.
+- Etappe 4 (22:00): Rangliste messwerte/runde_e4.txt. g1 bis g5 und u1 bei rund 27 Mio Spielen gleich stark: Mitteln mit gleicher Schrittgroesse bringt nichts gegenueber u1 allein. Darum Gruppe mit doppelter Schrittgroesse (lr 0.001 statt 0.0005 am Anfang). u2 schlaegt seinen Stand e3 um 1,0 +- 0,2.
+- Gegen die Messlatte: u2 +9,7 +- 0,8, g5 +8,7 +- 0,8 (messwerte/etappe4.txt).
+- Vorausdenken W=100 mit g5 gegen die Messlatte nur +0,8 +- 1,6 und +1,9 +- 1,8 (zwei Kartensaetze), also klar schlechter als ohne. Vermutung: Gewichte der Verteilungen setzen voraus, dass alle spielen wie das eigene Netz. Test mit GLAUBE=0 und 0.3 laeuft (Umgebungsvariable, Samen 404505 und 404606).
+- Reserviert fuer die Schlussmessung: Samen 990001 (20'000 Verteilungen). Nie vorher benutzen.

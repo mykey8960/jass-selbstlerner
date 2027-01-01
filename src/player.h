@@ -34,6 +34,7 @@ struct CalcP:Player{int W,I,X;Solver sv;Uct u;CalcP(int w,int i,int x):W(w),I(i)
 };
 // Netz mit Vorausdenken: verdeckte Karten passend zum bisherigen Spiel verteilen (gewichtet damit, wie gut die bisherigen
 // Karten und Ansagen zu den Gewohnheiten des eigenen Netzes passen), jede Kandidatenkarte mit dem eigenen Netz zu Ende spielen.
+static const float GLAUBE=getenv("GLAUBE")?atof(getenv("GLAUBE")):1.f; // 1 = Gewichte voll, 0 = alle moeglichen Verteilungen gleich
 struct Denker{const Brain*b;
   float prob(const Game&g,int c)const{u64 l=g.legal();int n=pc(l);if(n<2)return 1;float o[36],act[2400];u16 f[200];int k;View v;b->cards(g,g.turn(),o,act,f,k,v);float m=-1e9,z=0;u64 x=l;while(x){int q=lo(x);x&=x-1;m=std::max(m,o[q]);}x=l;float s=b->type?8.f:1.f;while(x){int q=lo(x);x&=x-1;z+=expf((o[q]-m)*s);}return 0.95f*expf((o[c]-m)*s)/z+0.05f/n;}
   static Game anfang(const Game&o){Game z=o;z.nh=0;z.np=0;z.trick=0;z.played=0;z.pts[0]=z.pts[1]=0;z.lead=z.win=o.fore;for(int p=0;p<4;p++)z.can[p]=ALL36;for(int i=0;i<o.nh;i++)z.hand[o.histp[i]]|=1ULL<<o.hist[i];return z;}
@@ -42,7 +43,7 @@ struct Denker{const Brain*b;
   float logw(const Game&o,int p)const{Game z=anfang(o);float w=0;if(o.pushed){if(o.fore!=p)w+=logf(bidp(z,o.fore,PUSH,false));int q=(o.fore+2)&3;if(q!=p)w+=logf(bidp(z,q,o.mode,true));}else if(o.fore!=p)w+=logf(bidp(z,o.fore,o.mode,false));
     for(int i=0;i<o.nh;i++){if(o.histp[i]!=p)w+=logf(prob(z,o.hist[i]));z.play(o.hist[i]);}return w;}
   // W gewichtete Verteilungen aus M Kandidaten ziehen
-  void welten(Rng&r,const Game&g,int p,int W,int M,std::vector<Game>&out)const{std::vector<Game> c;std::vector<double> w;float mx=-1e9;std::vector<float> lw;for(int i=0;i<M;i++){Game o;if(!redeal(r,g,p,o))break;float l=logw(o,p);c.push_back(o);lw.push_back(l);mx=std::max(mx,l);}
+  void welten(Rng&r,const Game&g,int p,int W,int M,std::vector<Game>&out)const{std::vector<Game> c;std::vector<double> w;float mx=-1e9;std::vector<float> lw;for(int i=0;i<M;i++){Game o;if(!redeal(r,g,p,o))break;float l=GLAUBE*logw(o,p);c.push_back(o);lw.push_back(l);mx=std::max(mx,l);}
     double s=0;for(float l:lw){s+=exp(l-mx);w.push_back(s);}out.clear();double u=r.uni()*s/W;size_t j=0;for(int i=0;i<W&&!c.empty();i++){double t=u+i*s/W;while(j+1<w.size()&&w[j]<t)j++;out.push_back(c[j]);}}
   int ende(Game g)const{while(!g.over())g.play(b->best(g,g.turn()));return g.pts[0];}
 };

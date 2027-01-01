@@ -1,0 +1,4 @@
++0.79 ± 1.62  (N=238 Verteilungen x2, 900.0s)  A=such:laeufe/e4/g5.bin:100  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 21/15/19/21/4/21/137
++8.72 ± 0.78  (N=1238 Verteilungen x2, 900.4s)  A=laeufe/e4/g5.bin  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 111/97/102/109/14/87/718
++9.72 ± 0.80  (N=1243 Verteilungen x2, 900.7s)  A=laeufe/e4/u2.bin  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 107/115/105/97/7/82/730
++1.86 ± 1.75  (N=236 Verteilungen x2, 901.8s)  A=such:laeufe/e4/g5.bin:100  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 20/27/19/21/1/14/134

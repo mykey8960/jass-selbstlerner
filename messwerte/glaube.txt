@@ -1,0 +1,4 @@
+GLAUBE=0.3 +14.73 ± 1.77  (N=219 Verteilungen x2, 901.8s)  A=such:laeufe/e4/g5.bin:100  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 16/21/22/14/2/15/129
+GLAUBE=0 +11.47 ± 1.85  (N=206 Verteilungen x2, 902.2s)  A=such:laeufe/e4/g5.bin:100  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 13/21/20/14/2/15/121
+GLAUBE=0.3 +10.97 ± 1.97  (N=218 Verteilungen x2, 902.5s)  A=such:laeufe/e4/g5.bin:100  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 22/20/18/13/1/19/125
+GLAUBE=0 +7.60 ± 2.08  (N=207 Verteilungen x2, 902.6s)  A=such:laeufe/e4/g5.bin:100  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 19/16/18/12/1/19/122

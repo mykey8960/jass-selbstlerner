@@ -40,3 +40,4 @@
 - Gegen die Messlatte: u2 +9,7 +- 0,8, g5 +8,7 +- 0,8 (messwerte/etappe4.txt).
 - Vorausdenken W=100 mit g5 gegen die Messlatte nur +0,8 +- 1,6 und +1,9 +- 1,8 (zwei Kartensaetze), also klar schlechter als ohne. Vermutung: Gewichte der Verteilungen setzen voraus, dass alle spielen wie das eigene Netz. Test mit GLAUBE=0 und 0.3 laeuft (Umgebungsvariable, Samen 404505 und 404606).
 - Reserviert fuer die Schlussmessung: Samen 990001 (20'000 Verteilungen). Nie vorher benutzen.
+- Vorausdenken mit g5 (W=100) gegen die Messlatte, messwerte/glaube.txt: GLAUBE=0.3 +14,7 +- 1,8 und +11,0 +- 2,0; GLAUBE=0 +11,5 +- 1,9 und +7,6 +- 2,1. Ohne Vorausdenken +8,7 +- 0,8. Also viel besser als GLAUBE=1. Muss mit neuen Karten bestaetigt werden (naechste Messung).

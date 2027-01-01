@@ -1,0 +1,23 @@
+== etappe2 Fri Jan  1 17:08:03 UTC 2027 Samen 817574
+s1 fertig: 4841472 Spiele, 11115 s gesamt
+s3 fertig: 5861376 Spiele, 11113 s gesamt
+s4 fertig: 18259968 Spiele, 11104 s gesamt
+== gegen Messlatte rechner:100:200:16
++3.20 ± 1.08  (N=641 Verteilungen x2, 240.0s)  A=s4  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 56/59/55/50/8/46/367
++5.49 ± 1.16  (N=625 Verteilungen x2, 240.3s)  A=s3  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 54/55/49/48/5/61/353
++6.31 ± 1.09  (N=614 Verteilungen x2, 240.4s)  A=s1  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 56/58/52/47/5/45/351
+== gegen Zufall
++80.05 ± 0.36  (N=10000 Verteilungen x2, 1.4s)  A=s4  B=random  Ansagen A S/H/K/E/Ob/Un/Schieb 861/888/819/856/115/598/5863
++81.21 ± 0.37  (N=10000 Verteilungen x2, 1.7s)  A=s1  B=random  Ansagen A S/H/K/E/Ob/Un/Schieb 856/896/811/849/87/645/5856
++80.98 ± 0.37  (N=10000 Verteilungen x2, 1.9s)  A=s3  B=random  Ansagen A S/H/K/E/Ob/Un/Schieb 842/871/778/834/102/785/5788
+== gegen Schueler aus Stufe B (ppo50)
++4.91 ± 0.16  (N=20000 Verteilungen x2, 6.9s)  A=s4  B=ppo50  Ansagen A S/H/K/E/Ob/Un/Schieb 1717/1687/1653/1669/253/1199/11822
++6.75 ± 0.15  (N=20000 Verteilungen x2, 7.8s)  A=s1  B=ppo50  Ansagen A S/H/K/E/Ob/Un/Schieb 1704/1708/1647/1657/182/1336/11766
++6.40 ± 0.16  (N=20000 Verteilungen x2, 7.9s)  A=s3  B=ppo50  Ansagen A S/H/K/E/Ob/Un/Schieb 1675/1665/1586/1630/223/1595/11626
+== untereinander und mit fremdem Partner (Partei A = zwei Fremde, B = Zwillinge des ersten)
+-1.14 ± 0.13  (N=20000 Verteilungen x2, 6.8s)  A=s1+s4  B=s1  Ansagen A S/H/K/E/Ob/Un/Schieb 1714/1700/1658/1667/211/1257/11793
++1.34 ± 0.15  (N=20000 Verteilungen x2, 7.6s)  A=s1  B=s4  Ansagen A S/H/K/E/Ob/Un/Schieb 1704/1708/1647/1657/182/1336/11766
+-0.22 ± 0.12  (N=20000 Verteilungen x2, 8.2s)  A=s1+s3  B=s1  Ansagen A S/H/K/E/Ob/Un/Schieb 1682/1686/1620/1649/196/1463/11704
++0.19 ± 0.14  (N=20000 Verteilungen x2, 8.7s)  A=s1  B=s3  Ansagen A S/H/K/E/Ob/Un/Schieb 1704/1708/1647/1657/182/1336/11766
+-1.08 ± 0.13  (N=20000 Verteilungen x2, 6.5s)  A=s3+s4  B=s3  Ansagen A S/H/K/E/Ob/Un/Schieb 1707/1679/1624/1648/238/1389/11715
++1.15 ± 0.15  (N=20000 Verteilungen x2, 7.3s)  A=s3  B=s4  Ansagen A S/H/K/E/Ob/Un/Schieb 1675/1665/1586/1630/223/1595/11626

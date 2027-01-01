@@ -14,3 +14,9 @@
 **Kleine Entscheide**
 - Farben werden fuer das Netz nur umbenannt (Trumpf zuerst). Das folgt aus den Regeln, alle Farben sind gleichwertig.
 - Bekannt ist auch: wer untertrumpft, hat nur noch tiefere Truempfe (zwingend aus den Regeln).
+
+**1.1.2027, Stufe B**
+- Nach 90'000 Spielen (50 s, 1 Kern) schlaegt der DMC-Schueler den Zufallsspieler um 53,7 ± 0,7 Punkte pro Spiel.
+- Vergleich nach je 25 Minuten auf 1 Kern (messwerte/stufeB.txt): PPO mit allwissendem Bewerter (lam 0,5) ist am staerksten. Es schlaegt dmc2k um 3,1 ± 0,2; dmc8k schlaegt dmc2k um 1,8 ± 0,2.
+- Messlatte festgelegt auf rechner:100:200:16. Mehr Verteilungen helfen mehr als mehr Durchspielungen.
+- GitHub ist nicht verbunden: 4 Schueler laufen vorerst auf diesem Rechner, bei null gestartet, je 1 Kern (schueler.txt). Nur eigene alte Staende als Zusatzgegner, damit die Schueler unabhaengig bleiben.

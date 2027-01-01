@@ -1,0 +1,4 @@
+s1 verf=ppo ep=1 mb=2048 lam=0.5 seed=101 lrhalb=8e6
+s2 verf=ppo ep=1 mb=2048 lam=0.5 seed=102 lrhalb=8e6 h=512,256
+s3 verf=ppo ep=1 mb=4096 lam=0.8 seed=103 lrhalb=8e6
+s4 verf=dmc mb=8192 seed=104

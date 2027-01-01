@@ -18,7 +18,7 @@ int main(int ac,char**av){
   Rng r0(seed*7919+13);Brain B;Net V;Adam aP,aV,aB;double spent=0;
   if(B.load(D+"/stand.bin")){FILE*f=fopen((D+"/bewerter.bin").c_str(),"rb");if(f){if(ppo&&!V.load(f))return 2;if(fread(&spent,8,1,f)!=1)spent=0;fclose(f);}
     f=fopen((D+"/adam.bin").c_str(),"rb");if(f){for(Adam*a:{&aP,&aV,&aB}){size_t n;if(fread(&a->t,8,1,f)!=1||fread(&n,8,1,f)!=1)break;a->m.resize(n);a->v.resize(n);if(fread(a->m.data(),4,n,f)!=n||fread(a->v.data(),4,n,f)!=n){a->m.clear();a->v.clear();break;}}fclose(f);}
-    printf("fortgesetzt bei %ld Spielen\n",B.games);}
+    r0=Rng(seed*7919+13+(u64)B.games*31);printf("fortgesetzt bei %ld Spielen\n",B.games);}
   else{B.type=ppo?0:1;B.pi.init(KINDS*FB,lst("h"),36,r0);B.bid.init(BF,{128,64},1,r0);}
   if(ppo&&!V.n)V.init(KINDS*FC,lst("hc"),1,r0);
   int G=num("G");std::vector<std::vector<Smp>> buf(T);std::vector<std::vector<BidS>> bb(T);std::vector<FV> gP(T),gV(T),gB(T);

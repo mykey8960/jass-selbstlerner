@@ -32,6 +32,26 @@ struct CalcP:Player{int W,I,X;Solver sv;Uct u;CalcP(int w,int i,int x):W(w),I(i)
       else{u.run(r,o,I);auto&N=u.t[0];for(int j=0;j<N.n;j++)v[N.mv[j]]+=u.t[N.ch0+j].vis;}}
     int b=-1;while(l){int c=lo(l);l&=l-1;if(b<0||v[c]>v[b])b=c;}return b;}
 };
+// Netz mit Vorausdenken: verdeckte Karten passend zum bisherigen Spiel verteilen (gewichtet damit, wie gut die bisherigen
+// Karten und Ansagen zu den Gewohnheiten des eigenen Netzes passen), jede Kandidatenkarte mit dem eigenen Netz zu Ende spielen.
+struct Denker{const Brain*b;
+  float prob(const Game&g,int c)const{u64 l=g.legal();int n=pc(l);if(n<2)return 1;float o[36],act[2400];u16 f[200];int k;View v;b->cards(g,g.turn(),o,act,f,k,v);float m=-1e9,z=0;u64 x=l;while(x){int q=lo(x);x&=x-1;m=std::max(m,o[q]);}x=l;float s=b->type?8.f:1.f;while(x){int q=lo(x);x&=x-1;z+=expf((o[q]-m)*s);}return 0.95f*expf((o[c]-m)*s)/z+0.05f/n;}
+  static Game anfang(const Game&o){Game z=o;z.nh=0;z.np=0;z.trick=0;z.played=0;z.pts[0]=z.pts[1]=0;z.lead=z.win=o.fore;for(int p=0;p<4;p++)z.can[p]=ALL36;for(int i=0;i<o.nh;i++)z.hand[o.histp[i]]|=1ULL<<o.hist[i];return z;}
+  float bidp(const Game&z,int p,int m,bool ps)const{u64 h=z.hand[p],raw=0;while(h){raw|=1ULL<<TB.toC[z.mode][lo(h)];h&=h-1;}float q[7];b->bidQ(raw,ps,q);int n=ps?6:7;float mx=-1e9,s=0;for(int i=0;i<n;i++)mx=std::max(mx,q[i]);for(int i=0;i<n;i++)s+=expf((q[i]-mx)/3);return 0.95f*expf((q[m]-mx)/3)/s+0.05f/n;}
+  // log-Gewicht einer gedachten Verteilung aus Sicht von p
+  float logw(const Game&o,int p)const{Game z=anfang(o);float w=0;if(o.pushed){if(o.fore!=p)w+=logf(bidp(z,o.fore,PUSH,false));int q=(o.fore+2)&3;if(q!=p)w+=logf(bidp(z,q,o.mode,true));}else if(o.fore!=p)w+=logf(bidp(z,o.fore,o.mode,false));
+    for(int i=0;i<o.nh;i++){if(o.histp[i]!=p)w+=logf(prob(z,o.hist[i]));z.play(o.hist[i]);}return w;}
+  // W gewichtete Verteilungen aus M Kandidaten ziehen
+  void welten(Rng&r,const Game&g,int p,int W,int M,std::vector<Game>&out)const{std::vector<Game> c;std::vector<double> w;float mx=-1e9;std::vector<float> lw;for(int i=0;i<M;i++){Game o;if(!redeal(r,g,p,o))break;float l=logw(o,p);c.push_back(o);lw.push_back(l);mx=std::max(mx,l);}
+    double s=0;for(float l:lw){s+=exp(l-mx);w.push_back(s);}out.clear();double u=r.uni()*s/W;size_t j=0;for(int i=0;i<W&&!c.empty();i++){double t=u+i*s/W;while(j+1<w.size()&&w[j]<t)j++;out.push_back(c[j]);}}
+  int ende(Game g)const{while(!g.over())g.play(b->best(g,g.turn()));return g.pts[0];}
+};
+struct SuchP:NetP{Denker d;int W;SuchP(const Brain*x,int w):NetP(x),W(w){d.b=x;}
+  int card(const Game&g)override{u64 l=g.legal();int n=pc(l);if(n<2)return lo(l);int p=g.turn(),b0=b->best(g,p);std::vector<Game> ws;d.welten(r,g,p,W,W*3,ws);if(ws.empty())return b0;int cs[9],k=0;cs[k++]=b0;u64 x=l;while(x){int c=lo(x);x&=x-1;if(c!=b0)cs[k++]=c;}
+    std::vector<float> v0;int best=b0;double bd=0;for(int i=0;i<k;i++){double s=0,s2=0;int m=0;for(auto&w:ws){Game z=w;z.play(cs[i]);float v=d.ende(z);if(p&1)v=157-v;if(!i){v0.push_back(v);continue;}float e=v-v0[m++];s+=e;s2+=e*e;if(m==W/4&&s/m<-6)break;}
+      if(i&&m==(int)ws.size()){double mu=s/m,se=sqrt(std::max(0.0,s2/m-mu*mu)/m)+0.05;if(mu-se>bd){bd=mu-se;best=cs[i];}}}
+    return best;}
+};
 static std::map<std::string,std::shared_ptr<Brain>> brains;
 static Brain* getBrain(const std::string&f){auto&x=brains[f];if(!x){x=std::make_shared<Brain>();if(!x->load(f)){fprintf(stderr,"kann %s nicht laden\n",f.c_str());exit(1);}}return x.get();}
-static Player* mk(const std::string&s){if(s=="random")return new RandomP;if(s.rfind("rechner",0)==0){int w=20,i=2000,x=16;sscanf(s.c_str(),"rechner:%d:%d:%d",&w,&i,&x);return new CalcP(w,i,x);}return new NetP(getBrain(s));}
+static Player* mk(const std::string&s){if(s=="random")return new RandomP;if(s.rfind("rechner",0)==0){int w=20,i=2000,x=16;sscanf(s.c_str(),"rechner:%d:%d:%d",&w,&i,&x);return new CalcP(w,i,x);}if(s.rfind("such:",0)==0){size_t q=s.rfind(':');return new SuchP(getBrain(s.substr(5,q-5)),atoi(s.c_str()+q+1));}return new NetP(getBrain(s));}

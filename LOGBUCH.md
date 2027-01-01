@@ -25,3 +25,5 @@
 - GitHub verbunden. Programm auf main, Netze alle 25 Minuten auf den Zweigen sicherung-NAME (je ein ueberschriebener Commit, damit das Repository klein bleibt). Ohne Adam-Zwischenwerte, die bauen sich nach einem Verlust neu auf.
 - Untersessions u1 bis u4 gestartet (16:07 Schweizer Zeit), je ein Schueler auf 4 Kernen, verschiedene Netzgroessen (steuerung/). Anhalten mit Datei steuerung/STOPP auf main.
 - Session-Nummern: u1 session_014PDoy5wXmF3gL1bHe28Fxe, u2 session_014PDoy6hKn3rrN99ztgJBLZ, u3 session_014PDoy3poeqsV37z14gpvyb, u4 session_014PDoy6VtgqdXcCf12No9GE
+- Etappe 1 (90 min, 4 Schueler je 1 Kern): s1 bis s4 schlagen ppo50 um 3,3 bis 4,4 ± 0,2. Gegen die Messlatte +0,5 bis +2,6 ± 1,1, im Schnitt +1,7. s2 (groesseres Netz) gestoppt, der vierte Kern wird zum Messen gebraucht.
+- Vorausdenken ("such:NETZ:W"): W Verteilungen passend zum bisherigen Spiel, Kandidaten mit dem eigenen Netz zu Ende spielen. Erster Test W=40: +8,3 ± 2,1 gegen dasselbe Netz. Wird mit neuen Karten wiederholt.

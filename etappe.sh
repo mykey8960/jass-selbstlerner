@@ -5,7 +5,7 @@ SE=$(( $(date +%s)%1000000 )); K=""; i=0
 while read -r n opt; do [ -z "$n" ] && continue; mkdir -p $L/$n/alt; ./lern dir=$L/$n sek=$1 pool=$L/$n/alt poolanteil=0.15 $opt >> $L/$n.log 2>&1 & P="$P $!"; K="$K $n"; done < schueler.txt
 ( while sleep 1800; do for n in $K; do [ -f $L/$n/stand.bin ] && cp $L/$n/stand.bin $L/$n/alt/$(date +%m%d_%H%M).bin; done; done ) & SNAP=$!
 wait $P; kill $SNAP
-T=$(date +%m%d_%H%M); for n in $K; do cp $L/$n/stand.bin $L/$n/alt/$T.bin; mkdir -p staende/$n; cp $L/$n/stand.bin $L/$n/bewerter.bin staende/$n/; done
+T=$(date +%m%d_%H%M); for n in $K; do cp $L/$n/stand.bin $L/$n/alt/$T.bin; done
 { echo "== $2 $(date -u) Samen $SE"; for n in $K; do tail -n1 $L/$n.log | sed "s/^/$n /"; done
 echo "== gegen Messlatte $R"; for n in $K; do ./arena $L/$n/stand.bin $R 5000 $SE - - 240 & done; wait $(jobs -p)
 echo "== gegen Zufall"; for n in $K; do ./arena $L/$n/stand.bin random 10000 $SE & done; wait
@@ -17,3 +17,4 @@ git add -A; git -c user.name=Claude -c user.email=noreply@anthropic.com commit -
 
 Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_014PDoy7yJym4zA5rB3baZ8N"
+git push -q origin main 2>/dev/null; ./sicherung.sh haupt

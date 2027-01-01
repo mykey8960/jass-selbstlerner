@@ -28,5 +28,4 @@ NAECHST="""<ul><li>Ich prüfe, ob die grösseren Schritte der Gruppe helfen. Vie
 <li>Ich teste ein vorsichtigeres Vorausdenken, das weniger fest an die eigenen Gewohnheiten glaubt.</li>
 <li>Die Rechner arbeiten die Nacht durch. Die nächste Messung kommt gegen Mitternacht.</li>
 <li>Deine Jassregeln prüfe ich erst, wenn der beste Spieler feststeht.</li></ul>"""
-FRAGEN="""<ol><li>Eine andere Farbe ist ausgespielt und schon gestochen. Du hast nur noch Trümpfe, höhere und tiefere als der im Stich. Musst Du den höheren legen? Die KI lernt im Moment: ja.</li>
-<li>Der Trumpf-Bauer ist der letzte Trumpf in Deiner Hand, am Anfang hattest Du aber mehr. Darfst Du ihn behalten, wenn Trumpf ausgespielt wird? Die KI lernt im Moment: ja.</li></ol><p>Antworte einfach im Chat.</p>"""
+FRAGEN="""<p>Im Moment keine. Deine zwei Regelfragen sind beantwortet: Beide Male ist die Regel richtig, mit der die KI schon lernt. Sie muss also nicht neu anfangen.</p>"""

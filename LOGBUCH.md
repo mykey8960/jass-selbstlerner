@@ -7,7 +7,7 @@
 - Messlatte 2 ("rechner:W:I:X"): W passende Verteilungen. Bis Karte X je Verteilung ein Suchbaum mit I zufaelligen Durchspielungen, ab Karte X exakt offen durchgerechnet. Grund: volle Haende exakt zu rechnen dauert Sekunden pro Verteilung.
 - Masszahl ueberall: eigene Punkte minus Punkte der Gegner, pro Spiel, gleiche Karten zweimal mit vertauschten Parteien.
 
-**Regelauslegungen (Max fragen)**
+**Regelauslegungen (beide am 2.1.2027 von Max bestaetigt)**
 - Hat man nur noch Truempfe, darunter hoehere und tiefere als der liegende: man muss den hoeheren legen.
 - Trumpf-Bauer als einziger Trumpf: gilt fuer die Hand im Moment, nicht fuer die Anfangshand.
 

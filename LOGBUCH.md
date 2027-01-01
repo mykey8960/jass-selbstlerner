@@ -32,3 +32,5 @@
 - Etappe 2 (18:12): gegen die Messlatte s1 +6,3 ± 1,1, s3 +5,5 ± 1,2, s4 +3,2 ± 1,1. Liga aller sieben (messwerte/liga2.txt): u1 und u2 fuehren, rund 2 Punkte vor s1. Fremde Partner: u1 mit u2 spielt gleich gut wie u1 mit u1 (-0,0 ± 0,1).
 - Die Zahl der Spiele zaehlt bisher mehr als die Netzgroesse. s4 (DMC) ausgeschieden. s1 und s3 mit je 2 Kernen weiter.
 - u5 bis u8 dazu: andere Groessen und Einstellungen. u8 spielt von Anfang an auch mit fremden Partnern (pool-u8.txt), die uebrigen bleiben unabhaengig.
+- Etappe 3 (19:55): Rangliste messwerte/rang_e3.txt. u2 (25 Mio Spiele) vor u1 (18 Mio). u2 schlaegt seinen Stand von 18:12 um 2,9 ± 0,2. s1, s3 gegen die Messlatte +6,4 ± 1,1.
+- Mitteln von Staenden desselben Laufs (30 min Abstand): +0,27 ± 0,06 gegen den neuesten. Darum Gruppe g1 bis g4 (Rechner von u5 bis u8): Start von u1, alle 10 Minuten mitteln, mit fremden Mitspielern aus pool-g.txt. u1 laeuft allein weiter als Vergleich. u5 bis u8 bleiben mit ihrem letzten Stand auf ihren Zweigen.

@@ -4,7 +4,7 @@ STAND="""Stand: 1. Januar 2027, 20:10 Uhr. Die Zahlen sind vorläufig."""
 ZAHLEN="""<div><b>141 Mio</b><span>Spiele haben alle Schüler zusammen gegen sich selbst gespielt</span></div>
 <div><b>5</b><span>Schüler lernen jetzt auf neun Rechnern, fünf Rechner davon gemeinsam an einem</span></div>
 <div><b>+9</b><span>Punkte pro Spiel mehr als die starke Messlatte (± 0,6)</span></div>"""
-KURVENTEXT="""<p>Die Punkte zeigen den jeweiligen Stand: zuerst den ersten Versuch, dann den Durchschnitt der Schüler auf dem ersten Rechner, zuletzt den Durchschnitt der beiden stärksten, u1 und u2. Diese zwei liegen einzeln bei 9,0 und 8,7 Punkten, der Unterschied ist Zufall.</p>
+KURVENTEXT="""<p>Die Punkte zeigen den jeweiligen Stand: zuerst den ersten Versuch, dann den Durchschnitt der Schüler auf dem ersten Rechner, zuletzt den Durchschnitt der beiden stärksten, u1 und u2. Diese zwei liegen einzeln bei 9,0 und 8,7 Punkten, der Unterschied kann Zufall sein.</p>
 <p>Der Fortschritt ist echt: u2 schlägt seinen eigenen Stand von eineinhalb Stunden vorher um 2,9 Punkte pro Spiel (± 0,2).</p>"""
 ERKENNTNISSE="""<h3>Ohne den Trumpf-Bauer sagt sie vierblättrig nicht an</h3>
 <p>So oft wählt die Vorhand eine Farbe mit genau vier Karten als Trumpf. Gezeigt ist der Durchschnitt von sechs Schülern, die unabhängig voneinander bei null begonnen haben. Sie weichen höchstens 2 von 100 davon ab. Gemessen an 100'000 Händen.</p>

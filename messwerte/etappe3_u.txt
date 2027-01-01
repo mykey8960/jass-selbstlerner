@@ -1,0 +1,4 @@
++9.56 ± 0.81  (N=1216 Verteilungen x2, 480.3s)  A=laeufe/e3/u1.bin  B=rechner:100:200:16  
++7.87 ± 0.82  (N=1194 Verteilungen x2, 480.3s)  A=laeufe/e3/u2.bin  B=rechner:100:200:16  
++9.58 ± 0.83  (N=1185 Verteilungen x2, 480.3s)  A=laeufe/e3/u2.bin  B=rechner:100:200:16  
++8.53 ± 0.79  (N=1217 Verteilungen x2, 480.4s)  A=laeufe/e3/u1.bin  B=rechner:100:200:16  

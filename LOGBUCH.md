@@ -29,3 +29,6 @@
 - Vorausdenken ("such:NETZ:W"): W Verteilungen passend zum bisherigen Spiel, Kandidaten mit dem eigenen Netz zu Ende spielen. Erster Test W=40: +8,3 ± 2,1 gegen dasselbe Netz. Wird mit neuen Karten wiederholt.
 - Vorausdenken bestaetigt (neue Karten, s1 nach Etappe 1): W=40 +4,0 ± 0,9, W=100 +7,3 ± 1,1 gegen dasselbe Netz ohne Vorausdenken. Der erste Wert (+8,3) war zu hoch. Gegen die Messlatte mit W=40 kein messbarer Vorsprung: +0,4 ± 1,3.
 - Gewinne sind nicht uebertragbar: wer A schlaegt, der B schlaegt, schlaegt B nicht um die Summe. Darum immer gegen mehrere Gegner messen.
+- Etappe 2 (18:12): gegen die Messlatte s1 +6,3 ± 1,1, s3 +5,5 ± 1,2, s4 +3,2 ± 1,1. Liga aller sieben (messwerte/liga2.txt): u1 und u2 fuehren, rund 2 Punkte vor s1. Fremde Partner: u1 mit u2 spielt gleich gut wie u1 mit u1 (-0,0 ± 0,1).
+- Die Zahl der Spiele zaehlt bisher mehr als die Netzgroesse. s4 (DMC) ausgeschieden. s1 und s3 mit je 2 Kernen weiter.
+- u5 bis u8 dazu: andere Groessen und Einstellungen. u8 spielt von Anfang an auch mit fremden Partnern (pool-u8.txt), die uebrigen bleiben unabhaengig.

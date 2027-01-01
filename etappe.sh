@@ -1,8 +1,8 @@
 #!/bin/bash
 # etappe.sh SEKUNDEN NAME : alle Schueler aus schueler.txt weiterlernen lassen (je 1 Kern), Zwischenstaende ablegen, dann messen
-cd "$(dirname "$0")"; export OMP_NUM_THREADS=1; L=laeufe; M=messwerte/$2.txt; R=rechner:100:200:16; REF=$L/ppo50/stand.bin
+cd "$(dirname "$0")"; export OMP_NUM_THREADS=1; KERNE=${3:-1}; L=laeufe; M=messwerte/$2.txt; R=rechner:100:200:16; REF=$L/ppo50/stand.bin
 SE=$(( $(date +%s)%1000000 )); K=""; i=0
-while read -r n opt; do [ -z "$n" ] && continue; mkdir -p $L/$n/alt; ./lern dir=$L/$n sek=$1 pool=$L/$n/alt poolanteil=0.15 $opt >> $L/$n.log 2>&1 & P="$P $!"; K="$K $n"; done < schueler.txt
+while read -r n opt; do [ -z "$n" ] && continue; mkdir -p $L/$n/alt; OMP_NUM_THREADS=$KERNE ./lern dir=$L/$n sek=$1 pool=$L/$n/alt poolanteil=0.15 $opt >> $L/$n.log 2>&1 & P="$P $!"; K="$K $n"; done < schueler.txt
 ( while sleep 1800; do for n in $K; do [ -f $L/$n/stand.bin ] && cp $L/$n/stand.bin $L/$n/alt/$(date +%m%d_%H%M).bin; done; done ) & SNAP=$!
 wait $P; kill $SNAP
 T=$(date +%m%d_%H%M); for n in $K; do cp $L/$n/stand.bin $L/$n/alt/$T.bin; done

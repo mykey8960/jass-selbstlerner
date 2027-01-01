@@ -1,0 +1,4 @@
+sicherung-u1 laeufe/u1/stand.bin u1
+sicherung-u2 laeufe/u2/stand.bin u2
+sicherung-haupt laeufe/s1/stand.bin s1
+sicherung-haupt laeufe/s3/stand.bin s3

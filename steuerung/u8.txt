@@ -1,0 +1,1 @@
+verf=ppo ep=1 G=8192 lrhalb=20e6 lrmin=0.00005 mb=4096 lam=0.5 seed=208 poolanteil=0.3 h=256,256

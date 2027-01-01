@@ -1,0 +1,15 @@
+== etappe3 Fri Jan  1 18:50:58 UTC 2027 Samen 823753
+s1 fertig: 9519104 Spiele, 16820 s gesamt
+s3 fertig: 11542528 Spiele, 16814 s gesamt
+== gegen Messlatte rechner:100:200:16
++6.42 ± 1.10  (N=621 Verteilungen x2, 240.1s)  A=s3  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 51/53/58/64/8/39/348
++6.36 ± 1.10  (N=628 Verteilungen x2, 240.3s)  A=s1  B=rechner:100:200:16  Ansagen A S/H/K/E/Ob/Un/Schieb 58/61/60/64/2/39/344
+== gegen Zufall
++83.82 ± 0.36  (N=10000 Verteilungen x2, 1.7s)  A=s1  B=random  Ansagen A S/H/K/E/Ob/Un/Schieb 888/830/891/867/85/657/5782
++83.77 ± 0.36  (N=10000 Verteilungen x2, 1.8s)  A=s3  B=random  Ansagen A S/H/K/E/Ob/Un/Schieb 873/809/868/855/145/663/5787
+== gegen Schueler aus Stufe B (ppo50)
++9.12 ± 0.16  (N=20000 Verteilungen x2, 9.5s)  A=s1  B=ppo50  Ansagen A S/H/K/E/Ob/Un/Schieb 1829/1665/1784/1749/159/1284/11530
++8.89 ± 0.16  (N=20000 Verteilungen x2, 9.6s)  A=s3  B=ppo50  Ansagen A S/H/K/E/Ob/Un/Schieb 1791/1627/1736/1715/279/1310/11542
+== untereinander und mit fremdem Partner (Partei A = zwei Fremde, B = Zwillinge des ersten)
+-0.22 ± 0.12  (N=20000 Verteilungen x2, 6.9s)  A=s1+s3  B=s1  Ansagen A S/H/K/E/Ob/Un/Schieb 1815/1643/1765/1727/215/1288/11547
++0.23 ± 0.14  (N=20000 Verteilungen x2, 7.5s)  A=s1  B=s3  Ansagen A S/H/K/E/Ob/Un/Schieb 1829/1665/1784/1749/159/1284/11530

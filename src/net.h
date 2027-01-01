@@ -4,9 +4,14 @@
 #include <cmath>
 #include <cstdio>
 #include <string>
+#include <sys/mman.h>
+#include <cstdlib>
 typedef uint16_t u16;
+// grosse Speicherseiten: spart Zeit beim verstreuten Zugriff auf die Eingabeschicht
+template<class T>struct Huge{typedef T value_type;Huge(){}template<class U>Huge(const Huge<U>&){}T*allocate(size_t n){size_t b=(n*sizeof(T)+(1<<21)-1)>>21<<21;void*p=aligned_alloc(1<<21,b);if(!p)throw std::bad_alloc();madvise(p,b,MADV_HUGEPAGE);return(T*)p;}void deallocate(T*p,size_t){free(p);}template<class U>bool operator==(const Huge<U>&)const{return true;}template<class U>bool operator!=(const Huge<U>&)const{return false;}};
+typedef std::vector<float,Huge<float>> FV;
 struct Net{
-  int F=0,O=0; std::vector<int> H; std::vector<float> w; std::vector<size_t> oW,oB; size_t n=0; int actMax=0;
+  int F=0,O=0; std::vector<int> H; FV w; std::vector<size_t> oW,oB; size_t n=0; int actMax=0;
   void init(int f,std::vector<int> h,int o,Rng&r){F=f;H=h;O=o;layout();auto g=[&]{float s=0;for(int i=0;i<12;i++)s+=r.uni();return s-6;};
     for(size_t i=0;i<(size_t)F*H[0];i++)w[i]=g()*0.05f;
     for(size_t l=1;l<=H.size();l++){int a=H[l-1],b=l<H.size()?H[l]:O;float sc=l<H.size()?sqrtf(2.f/a):0.1f/sqrtf(a);for(int i=0;i<a*b;i++)w[oW[l]+i]=g()*sc;}}
@@ -34,8 +39,8 @@ struct Net{
   void save(FILE*f)const{int h[2]={F,O},L=H.size();fwrite(h,4,2,f);fwrite(&L,4,1,f);fwrite(H.data(),4,L,f);std::vector<_Float16> q(n);for(size_t i=0;i<n;i++)q[i]=(_Float16)w[i];fwrite(q.data(),2,n,f);}
   bool load(FILE*f){int h[2],L;if(fread(h,4,2,f)!=2||fread(&L,4,1,f)!=1||L<1||L>7)return false;F=h[0];O=h[1];H.resize(L);if(fread(H.data(),4,L,f)!=(size_t)L)return false;layout();std::vector<_Float16> q(n);if(fread(q.data(),2,n,f)!=n)return false;for(size_t i=0;i<n;i++)w[i]=q[i];return true;}
 };
-struct Adam{std::vector<float>m,v;long t=0;float gn=0;
-  void step(Net&N,const std::vector<std::vector<float>>&gs,float scale,float lr,float clip=1.0f){size_t n=N.n;if(m.size()!=n){m.assign(n,0);v.assign(n,0);t=0;}t++;
+struct Adam{FV m,v;long t=0;float gn=0;
+  void step(Net&N,const std::vector<FV>&gs,float scale,float lr,float clip=1.0f){size_t n=N.n;if(m.size()!=n){m.assign(n,0);v.assign(n,0);t=0;}t++;
     int T=gs.size();double s2=0;const int B=4096;
     #pragma omp parallel for reduction(+:s2) schedule(static)
     for(size_t b=0;b<(n+B-1)/B;b++){size_t e=std::min(n,(b+1)*B);for(size_t i=b*B;i<e;i++){float g=0;for(int k=0;k<T;k++)g+=gs[k][i];s2+=g*g;}}

@@ -21,7 +21,7 @@ int main(int ac,char**av){
     printf("fortgesetzt bei %ld Spielen\n",B.games);}
   else{B.type=ppo?0:1;B.pi.init(KINDS*FB,lst("h"),36,r0);B.bid.init(BF,{128,64},1,r0);}
   if(ppo&&!V.n)V.init(KINDS*FC,lst("hc"),1,r0);
-  int G=num("G");std::vector<std::vector<Smp>> buf(T);std::vector<std::vector<BidS>> bb(T);std::vector<std::vector<float>> gP(T),gV(T),gB(T);
+  int G=num("G");std::vector<std::vector<Smp>> buf(T);std::vector<std::vector<BidS>> bb(T);std::vector<FV> gP(T),gV(T),gB(T);
   for(int t=0;t<T;t++){gP[t].assign(B.pi.n,0);gV[t].assign(V.n,0);gB[t].assign(B.bid.n,0);}
   std::vector<std::string> pool;auto scan=[&]{pool.clear();if(A["pool"]!=""&&fs::exists(A["pool"]))for(auto&e:fs::directory_iterator(A["pool"]))if(e.path().extension()==".bin")pool.push_back(e.path().string());std::sort(pool.begin(),pool.end());};scan();
   double t0=now(),last=t0,lastLog=t0;long g0=B.games;int it=0;double sek=num("sek"),maxG=num("spiele");double roll=0,lern=0;

@@ -24,7 +24,7 @@ footer{padding:26px max(5vw,18px);background:var(--felt2);color:#d5e8dd;font-siz
 <section class="hell"><h2>Wo ist das Ziel?</h2><!--ZIEL--></section>
 <section><h2>Was als Nächstes kommt</h2><!--NAECHST--></section>
 <section class="hell"><h2>Wohin die Spiele gingen und wie gemessen wird</h2><!--SPIELE--></section>
-<footer>Die KI kennt nur die Spielregeln, die Karten und die Punkte am Ende des Spiels. Alle Zahlen auf dieser Seite sind gemessen.</footer>
+<footer>Die KI kennt nur die Spielregeln, die Karten und die Punkte am Ende des Spiels. Alle Zahlen auf dieser Seite sind gemessen oder aus gemessenen Spielen berechnet.</footer>
 <script>{
 const F={S:['♠','Schaufel',0],H:['♥','Herz',1],K:['♣','Kreuz',0],E:['♦','Ecken',1]};
 document.querySelectorAll('.hand[data-k]').forEach(h=>h.innerHTML=h.dataset.k.split(',').map(c=>{const f=F[c[0]],j=c.endsWith('!'),r=c.slice(1).replace('!','');return `<div class="k ${f[2]?'r':''}${j?' ja':''}"><b>${r}</b><i>${f[0]}</i><span>${f[1]}</span></div>`}).join(''));

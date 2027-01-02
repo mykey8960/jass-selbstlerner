@@ -1,7 +1,8 @@
 Vorversuche: welche Art zu lernen taugt?;5;7.1
 Die ersten vier Schüler, jeder für sich;4;40.9
 Acht weitere Schüler, jeder für sich;8;242.2
-Der beste Schüler, geübt auf fünf Rechnern;1;290.5
-Ein Schüler mit mehr Gedächtnis, geübt auf vier Rechnern;1;119.8
+Der beste Schüler, geübt auf fünf Rechnern;1;290.7
+Ein Schüler mit mehr Gedächtnis, geübt auf vier Rechnern;1;136.2
 Drei kurze Versuche mit anderen Lernwegen;3;5.1
-Summe;22;705.6
+Angreifer, die nur die KI schlagen wollen;1;12.4
+Summe;23;734.6

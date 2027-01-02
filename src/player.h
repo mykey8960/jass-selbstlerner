@@ -53,6 +53,12 @@ struct SuchP:NetP{Denker d;int W;SuchP(const Brain*x,int w):NetP(x),W(w){d.b=x;}
       if(i&&m==(int)ws.size()){double mu=s/m,se=sqrt(std::max(0.0,s2/m-mu*mu)/m)+0.05;if(mu-se>bd){bd=mu-se;best=cs[i];}}}
     return best;}
 };
+// Hellseher (nur zum Messen der Obergrenze): sieht alle Karten. Bis Karte X jede Karte mit dem Netz zu Ende spielen, danach exakt rechnen.
+struct HellP:NetP{Denker d;Solver sv;int X;HellP(const Brain*x,int k):NetP(x),sv(20),X(k){d.b=x;}
+  int bid(const u64 h[4],int fore,bool ps)override{int be=0,bw=-1;for(int m=0;m<(ps?6:7);m++){Game g;if(m==PUSH){int bb=-1;for(int k=0;k<6;k++){g.start(h,fore,k,true);int q=d.ende(g);if(fore&1)q=157-q;bb=std::max(bb,q);}if(bb>bw){bw=bb;be=m;}continue;}g.start(h,fore,m,ps);int q=d.ende(g);if(fore&1)q=157-q;if(q>bw){bw=q;be=m;}}return be;}
+  int card(const Game&g)override{u64 l=g.legal();if(!(l&(l-1)))return lo(l);int p=g.turn(),x[36];if(g.nh>=X)sv.solveMoves(g,l,x);else for(u64 k=l;k;k&=k-1){Game y=g;y.play(lo(k));x[lo(k)]=d.ende(y);}int b=b_(g,p),c0=b;for(u64 k=l;k;k&=k-1){int c=lo(k);if((p&1)?x[c]<x[b]:x[c]>x[b])b=c;}(void)c0;return b;}
+  int b_(const Game&g,int p){return b->best(g,p);}
+};
 static std::map<std::string,std::shared_ptr<Brain>> brains;
 static Brain* getBrain(const std::string&f){auto&x=brains[f];if(!x){x=std::make_shared<Brain>();if(!x->load(f)){fprintf(stderr,"kann %s nicht laden\n",f.c_str());exit(1);}}return x.get();}
-static Player* mk(const std::string&s){if(s=="random")return new RandomP;if(s.rfind("rechner",0)==0){int w=20,i=2000,x=16;sscanf(s.c_str(),"rechner:%d:%d:%d",&w,&i,&x);return new CalcP(w,i,x);}if(s.rfind("such:",0)==0){size_t q=s.rfind(':');return new SuchP(getBrain(s.substr(5,q-5)),atoi(s.c_str()+q+1));}return new NetP(getBrain(s));}
+static Player* mk(const std::string&s){if(s=="random")return new RandomP;if(s.rfind("rechner",0)==0){int w=20,i=2000,x=16;sscanf(s.c_str(),"rechner:%d:%d:%d",&w,&i,&x);return new CalcP(w,i,x);}if(s.rfind("hell:",0)==0)return new HellP(getBrain(s.substr(5)),12);if(s.rfind("such:",0)==0){size_t q=s.rfind(':');return new SuchP(getBrain(s.substr(5,q-5)),atoi(s.c_str()+q+1));}return new NetP(getBrain(s));}

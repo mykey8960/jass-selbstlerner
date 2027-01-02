@@ -1,0 +1,1 @@
++7.14 ± 0.73  (N=671 Verteilungen x2, 902.9s)  A=such:laeufe/best/g1_e8.bin:100  B=laeufe/best/g1_e8.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 57/55/56/44/14/56/389

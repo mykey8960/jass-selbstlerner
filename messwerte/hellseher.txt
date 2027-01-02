@@ -1,0 +1,1 @@
++40.95 ± 0.68  (N=1537 Verteilungen x2, 50.0s)  A=hell:laeufe/best/g1_e8.bin  B=laeufe/best/g1_e8.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 154/159/146/144/115/215/604

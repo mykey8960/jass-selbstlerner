@@ -60,3 +60,6 @@
 - Lernen vom Vorausdenken: src/denk.cpp (verf=denk). W=100 Verteilungen an Stellen, wo der Schueler schwankt (beste Karte unter 97 %), sonst nur an jeder zehnten. Ziel: eigene Wahrscheinlichkeiten mal exp(Vorteil/1,5). Versuch mit Gruppe g, Vergleich: Gruppe h lernt wie bisher.
 - angriff.sh: Angreifer, lernt nur gegen den eingefrorenen Stand.
 - 09:33: Gruppe g lernt mit verf=denk. Vergleichsstand: laeufe/staende/g1_0082.bin (83,6 Mio Spiele)
+- 2.1., 09:35: Max: spaetestens heute 22 Uhr ist Schluss, dann der ganze Bericht. Plan: besten Spieler gegen 18:30 einfrieren, danach Schlussmessung (Samen 990001), Trainer-Vergleich, Regelheft fertig, Gegenpruefung.
+- Hellseher (sieht alle Karten, hell:NETZ) gegen g1: +41,0 +- 0,7 und +41,2 +- 0,7, also rund 99 zu 58.
+- 09:50: Vorausdenken 100 gegen denselben Stand ohne: +7,14 +- 0,73 (82,1 zu 74,9). Der Posten «Ansager spielt im 2./3. Stich aus» aus der ersten Unterschied-Messung (+1,16) hat sich mit neuen Karten nicht bestaetigt (+0,39 +- 0,26), darum nicht auf der Seite.

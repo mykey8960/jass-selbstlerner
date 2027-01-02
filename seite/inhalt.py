@@ -1,50 +1,28 @@
-PUNKTE=[[90112,-29.47,1.36],[344064,-4.85,1.21],[831488,0.61,1.24],[3802112,1.69,1.14],[9654272,5.0,1.11],[21553152,8.88,0.57],[32362480,9.22,0.56],[45510656,9.80,0.55],[48721920,11.29,0.56],[59470643,11.13,0.52],[74036000,11.36,0.57]]
-KOPF="""Als Vorhand fast nur mit dem Bauer Trumpf machen, dann zuerst Trumpf ziehen, Asse erst danach: Das hat die KI ganz allein herausgefunden. Mit diesem Stil macht sie rund 11 Punkte pro Spiel mehr als ein starker Rechner."""
-STAND="""Stand: 2. Januar 2027, 08:50 Uhr. Die Zahlen sind vorläufig."""
-ZAHLEN="""<div><b>664 Mio</b><span>Spiele gegen sich selbst</span></div>
-<div><b>55</b><span>Spielsituationen mit fünf Schülern geprüft</span></div>
-<div><b>+11</b><span>Punkte pro Spiel mehr als der starke Rechner (± 0,6)</span></div>"""
-REGELN="""<p>Rechts steht, wie viele Punkte es Deiner Partei im Schnitt bringt, wenn Du Dich in dieser Lage an die Regel hältst (grün). Rot heisst: So viel kostet es, wenn Du das tust, wovon die Regel abrät. Geprüft an einigen hundert bis rund 36'000 Stellen pro Regel, mit fünf Schülern. Alle Zahlen gelten für Spiele, in denen alle vier so spielen wie die KI.</p>
-<h3>Ansagen als Vorhand</h3>
-<ul><li><b>Trumpf mit dem Bauer und mindestens 4 Karten.</b> Das sagt sie in 85 bis 94 von 100 Fällen an. Mit Bauer und Nell reichen ihr 3 Karten (83 bis 97 von 100).</li>
-<li><b>Ohne Bauer und Nell nie,</b> auch nicht mit 5 Karten. Mit Nell ohne Bauer bei 4 Karten fast nie, bei 5 Karten in gut einem Drittel der Fälle.</li>
-<li><b>Undenufe mit 3 Sechsern, von denen einer die 7 dabei hat</b> (91 von 100). Zwei Sechser genügen, wenn beide die 7 dabeihaben (71 von 100).</li>
-<li><b>Obenabe ist selten.</b> Es braucht 4 Asse mit einem König dazu (87 von 100) oder 3 Asse mit zwei Königen (70 von 100). 3 Asse ohne König genügen nicht (6 von 100).</li>
-<li><b>Sonst schieben.</b> Das macht sie in 58 von 100 Spielen.</li></ul>
-<h3>Ansagen, wenn der Partner geschoben hat</h3>
-<ul><li>Der Bauer genügt ihr meist schon zu dritt (56 bis 80 von 100), Bauer und Nell fast immer (83 bis 97 von 100).</li>
-<li>Das Nell ohne Bauer braucht 4 Karten (54 bis 66 von 100).</li>
-<li>Undenufe geht schon mit 2 Sechsern, wenn einer die 7 dabei hat (64 von 100).</li></ul>
-<h3>Trumpf ziehen: ja, am Anfang</h3><div class="rg"><div><span><b>Hat Deine Partei Trumpf gemacht, zieh beim ersten Mal Trumpf.</b> So zieht der Ansager. Mit 4 Trümpfen bringt es 5,3, mit 5 Trümpfen 8,3 Punkte.</span><b class="z p"><small>bringt</small>4,6</b></div><div><span><b>Auch der Partner des Ansagers zieht Trumpf,</b> wenn noch niemand gezogen hat.</span><b class="z p"><small>bringt</small>4,1</b></div><div><span><b>Als Partner nicht nochmals ziehen,</b> wenn schon gezogen wurde. Beim Ansager selbst kostet Weiterziehen im Schnitt 3,7 Punkte, es kommt aber auf die Hand an.</span><b class="z m"><small>kostet</small>7,4</b></div><div><span><b>Als Gegner keinen Trumpf anspielen.</b></span><b class="z m"><small>kostet</small>2,2</b></div></div><h3>Asse: erst nach dem Trumpf</h3><div class="rg"><div><span><b>Als Ansager kein Nebenass anspielen, solange noch Trümpfe draussen sind.</b> Beim Partner kostet es 4,4, beim Gegner 2,8 Punkte.</span><b class="z m"><small>kostet</small>6,4</b></div><div><span><b>Sind die Trümpfe draussen weg, bring das Ass.</b> Beim Partner bringt es 2,1 Punkte.</span><b class="z p"><small>bringt</small>0,9</b></div><div><span><b>Bei Obenabe und Undenufe als Gegner: Bock anspielen,</b> also die höchste Karte einer Farbe. Beim Ansager bringt es 2 bis 3 Punkte, bei seinem Partner rund 2.</span><b class="z p"><small>bringt</small>5</b></div><div><span><b>Nie ein Ass wegwerfen, wenn der Gegner sticht.</b> Bei Obenabe kostet es 13 Punkte, bei Undenufe der Sechser auch.</span><b class="z m"><small>kostet</small>5,7</b></div></div><h3>Stechen und Schmieren</h3><div class="rg"><div><span><b>Liegen 10 oder mehr Punkte, stich mit Trumpf,</b> wenn Du als Letzter spielst. Kommt noch jemand nach Dir, sind es 4,8 Punkte.</span><b class="z p"><small>bringt</small>6,2</b></div><div><span><b>Liegen nur 0 bis 3 Punkte, lass den Stich gehen.</b> Auch bei 4 bis 9 Punkten lohnt es sich als Letzter nicht (−2,7).</span><b class="z m"><small>kostet</small>6,8</b></div><div><span><b>Den Partner nicht mit Trumpf überstechen.</b> Je nach Lage kostet es 8 bis 12 Punkte.</span><b class="z m"><small>kostet</small>10</b></div><div><span><b>Schmieren, wenn der Partner sticht und Du Letzter bist.</b> Kommt noch ein Gegner, bringt es nichts (−0,5). Ein Ass, das Bock ist, behältst Du besser (−1,4).</span><b class="z p"><small>bringt</small>3,8</b></div></div><h3>Zusammenspiel</h3><div class="rg"><div><span><b>Farbe des Partners zurückspielen:</b> stimmt, der Gewinn ist aber klein.</span><b class="z p"><small>bringt</small>1,6</b></div><div><span><b>Zu zweit die 7 auf den Sechser des Partners (Undenufe):</b> stimmt für die KI nicht. Beim Sechser des Gegners kostet es sogar 8 Punkte. Mit Menschen kann das anders sein, wenn die 7 als Zeichen abgemacht ist.</span><b class="z m"><small>kostet</small>3,9</b></div></div>"""
-WEITER="""<p><b>Meine Empfehlung: heute Mittag aufhören.</b> Für die Regeln bringt langes Weiterrechnen kaum noch etwas.</p>
-<ul><li><b>Die Regeln stehen fest:</b> Ein Schüler mit nur 9,5 Mio Spielen kommt auf dieselben Aussagen wie der beste. Von 55 geprüften Lagen zeigen nur 2 in die andere Richtung, beide mit weniger als 1 Punkt Unterschied.</li>
-<li><b>Die Spielstärke wächst nur noch langsam:</b> Die beste Gruppe ist seit 8 Uhr nicht mehr messbar stärker geworden.</li></ul>
-<p>Nach dem Stopp kommen die Schlussmessung, der Vergleich mit Deinem Jass-Trainer und die unabhängige Gegenprüfung aller Zahlen.</p>"""
-KURVENTEXT="""<p>Die Kurve zeigt die KI ohne Vorausdenken: zuerst den ersten Versuch, dann den Durchschnitt der Schüler auf dem ersten Rechner. Danach folgt der Durchschnitt von je zwei starken Schülern. Die zwei letzten Punkte sind die erste Gruppe allein, zuletzt 11,4 Punkte (± 0,6).</p>
-<p><b>Stand kurz vor 9 Uhr:</b> Die erste Gruppe steht praktisch still. Gegenüber 7 Uhr hat sie 0,2 Punkte pro Spiel gewonnen (± 0,04), und das alles schon vor 8 Uhr. Die zweite Gruppe mit dem grösseren Netz ist seit 5 Uhr um 0,7 Punkte stärker geworden (± 0,05). Sie liegt noch 0,5 Punkte hinter der ersten.</p>
-<h3>Vorausdenken bringt noch einmal rund 4 Punkte</h3>
-<p>Vor jeder Karte stellt sich die KI 100 mögliche Verteilungen vor und spielt sie in Gedanken zu Ende. Gemessen um Mitternacht: Ohne Vorausdenken lag der gemeinsame Schüler bei 9,4 Punkten (± 0,8), mit Vorausdenken bei 13,8 (± 1,3). Das ist mit neuen Karten bestätigt.</p>"""
-ERKENNTNISSE="""<h3>Ohne den Trumpf-Bauer sagt sie vierblättrig nicht an</h3>
-<p>So oft wählt die Vorhand eine Farbe mit genau vier Karten als Trumpf. Gezeigt ist der Durchschnitt von sechs Schülern, die unabhängig voneinander bei null begonnen haben. Sie weichen höchstens 2 von 100 davon ab. Gemessen an 100'000 Händen.</p>
-<div class="bal" data-max="100" data-e="%" data-w="Bauer und Nell=98.6;Nur Bauer=88.4;Nur Nell=1.6;Keines von beiden=0"></div>
-<p>Muss der Partner nach dem Schieben wählen, ist es anders: Dann nimmt er die vierblättrige Farbe mit Nell ohne Bauer in 59 bis 64 von 100 Fällen.</p>
-<h3 style="margin-top:36px">Sie schiebt mehr als jedes zweite Mal</h3>
-<p>Die Vorhand schiebt je nach Schüler in 56 bis 60 von 100 Spielen. Obenabe sagt sie fast nie selbst an (1 von 100), Undenufe in 6 bis 8 von 100.</p>
-<div class="zwei" style="margin-top:26px"><div><h3>Diese Hand schiebt sie</h3><div class="hand" data-k="SAss,S6,HAss,HKönig,H8,H6,KKönig,K7,E7"></div>
-<p>So viele eigene Punkte erwartet sie je Ansage:</p><div class="bal" data-max="157" data-w="Schieben=116;Obenabe=111;Undenufe=104;Herz=99;Schaufel=77;Kreuz=73;Ecken=58"></div></div>
-<div><h3>Hier macht sie Schaufel</h3><div class="hand" data-k="SAss,SBauer,S9,KBauer,K10,EAss,EDame,E10,E8"></div>
-<p>So viele eigene Punkte erwartet sie je Ansage:</p><div class="bal" data-max="157" data-w="Schaufel=123;Schieben=105;Ecken=99;Obenabe=97;Kreuz=94;Undenufe=53;Herz=50"></div></div></div>
-<p>Die erwarteten Punkte sind die eigene Schätzung eines der beiden stärksten Schüler. Drei Karten mit Bauer, Nell und Ass genügen ihr also.</p>
-<h3 style="margin-top:36px">Fremde Partner verstehen sich fast sofort</h3>
-<p>Die beiden stärksten Schüler sind sich nie begegnet. Als Partner spielen sie gleich gut wie ein eingespieltes Paar (Unterschied 0,0 ± 0,1 Punkte pro Spiel). Die KI hat also keine Geheimsprache gelernt. Das ist wichtig, damit ihre Erkenntnisse auch Dir etwas nützen.</p>"""
-FEHL="""<ul><li><b>Der neue Lernweg scheiterte zuerst.</b> In der ersten Fassung sollte der Schüler für jede Karte die Punkte schätzen, statt nur die beste zu wählen. Danach spielte er 3,3 Punkte pro Spiel schlechter (± 0,1). Die zweite, sanftere Fassung brachte im kurzen Test 0,1 Punkte (± 0,05), mit einem Zehntel der Rechenzeit der ersten Gruppe.</li>
-<li><b>Zu festes Vorausdenken schadet.</b> In der ersten Fassung nahm die KI an, dass alle so spielen wie sie selbst. Gegen die Messlatte fiel ihr Vorsprung damit von 8,7 auf 1,3 Punkte (± 1,2). Seit sie vorsichtiger annimmt, hilft das Vorausdenken.</li>
-<li><b>Gemeinsames Lernen mit grossen Schritten brachte nichts.</b> Erst mit viel kleineren Schritten hat es geholfen. Jetzt liegt der gemeinsame Schüler vor allen anderen.</li>
-<li>Die Messlatte sollte jede Verteilung exakt durchrechnen. Bei vollen Händen dauert das mehrere Sekunden pro Verteilung. In den ersten vier Stichen spielt sie die Karten darum sehr oft durch und rechnet erst danach exakt.</li>
-<li>Vier Lernvarianten sind angetreten. Die schwächste verlor gegen die beste mit 3,1 Punkten pro Spiel (± 0,2) und ist ausgeschieden.</li>
-<li>Grössere Netze bringen bisher nur wenig. Mit gleich vielen Spielen sind sie leicht besser, dafür brauchen sie mehr Zeit pro Spiel.</li>
-<li>Das zweite Lernverfahren (Deep Monte Carlo) ist ausgeschieden. Es verlor nach 18 Mio Spielen mit 1,6 Punkten pro Spiel (± 0,2) gegen Schüler 1, der nur 5 Mio gespielt hatte.</li></ul>"""
-NAECHST="""<ul><li>Stopp oder weiter, je nach Deiner Antwort. Bis dahin lernen beide Gruppen weiter.</li>
-<li>Gegen 11 Uhr messe ich die Spielstärke nochmals.</li>
-<li>Danach Schlussmessung, Vergleich mit dem Jass-Trainer, Gegenprüfung und Endbericht.</li></ul>"""
-FRAGEN="""<p>Soll ich heute Mittag mit dem Lernen aufhören und den Endbericht machen? Antworte einfach im Chat.</p>"""
+# Inhalte der Seite. Zahlen kommen wo moeglich direkt aus messwerte/, damit nichts abgeschrieben werden muss.
+import re
+def n1(v,s=1):return f'{v:.{s}f}'.replace('.',',')
+def paar(d,se):return f'<b>{n1(78.5+d/2)} zu {n1(78.5-d/2)}</b><small>± {n1(se/2,2 if se<.2 else 1)}</small>'
+def ar(f,a,b=None):
+    for l in open('messwerte/'+f):
+        m=re.match(r'([+-][\d.]+) ± ([\d.]+) +\(N=(\d+).*A=(\S+) +B=(\S+)',l)
+        if m and a in m[4] and (b is None or b in m[5]):yield float(m[1]),float(m[2]),int(m[3])
+def mittel(xs):
+    xs=list(xs);N=sum(x[2] for x in xs);return sum(x[0]*x[2] for x in xs)/N,sum((x[1]*x[2])**2 for x in xs)**.5/N,N
+def tsd(n):return f'{n:,}'.replace(',',"'")
+# Regeln: zwei Messungen mit verschiedenen Karten, zusammengelegt
+def regelmessung(*fs):
+    Q={};sp=0
+    for f in fs:
+        sp+=int(open(f).readline().split()[0])
+        for l in open(f):
+            m=re.match(r'(.*?) +n= *(\d+) +([+-][\d.]+) ± ([\d.]+) .*besser +(\d+)% schlechter +(\d+)% +KI macht es +(\d+)%',l)
+            if m:Q.setdefault(m[1],[]).append([float(x) for x in m.groups()[1:]])
+    R={}
+    for k,v in Q.items():
+        n=sum(x[0] for x in v);w=lambda i:sum(x[0]*x[i] for x in v)/n
+        R[k]=(int(n),w(1),sum((x[0]*x[2])**2 for x in v)**.5/n,w(3),w(4),w(5))
+    return R,sp
+R,SP=regelmessung('messwerte/regeln_best1.txt','messwerte/regeln_best2.txt')
+exec(open('seite/heft.py').read())
+exec(open('seite/kapitel.py').read())
+exec(open('seite/rest.py').read())

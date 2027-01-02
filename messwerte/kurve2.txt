@@ -1,0 +1,8 @@
++0.37 ± 0.04  (N=120000 Verteilungen x2, 206.7s)  A=laeufe/staende/g1_eigen_0102_0718.bin  B=laeufe/e7/g1.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 10314/10389/10416/10281/1865/8439/68296
++0.18 ± 0.04  (N=120000 Verteilungen x2, 208.1s)  A=laeufe/staende/g1_eigen_0102_0616.bin  B=laeufe/e7/g1.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 10250/10323/10334/10215/1673/8291/68914
++0.10 ± 0.03  (N=120000 Verteilungen x2, 241.0s)  A=laeufe/staende/g1_eigen_0102_0515.bin  B=laeufe/e7/g1.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 10211/10251/10270/10142/2117/8167/68842
++0.50 ± 0.04  (N=120000 Verteilungen x2, 243.7s)  A=laeufe/staende/g1_eigen_0102_0819.bin  B=laeufe/e7/g1.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 10241/10244/10311/10172/1989/8221/68822
++0.44 ± 0.04  (N=120000 Verteilungen x2, 211.5s)  A=laeufe/staende/g1_eigen_0102_0819.bin  B=laeufe/staende/g1_eigen_0102_0515.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 10311/10263/10331/10302/1948/8092/68753
++0.32 ± 0.04  (N=120000 Verteilungen x2, 213.4s)  A=laeufe/staende/g1_eigen_0102_0718.bin  B=laeufe/staende/g1_eigen_0102_0414.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 10501/10343/10359/10532/1835/8448/67982
++0.23 ± 0.04  (N=120000 Verteilungen x2, 193.7s)  A=laeufe/staende/g1_eigen_0102_0616.bin  B=laeufe/staende/g1_eigen_0102_0414.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 10264/10339/10343/10259/1672/8118/69005
++0.26 ± 0.04  (N=120000 Verteilungen x2, 234.8s)  A=laeufe/staende/h1_0062.bin  B=laeufe/staende/h1_eigen_0102_0606.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 9966/10046/10021/9942/1898/8354/69773

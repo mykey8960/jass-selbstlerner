@@ -1,0 +1,62 @@
+3 Ansager zieht zuerst Trumpf ab so vielen Truempfen
+0 Ansager mit Bauer und Nell: 0 Bauer 1 Nell 2 kleiner
+0 Ansager nur mit Bauer: 0 Bauer 1 kleiner
+1 Ansager ohne Bauer: 0 kleinster 1 groesster
+1 Partner zieht zuerst ab so vielen
+0 Partner zieht mit: 0 kleinstem 1 groesstem 2 groesstem nur wenn Bauer
+3 Ansager zieht weiter ab so vielen
+3 Ansager zieht weiter mit 2 wenn genau so viele draussen (0 nie)
+1 Ansager zieht weiter, wenn Partner keinen mehr hat und hoechster bei Dir
+0 Weiterziehen mit: 0 Bock sonst klein 1 klein 2 groesster
+3 Partner zieht weiter ab so vielen (6=nie)
+6 Gegner zieht Trumpf ab so vielen (6=nie)
+1 kein Trumpf, wenn nur der Partner noch hat
+2 Ansager Bock ab Stich
+3 Partner Bock ab Stich
+6 Gegner Bock ab Stich
+1 Bock frueher, wenn kein Gegner stechen kann
+3 Bock aus: 0 laengster 1 kuerzester 2 teuerster 3 billigster
+2 ohne Trumpf: Ansager Bock ab Stich
+1 ohne Trumpf: Partner Bock ab Stich
+0 ohne Trumpf: Gegner Bock ab Stich
+1 ohne Trumpf: Bock aus 0 laengster 1 kuerzester
+0 Partner anspielen, was er stechen kann (1 Partnerrolle 2 alle)
+3 Partnerfarbe zurueck (0 nie 1 Trumpf 2 ohne 3 immer)
+1 Partnerfarbe mit 0 tief 1 hoch
+0 Partnerfarbe ohne Bockkarte
+0 sonst Farbe: 0 laengste 1 kuerzeste 2 mit meisten draussen
+1 sonst keine Farbe der Gegner
+0 sonst keine Farbe mit eigenem Bock
+0 sonst 0 tief 1 hoch (Trumpf)
+0 sonst 0 tief 1 hoch (ohne)
+1 sonst keine Einzelkarte
+1 Schmieren: 0 nur Letzter 1 auch wenn Partner sicher 2 immer
+0 Schmieren auch mit Bock, wenn Letzter
+1 Partner zieht Trumpf: teuren geben (1 Partner 2 beide)
+3 Partner unsicher, Dritter: Bock legen (0 nie 1 Trumpf 2 ohne 3 immer)
+6 Partner unsicher, Dritter: stechen ab Punkten
+0 Letzter: mit Nebenkarte nehmen ab Punkten
+2 Letzter: Bock nehmen ab Punkten
+8 Letzter: stechen ab Punkten
+0 Dritter: mittlere Karte nehmen ab Punkten
+0 Dritter: Bock nehmen ab Punkten Trumpf
+0 Dritter: Bock nehmen ab Punkten ohne
+2 Dritter: stechen ab Punkten
+0 Zweiter: mittlere Karte nehmen ab Punkten
+0 Zweiter: Bock nehmen ab Punkten Trumpf
+10 Zweiter: Bock nehmen ab Punkten ohne
+4 Zweiter: stechen ab Punkten
+0 stechen mit 0 tiefstem 1 hoechstem
+1 wegwerfen: Zehner sparen
+3 wegwerfen: Zweithoechste zu zweit schuetzen (1 Trumpf 2 ohne 3 immer)
+0 wegwerfen: Farbe mit Bock schuetzen
+0 wegwerfen aus 0 laengster 1 kuerzester (Trumpf)
+0 wegwerfen aus 0 laengster 1 kuerzester (ohne)
+1 bekennen: Zehner sparen
+0 Trumpf verlangt: uebernehmen wenn moeglich ab Punkten (Gegner hat Stich)
+0 Trumpf verlangt: uebernehmen mit 0 tiefstem 1 hoechstem
+2 Trumpf verlangt: Bauer sparen unter Punkten
+1 Mit Trumpf ansagen wie Tabelle
+0 Ansager: nach Trumpf Nebenkarte hoch statt tief
+0 letzte Trumpfkarte sparen beim Weiterziehen
+0 Partnerfarbe vor Bock

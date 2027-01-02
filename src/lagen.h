@@ -7,7 +7,7 @@ struct Reg{std::string name;u64 R,O;};
 #define ADD(n,R_,O_) {u64 R=(R_)&l,O=(O_)&l;if(R&&O)v.push_back({n,R,O});}
 static void fein_an(const Game&g,u64 l,std::vector<Reg>&v){Lage x=lage(g);int p=x.p;std::string wer=x.d==0?"Ansager":x.d==2?"Partner":"Gegner";auto Z=[](int k,int m){return k>=m?std::to_string(m)+"+":std::to_string(k);};
   if(x.tm&&x.nT&&x.aus&&!(x.d&1)){bool zog=gezogen(g);int q=(p+2)&3;u64 dr=x.T&~g.played&~x.h;bool geg=((g.can[(p+1)&3]|g.can[(p+3)&3])&dr),par=g.can[q]&dr;bool hoch=x.h&x.T&x.bock;
-    if(zog){std::string a="F Trumpf weiterziehen | "+wer+", ";ADD(a+(geg?"ein Gegner kann noch Trumpf haben":"nur der Partner kann noch Trumpf haben"),x.T,x.nt);
+    if(zog){std::string a="F Trumpf weiterziehen | "+wer+", ";ADD(a+(geg?"ein Gegner kann noch Trumpf haben":"nur der Partner kann noch Trumpf haben"),x.T,x.nt);if(geg&&x.d==2)ADD("F Trumpf weiterziehen | Partner mit "+Z(x.nT,3)+" eigenen",x.T,x.nt);
       if(geg&&x.d==0){ADD(a+Z(x.nT,4)+" eigene, "+Z(x.aus,4)+" draussen, "+(hoch?"hoechster Trumpf bei Dir":"hoechster Trumpf nicht bei Dir"),x.T,x.nt);ADD(a+(par?"Partner kann Trumpf haben, ":"Partner hat keinen mehr, ")+(hoch?"hoechster bei Dir":"hoechster nicht bei Dir"),x.T,x.nt);}}
     if(x.d==0&&g.trick<3){u64 b=1ULL<<(g.trump*9+8),n=b>>1,as=b>>2;if(!zog){if((x.h&b)&&(x.h&n))ADD("F Womit ziehen | Bauer und Nell in der Hand: Bauer statt anderer Trumpf",b,x.T&~b);
         if((x.h&b)&&!(x.h&n))ADD("F Womit ziehen | nur Bauer: Bauer statt anderer Trumpf",b,x.T&~b);if(!(x.h&b)&&(x.h&n))ADD("F Womit ziehen | nur Nell: kleiner Trumpf statt Nell",x.T&~n,n);if(!(x.h&b)&&!(x.h&n)&&(x.h&as))ADD("F Womit ziehen | Ass ohne Bauer und Nell: Ass statt kleiner",as,x.T&~as);}

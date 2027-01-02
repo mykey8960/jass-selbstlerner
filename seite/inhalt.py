@@ -22,7 +22,7 @@ def regelmessung(*fs):
         n=sum(x[0] for x in v);w=lambda i:sum(x[0]*x[i] for x in v)/n
         R[k]=(int(n),w(1),sum((x[0]*x[2])**2 for x in v)**.5/n,w(3),w(4),w(5))
     return R,sp
-R,SP=regelmessung('messwerte/regeln_best1.txt','messwerte/regeln_best2.txt')
+R,SP=regelmessung('messwerte/regeln_best1.txt','messwerte/regeln_best2.txt','messwerte/regeln_best3.txt')
 exec(open('seite/heft.py').read())
 exec(open('seite/kapitel.py').read())
 exec(open('seite/rest.py').read())

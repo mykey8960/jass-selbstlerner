@@ -1,0 +1,60 @@
+A Ansage Vorhand                                     anders   0.0% (      0 von    15000)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+A Ansage nach dem Schieben                           anders   0.0% (      0 von     8558)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+B alle Karten                                        anders  42.9% ( 174090 von   405426)  pro Fall +2.05 ± 0.03  pro Spiel +23.782
+C Obenabe, Abwerfen                                  anders  46.0% (   4233 von     9202)  pro Fall +1.30 ± 0.21  pro Spiel +0.367
+C Obenabe, Ausspielen                                anders  50.8% (   3685 von     7256)  pro Fall +3.11 ± 0.33  pro Spiel +0.763
+C Obenabe, Farbe bekennen                            anders  38.9% (   2651 von     6821)  pro Fall +1.28 ± 0.33  pro Spiel +0.226
+C Trumpf, Abwerfen                                   anders  50.9% (  34070 von    66902)  pro Fall +1.23 ± 0.05  pro Spiel +2.799
+C Trumpf, Ausspielen                                 anders  46.2% (  42984 von    92976)  pro Fall +2.13 ± 0.07  pro Spiel +6.107
+C Trumpf, Farbe bekennen                             anders  33.8% (  44123 von   130621)  pro Fall +2.57 ± 0.06  pro Spiel +7.546
+C Trumpf, Stechen oder abwerfen                      anders  46.0% (  12707 von    27610)  pro Fall +2.39 ± 0.10  pro Spiel +2.021
+C Undenufe, Abwerfen                                 anders  54.3% (  13804 von    25427)  pro Fall +1.04 ± 0.12  pro Spiel +0.956
+C Undenufe, Ausspielen                               anders  48.6% (   9607 von    19768)  pro Fall +3.29 ± 0.22  pro Spiel +2.110
+C Undenufe, Farbe bekennen                           anders  33.0% (   6226 von    18843)  pro Fall +2.14 ± 0.21  pro Spiel +0.887
+D Ansager, Abwerfen, Stich 1                         anders  71.7% (     66 von       92)  pro Fall +3.91 ± 2.31  pro Spiel +0.017
+D Ansager, Abwerfen, Stich 2-3                       anders  68.5% (    501 von      731)  pro Fall +3.43 ± 0.93  pro Spiel +0.115
+D Ansager, Abwerfen, Stich 4-6                       anders  47.3% (   1071 von     2266)  pro Fall +2.83 ± 0.47  pro Spiel +0.202
+D Ansager, Abwerfen, Stich 7-9                       anders  22.6% (    710 von     3144)  pro Fall +0.92 ± 0.27  pro Spiel +0.044
+D Ansager, Ausspielen, Stich 1                       anders  43.6% (   2807 von     6442)  pro Fall +3.33 ± 0.41  pro Spiel +0.624
+D Ansager, Ausspielen, Stich 2-3                     anders  59.5% (  10240 von    17211)  pro Fall +3.20 ± 0.18  pro Spiel +2.182
+D Ansager, Ausspielen, Stich 4-6                     anders  47.6% (   9366 von    19675)  pro Fall +2.49 ± 0.15  pro Spiel +1.557
+D Ansager, Ausspielen, Stich 7-9                     anders  25.5% (   3169 von    12406)  pro Fall +2.12 ± 0.20  pro Spiel +0.447
+D Ansager, Farbe bekennen, Stich 1                   anders  48.1% (   3745 von     7782)  pro Fall +3.00 ± 0.29  pro Spiel +0.750
+D Ansager, Farbe bekennen, Stich 2-3                 anders  39.0% (   3820 von     9793)  pro Fall +2.96 ± 0.26  pro Spiel +0.754
+D Ansager, Farbe bekennen, Stich 4-6                 anders  34.5% (   4739 von    13752)  pro Fall +3.02 ± 0.18  pro Spiel +0.955
+D Ansager, Farbe bekennen, Stich 7-9                 anders  27.6% (   1276 von     4616)  pro Fall +3.91 ± 0.28  pro Spiel +0.332
+D Ansager, Stechen oder abwerfen, Stich 1            anders  82.6% (    114 von      138)  pro Fall +1.33 ± 1.49  pro Spiel +0.010
+D Ansager, Stechen oder abwerfen, Stich 2-3          anders  63.5% (    893 von     1407)  pro Fall +1.90 ± 0.47  pro Spiel +0.113
+D Ansager, Stechen oder abwerfen, Stich 4-6          anders  47.3% (   3411 von     7217)  pro Fall +1.95 ± 0.18  pro Spiel +0.444
+D Ansager, Stechen oder abwerfen, Stich 7-9          anders  35.6% (   2642 von     7414)  pro Fall +2.50 ± 0.14  pro Spiel +0.440
+D Gegner, Abwerfen, Stich 1                          anders  77.6% (   2120 von     2731)  pro Fall +0.22 ± 0.30  pro Spiel +0.031
+D Gegner, Abwerfen, Stich 2-3                        anders  74.7% (  10250 von    13719)  pro Fall +0.73 ± 0.13  pro Spiel +0.496
+D Gegner, Abwerfen, Stich 4-6                        anders  56.4% (  15270 von    27057)  pro Fall +0.82 ± 0.08  pro Spiel +0.838
+D Gegner, Abwerfen, Stich 7-9                        anders  33.8% (   8565 von    25314)  pro Fall +0.87 ± 0.05  pro Spiel +0.496
+D Gegner, Ausspielen, Stich 2-3                      anders  69.1% (   5446 von     7887)  pro Fall +1.73 ± 0.23  pro Spiel +0.630
+D Gegner, Ausspielen, Stich 4-6                      anders  63.2% (   8441 von    13357)  pro Fall +2.21 ± 0.15  pro Spiel +1.242
+D Gegner, Ausspielen, Stich 7-9                      anders  29.8% (   2653 von     8909)  pro Fall +1.41 ± 0.18  pro Spiel +0.250
+D Gegner, Farbe bekennen, Stich 1                    anders  31.9% (   5900 von    18519)  pro Fall +1.87 ± 0.21  pro Spiel +0.734
+D Gegner, Farbe bekennen, Stich 2-3                  anders  34.8% (   8404 von    24166)  pro Fall +2.31 ± 0.16  pro Spiel +1.297
+D Gegner, Farbe bekennen, Stich 4-6                  anders  31.0% (   8986 von    29031)  pro Fall +2.07 ± 0.12  pro Spiel +1.241
+D Gegner, Farbe bekennen, Stich 7-9                  anders  27.1% (   3142 von    11587)  pro Fall +2.44 ± 0.16  pro Spiel +0.510
+D Gegner, Stechen oder abwerfen, Stich 1             anders  73.4% (    113 von      154)  pro Fall +1.81 ± 1.60  pro Spiel +0.014
+D Gegner, Stechen oder abwerfen, Stich 2-3           anders  69.6% (    904 von     1299)  pro Fall +2.65 ± 0.48  pro Spiel +0.160
+D Gegner, Stechen oder abwerfen, Stich 4-6           anders  52.9% (   1976 von     3733)  pro Fall +2.77 ± 0.27  pro Spiel +0.364
+D Gegner, Stechen oder abwerfen, Stich 7-9           anders  37.7% (    738 von     1956)  pro Fall +4.23 ± 0.32  pro Spiel +0.208
+D Partner, Abwerfen, Stich 1                         anders  52.0% (    345 von      664)  pro Fall +2.73 ± 0.87  pro Spiel +0.063
+D Partner, Abwerfen, Stich 2-3                       anders  74.9% (   4454 von     5947)  pro Fall +3.43 ± 0.23  pro Spiel +1.018
+D Partner, Abwerfen, Stich 4-6                       anders  56.8% (   5672 von     9978)  pro Fall +1.77 ± 0.16  pro Spiel +0.670
+D Partner, Abwerfen, Stich 7-9                       anders  31.2% (   3083 von     9888)  pro Fall +0.65 ± 0.10  pro Spiel +0.133
+D Partner, Ausspielen, Stich 1                       anders  49.7% (   4252 von     8558)  pro Fall +2.80 ± 0.31  pro Spiel +0.793
+D Partner, Ausspielen, Stich 2-3                     anders  64.1% (   3142 von     4902)  pro Fall +2.79 ± 0.30  pro Spiel +0.585
+D Partner, Ausspielen, Stich 4-6                     anders  40.0% (   4784 von    11968)  pro Fall +1.76 ± 0.20  pro Spiel +0.560
+D Partner, Ausspielen, Stich 7-9                     anders  22.8% (   1976 von     8685)  pro Fall +0.83 ± 0.20  pro Spiel +0.110
+D Partner, Farbe bekennen, Stich 1                   anders  27.9% (   1013 von     3634)  pro Fall +2.62 ± 0.46  pro Spiel +0.177
+D Partner, Farbe bekennen, Stich 2-3                 anders  41.9% (   5877 von    14020)  pro Fall +2.47 ± 0.19  pro Spiel +0.969
+D Partner, Farbe bekennen, Stich 4-6                 anders  32.5% (   4689 von    14428)  pro Fall +2.16 ± 0.17  pro Spiel +0.674
+D Partner, Farbe bekennen, Stich 7-9                 anders  28.4% (   1409 von     4957)  pro Fall +2.85 ± 0.26  pro Spiel +0.267
+D Partner, Stechen oder abwerfen, Stich 1            anders  58.3% (      7 von       12)  pro Fall +3.71 ± 6.18  pro Spiel +0.002
+D Partner, Stechen oder abwerfen, Stich 2-3          anders  67.6% (    377 von      558)  pro Fall +2.70 ± 0.66  pro Spiel +0.068
+D Partner, Stechen oder abwerfen, Stich 4-6          anders  50.3% (   1131 von     2250)  pro Fall +1.59 ± 0.30  pro Spiel +0.120
+D Partner, Stechen oder abwerfen, Stich 7-9          anders  27.2% (    401 von     1472)  pro Fall +2.92 ± 0.39  pro Spiel +0.078

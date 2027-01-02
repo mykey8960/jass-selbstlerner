@@ -12,7 +12,8 @@ def az(w,l,k):
     n,s=AN[w,l,k];return str(round(s/n)) if n>=200 else '–'
 def atab(w,t):
     return f'<h4 style="margin:18px 0 4px">{t}</h4><table class="tab"><tr><th>Trümpfe</th><th>Bauer und Nell</th><th>nur Bauer</th><th>nur Nell</th><th>keines</th></tr>'+''.join(f'<tr><td>{l if l<6 else "6 und mehr"}</td>'+''.join(f'<td>{az(w,l,k)}</td>' for k in ('Bauer+Nell','nur Bauer','nur Nell','keines'))+'</tr>' for l in (2,3,4,5,6))+'</table>'
-HEFTSP=''
+RS=next(ar('regelspieler_punkte.txt','regel:','best/g1'));RR=next(ar('regelspieler_punkte.txt','regel:','rechner'));RZ=next(ar('regelspieler_punkte.txt','regel:','random'))
+HEFTSP=f'<h3>Wie gut spielt man nur mit dem Heft?</h3><p>Ich habe einen Spieler gebaut, der nur nach diesem Heft ansagt und spielt. Wo keine Regel passt, nimmt er einfache Vorgaben, etwa: tiefe Karte aus der längsten Farbe.</p><table class="tab"><tr><th>Der Heft-Spieler gegen</th><th>Punkte pro Spiel</th><th>Spiele</th></tr>'+''.join(f'<tr><td>{t}</td><td>{paar(x[0],x[1])}</td><td>{tsd(2*x[2])}</td></tr>' for t,x in (('einen Spieler, der irgendeine erlaubte Karte legt',RZ),('den starken Rechner',RR),('die KI',RS)))+f'</table><p>Dem Heft fehlen also noch {n1(-RS[0]/2)} Punkte pro Spiel auf die KI. Die Ansage ist daran kaum schuld. Die Punkte gehen beim Spielen verloren, verteilt auf viele kleine Entscheide. Am meisten fehlt beim Zugeben in der verlangten Farbe, danach beim Ausspielen.</p>'
 # Punkterechnung fuer die Ansage aus laeufe/*.ansage (Zeilen: Vorhand 7, geschoben 7)
 AG=[[float(v) for v in l.split()] for l in open('messwerte/ansage_punkte.txt')]
 _log=open('messwerte/ansage_punkte.log').read();ANG=re.findall(r'Tabelle ([\d.]+), KI ([\d.]+), gleich (\d+)%',_log) # Vorhand, geschoben

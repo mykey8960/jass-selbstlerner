@@ -45,3 +45,5 @@
 - Etappe 5 (2.1., 00:15): Rangliste messwerte/runde_e5.txt. u1 und u2 vorn, schlagen ihren Stand e4 um 0,94 +- 0,13 und 0,68 +- 0,12. Gruppe trotz fuenf Rechnern rund 0,5 dahinter: groessere Schritte (lr 0.001) waren falsch. Jetzt kleine Schritte (lr rund 0.00015, lrhalb 15 Mio, lrmin 0.00003).
 - u3 (Netz 512,512) ist je Spiel besser als u1: mit 26,3 Mio Spielen +0,60 +- 0,14 gegen u1 mit 26,7 Mio. Groessere Netze koennten also weiter kommen.
 - Gegen die Messlatte (messwerte/etappe5.txt): g5 +9,4 +- 0,8, u2 +10,2 +- 0,8. Vorausdenken GLAUBE=0.3 W=100 mit g5 auf neuen Karten +13,7 +- 1,7 und +13,9 +- 1,9. Damit bestaetigt: der Endspieler denkt voraus.
+- Etappe 6 (2.1., 02:55): messwerte/runde_e6.txt. Gruppe mit kleinen Schritten: g5 schlaegt seinen Stand e5 um 1,72 +- 0,14 und fuehrt mit rund 0,7 vor u1. Allein: u1 +0,50, u2 +0,36, u3 +0,49, u4 +0,70 gegen eigene e5-Staende. Gegen die Messlatte (ohne Vorausdenken): g5 +11,5, u1 +11,0, u3 +10,6, u2 +9,6 (je +- 0,8).
+- u1 bis u4 eingefroren (unabhaengige Schueler fuer die Auswertung). Ihre vier Rechner bilden die zweite Gruppe h1 bis h4: groesseres Netz (512,512), Start von u3, gleiche kleine Schritte.

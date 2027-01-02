@@ -3,7 +3,7 @@
 cd "$(dirname "$0")"; export OMP_NUM_THREADS=1; D=laeufe/$1; mkdir -p $D
 while read -r n opt; do [ -n "$n" ] && cp laeufe/$n/stand.bin $D/$n.bin; done < schueler.txt
 for f in steuerung/u*.txt; do u=$(basename $f .txt); [ -f steuerung/STOPP-$u ] && continue; git fetch -q origin sicherung-$u && git show FETCH_HEAD:laeufe/$u/stand.bin > $D/$u.bin; done
-for g in $(cat steuerung/gruppe.txt); do git fetch -q origin sicherung-$g && git show FETCH_HEAD:laeufe/$g/stand.bin > $D/$g.bin; done
+for g in $(cat steuerung/gruppe.txt steuerung/gruppe-h.txt); do git fetch -q origin sicherung-$g && git show FETCH_HEAD:laeufe/$g/stand.bin > $D/$g.bin; done
 K=$(ls $D | sed 's/.bin//'); for a in $K; do for b in $K; do [ $a \< $b ] && echo "$D/$a.bin $D/$b.bin $3 $2"; done; for r in s1_e1 $REFS; do echo "$D/$a.bin laeufe/$r.bin $3 $2"; done; done | xargs -P4 -L1 ./arena > messwerte/runde_$1.txt
 python3 - $D messwerte/runde_$1.txt <<'P'
 import sys,re,struct,collections

@@ -72,3 +72,5 @@
 - 11:05: Angreifer an1 misslungen (-3,0, zu grosse Schritte 0,0003). Neuer Versuch mit angriff2.sh (feinerer Lernweg, Schritt 0,0001). Vorausdenken 1000 Verteilungen: +11,28±0,71 und +10,21±0,80.
 - 11:15: Zurueckspielen geklaert (gl_03, gl_1): Mit scharfer Annahme ueber die verdeckten Karten (1,0) weichen gedachte und echte Verteilungen an vielen Stellen ab, mit vorsichtiger (0,3) kaum. Regel 13: gedacht +1,14±0,07, echt +1,57±0,14. Nicht mehr unsicher. Bock anspielen frueh: gleiches Vorzeichen in allen Messungen.
 - Neuer Lernweg nach 95 Min: +0,10±0,03 Differenz gegen g1_0082. Bisheriger (h) in der gleichen Stunde +0,03±0,05. Puffer auf 600000 erhoeht.
+- 11:30: Seite mit Regelheft (30 Regeln, Beispiele, Gegenprobe, Heft-Spieler 70,0:87,0 gegen KI, 75,2:81,8 gegen starken Rechner) nach Gegenpruefung durch frischen Unteragenten korrigiert und aktualisiert. Regeln 12, 20, 29 genauer gefasst, alles neu gemessen (regelmessung.sh, Samen 950200).
+- Kontrolle 10:23 UTC: alles lebt (g1-g5, h1-h3 lernen vom Vorausdenken, h4 Angreifer an2).

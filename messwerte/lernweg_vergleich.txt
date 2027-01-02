@@ -1,0 +1,3 @@
+# Differenz gegen g1_0082 (08:26 UTC), 100000 Verteilungen x2, Samen 925006
+bisheriger Weg: 06:16 -0.29 ± 0.04 | 07:18 -0.16 ± 0.04 | 08:19 0.00  (also rund +0.13 bis +0.16 pro Stunde)
+neuer Weg (Vorausdenken 100): nach 95 Min +0.10 ± 0.03 | nach 2 Std +0.09 ± 0.03

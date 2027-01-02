@@ -1,0 +1,8 @@
++0.25 ± 0.07  (N=40000 Verteilungen x2, 33.7s)  A=laeufe/e8/g3.bin  B=laeufe/g1_vor.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 3429/3343/3452/3435/674/2933/22734
++0.18 ± 0.07  (N=40000 Verteilungen x2, 33.7s)  A=laeufe/e8/g5.bin  B=laeufe/g1_vor.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 3456/3434/3424/3392/666/2835/22793
++0.23 ± 0.07  (N=40000 Verteilungen x2, 44.6s)  A=laeufe/e8/g1.bin  B=laeufe/g1_vor.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 3369/3375/3370/3347/687/2852/23000
++0.64 ± 0.07  (N=40000 Verteilungen x2, 63.0s)  A=laeufe/e8/h1.bin  B=laeufe/h1_e7.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 3438/3376/3425/3242/594/2825/23100
++0.53 ± 0.08  (N=40000 Verteilungen x2, 51.2s)  A=laeufe/e8/g1.bin  B=laeufe/e8/h1.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 3456/3421/3417/3295/715/2898/22798
++0.70 ± 0.07  (N=40000 Verteilungen x2, 59.0s)  A=laeufe/e8/h2.bin  B=laeufe/h1_e7.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 3428/3537/3448/3441/629/2674/22843
++0.39 ± 0.09  (N=40000 Verteilungen x2, 51.5s)  A=laeufe/e8/g3.bin  B=laeufe/e8/h2.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 3464/3426/3364/3483/705/3009/22549
++0.08 ± 0.06  (N=40000 Verteilungen x2, 33.8s)  A=laeufe/e8/g1.bin  B=laeufe/e8/g5.bin  Ansagen A S/H/K/E/Ob/Un/Schieb 3394/3418/3442/3299/721/2920/22806

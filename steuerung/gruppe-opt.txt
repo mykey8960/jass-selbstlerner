@@ -1,1 +1,1 @@
-verf=alle boden=0 G=2048 mb=4096 lr=0.0001 lrmin=0.00001 lrhalb=1e12 poolanteil=0.2 h=512,256
+verf=alle boden=0 G=2048 mb=4096 lr=0.00003 lrmin=0.00001 lrhalb=1e12 poolanteil=0.2 h=512,256

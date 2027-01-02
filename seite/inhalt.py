@@ -1,6 +1,6 @@
 PUNKTE=[[90112,-29.47,1.36],[344064,-4.85,1.21],[831488,0.61,1.24],[3802112,1.69,1.14],[9654272,5.0,1.11],[21553152,8.88,0.57],[32362480,9.22,0.56],[45510656,9.80,0.55],[48721920,11.29,0.56],[59470643,11.13,0.52]]
 KOPF="""Als Vorhand fast nur mit dem Bauer Trumpf machen, dann zuerst Trumpf ziehen, Asse erst danach: Das hat die KI ganz allein herausgefunden. Mit diesem Stil macht sie rund 11 Punkte pro Spiel mehr als ein starker Rechner."""
-STAND="""Stand: 2. Januar 2027, 08:45 Uhr. Die Zahlen sind vorläufig."""
+STAND="""Stand: 2. Januar 2027, 08:20 Uhr. Die Zahlen sind vorläufig."""
 ZAHLEN="""<div><b>651 Mio</b><span>Spiele gegen sich selbst</span></div>
 <div><b>55</b><span>Spielsituationen mit fünf Schülern geprüft</span></div>
 <div><b>+11</b><span>Punkte pro Spiel mehr als der starke Rechner (± 0,5)</span></div>"""

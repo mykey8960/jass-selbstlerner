@@ -1,0 +1,2 @@
++11.28 ± 0.71  (N=703 Verteilungen x2, 5410.9s)  A=such:laeufe/best/g1_e8.bin:1000  B=laeufe/best/g1_e8.bin
++10.21 ± 0.80  (N=450 Verteilungen x2, 5440.7s)  A=such:laeufe/best/g1_e8.bin:1000  B=laeufe/best/g1_e8.bin

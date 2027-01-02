@@ -3,7 +3,7 @@
 0 Ansager nur mit Bauer: 0 Bauer 1 kleiner
 1 Ansager ohne Bauer: 0 kleinster 1 groesster
 1 Partner zieht zuerst ab so vielen
-0 Partner zieht mit: 0 kleinstem 1 groesstem 2 groesstem nur wenn Bauer
+2 Partner zieht mit: 0 kleinstem 1 groesstem 2 groesstem nur wenn Bauer
 3 Ansager zieht weiter ab so vielen
 3 Ansager zieht weiter mit 2 wenn genau so viele draussen (0 nie)
 1 Ansager zieht weiter, wenn Partner keinen mehr hat und hoechster bei Dir
@@ -34,7 +34,7 @@
 0 Schmieren auch mit Bock, wenn Letzter
 1 Partner zieht Trumpf: teuren geben (1 Partner 2 beide)
 3 Partner unsicher, Dritter: Bock legen (0 nie 1 Trumpf 2 ohne 3 immer)
-6 Partner unsicher, Dritter: stechen ab Punkten
+4 Partner unsicher, Dritter: stechen ab Punkten
 0 Letzter: mit Nebenkarte nehmen ab Punkten
 2 Letzter: Bock nehmen ab Punkten
 8 Letzter: stechen ab Punkten
@@ -44,7 +44,7 @@
 2 Dritter: stechen ab Punkten
 0 Zweiter: mittlere Karte nehmen ab Punkten
 0 Zweiter: Bock nehmen ab Punkten Trumpf
-10 Zweiter: Bock nehmen ab Punkten ohne
+0 Zweiter: Bock nehmen ab Punkten ohne
 4 Zweiter: stechen ab Punkten
 0 stechen mit 0 tiefstem 1 hoechstem
 1 wegwerfen: Zehner sparen
@@ -60,3 +60,13 @@
 0 Ansager: nach Trumpf Nebenkarte hoch statt tief
 0 letzte Trumpfkarte sparen beim Weiterziehen
 0 Partnerfarbe vor Bock
+4 Trumpf verlangt: mit dem hoechsten Trumpf uebernehmen ab Punkten
+1 Partner hat den Trumpfstich: nicht uebernehmen
+1 Zweiter: mittlere Karte vor dem Bock
+2 Zweiter: mittlere Karte 0 hoch 1 tief 2 teuer
+0 Dritter: mittlere Karte vor dem Bock
+0 Dritter: mittlere Karte 0 hoch 1 tief 2 teuer
+0 Letzter: 0 teuerste mittlere 1 Bock vor mittlerer 2 tiefste mittlere
+3 Partner unsicher, Dritter: mittlere Karte (0 nie 1 Trumpf 2 ohne 3 immer)
+0 Bekennen ohne Uebernahme: 0 tiefste 1 billigste
+1 Bekennen: Bock behalten

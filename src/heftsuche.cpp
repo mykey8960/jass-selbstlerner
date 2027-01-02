@@ -1,6 +1,7 @@
 // Regelheft suchen: heftsuche NETZ SEK SAMEN BLAETTER_AUS BLAETTER_ZU AUSGABE
 // An Stellen aus Spielen der KI wird jede erlaubte Karte mit den wirklich verteilten Karten und dem Netz zu Ende gespielt.
 // Danach wird ein Regelbaum gewachsen: Lage -> einfache Kartenwahl, immer der Schnitt mit dem groessten Gewinn. Geprueft auf einer getrennten Haelfte.
+#include <functional>
 #include "player.h"
 #include <omp.h>
 struct Z{u64 f;int16_t w[9];int8_t sel[NW];int8_t ki;bool test;};

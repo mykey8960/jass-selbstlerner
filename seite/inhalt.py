@@ -1,8 +1,8 @@
 PUNKTE=[[90112,-29.47,1.36],[344064,-4.85,1.21],[831488,0.61,1.24],[3802112,1.69,1.14],[9654272,5.0,1.11],[21553152,8.88,0.57],[32362480,9.22,0.56],[45510656,9.80,0.55],[48721920,11.29,0.56],[59470643,11.13,0.52]]
-KOPF="""Die KI macht rund 11 Punkte pro Spiel mehr als die starke Messlatte, noch ohne Vorausdenken. Mit dem bisherigen Lernweg kommt sie kaum noch weiter, darum teste ich einen neuen."""
-STAND="""Stand: 2. Januar 2027, 05:25 Uhr. Die Zahlen sind vorläufig."""
+KOPF="""Die KI macht rund 11 Punkte pro Spiel mehr als die starke Messlatte, noch ohne Vorausdenken. Mit dem bisherigen Lernweg kommt sie kaum noch weiter, darum lernt die erste Gruppe jetzt auf einem neuen."""
+STAND="""Stand: 2. Januar 2027, 07:00 Uhr. Die Zahlen sind vorläufig."""
 ZAHLEN="""<div><b>528 Mio</b><span>Spiele haben alle Schüler zusammen gegen sich selbst gespielt</span></div>
-<div><b>2</b><span>Gruppen lernen weiter, auf acht Rechnern. Der neunte testet den neuen Lernweg</span></div>
+<div><b>2</b><span>Gruppen lernen weiter, auf neun Rechnern. Die erste nutzt den neuen Lernweg</span></div>
 <div><b>+11</b><span>Punkte pro Spiel mehr als die starke Messlatte, ohne Vorausdenken (± 0,5)</span></div>"""
 KURVENTEXT="""<p>Die Kurve zeigt die KI ohne Vorausdenken: zuerst den ersten Versuch, dann den Durchschnitt der Schüler auf dem ersten Rechner. Danach folgt der Durchschnitt von je zwei starken Schülern. Der letzte Punkt ist die erste Gruppe allein: 11,1 Punkte (± 0,5).</p>
 <p>Im direkten Vergleich schlägt die erste Gruppe ihren eigenen Stand von 3 Uhr nur noch um rund 0,2 Punkte pro Spiel. Die zweite Gruppe mit dem grösseren Netz hat 0,7 Punkte gewonnen, liegt aber noch 0,8 Punkte hinter der ersten.</p>
@@ -21,14 +21,15 @@ ERKENNTNISSE="""<h3>Ohne den Trumpf-Bauer sagt sie vierblättrig nicht an</h3>
 <p>Die erwarteten Punkte sind die eigene Schätzung eines der beiden stärksten Schüler. Drei Karten mit Bauer, Nell und Ass genügen ihr also.</p>
 <h3 style="margin-top:36px">Fremde Partner verstehen sich fast sofort</h3>
 <p>Die beiden stärksten Schüler sind sich nie begegnet. Als Partner spielen sie gleich gut wie ein eingespieltes Paar (Unterschied 0,0 ± 0,1 Punkte pro Spiel). Die KI hat also keine Geheimsprache gelernt. Das ist wichtig, damit ihre Erkenntnisse auch Dir etwas nützen.</p>"""
-FEHL="""<ul><li><b>Zu festes Vorausdenken schadet.</b> In der ersten Fassung nahm die KI an, dass alle so spielen wie sie selbst. Gegen die Messlatte fiel ihr Vorsprung damit von 8,7 auf 1,3 Punkte (± 1,2). Seit sie vorsichtiger annimmt, hilft das Vorausdenken.</li>
+FEHL="""<ul><li><b>Der neue Lernweg scheiterte zuerst.</b> In der ersten Fassung sollte der Schüler für jede Karte die Punkte schätzen, statt nur die beste zu wählen. Danach spielte er 3,3 Punkte pro Spiel schlechter (± 0,1). Die zweite, sanftere Fassung brachte im kurzen Test 0,1 Punkte (± 0,05), mit einem Zehntel der Rechenzeit der ersten Gruppe.</li>
+<li><b>Zu festes Vorausdenken schadet.</b> In der ersten Fassung nahm die KI an, dass alle so spielen wie sie selbst. Gegen die Messlatte fiel ihr Vorsprung damit von 8,7 auf 1,3 Punkte (± 1,2). Seit sie vorsichtiger annimmt, hilft das Vorausdenken.</li>
 <li><b>Gemeinsames Lernen mit grossen Schritten brachte nichts.</b> Erst mit viel kleineren Schritten hat es geholfen. Jetzt liegt der gemeinsame Schüler vor allen anderen.</li>
 <li>Die Messlatte sollte jede Verteilung exakt durchrechnen. Bei vollen Händen dauert das mehrere Sekunden pro Verteilung. In den ersten vier Stichen spielt sie die Karten darum sehr oft durch und rechnet erst danach exakt.</li>
 <li>Vier Lernvarianten sind angetreten. Die schwächste verlor gegen die beste mit 3,1 Punkten pro Spiel (± 0,2) und ist ausgeschieden.</li>
 <li>Grössere Netze bringen bisher nur wenig. Mit gleich vielen Spielen sind sie leicht besser, dafür brauchen sie mehr Zeit pro Spiel.</li>
 <li>Das zweite Lernverfahren (Deep Monte Carlo) ist ausgeschieden. Es verlor nach 18 Mio Spielen mit 1,6 Punkten pro Spiel (± 0,2) gegen Schüler 1, der nur 5 Mio gespielt hatte.</li></ul>"""
-NAECHST="""<ul><li><b>Ein neuer Lernweg im Test:</b> Bisher probierte die KI Karten, die sie für schlecht hält, fast nie aus. Neu spielt sie an vielen Stellen jede erlaubte Karte einmal zu Ende und vergleicht die Punkte. Auch hier zählen nur die Endpunkte.</li>
-<li>Bringt das etwas, steigen alle Rechner um. Die nächste Messung kommt gegen halb 7 Uhr.</li>
+NAECHST="""<ul><li><b>Neuer Lernweg für die erste Gruppe:</b> Bisher probierte die KI Karten, die sie für schlecht hält, fast nie aus. Neu spielt sie an vielen Stellen jede erlaubte Karte einmal zu Ende und vergleicht die Punkte. Auch hier zählen nur die Endpunkte.</li>
+<li>Die zweite Gruppe bleibt zum Vergleich beim bisherigen Weg. Die nächste Messung kommt gegen 9 Uhr.</li>
 <li>Die zehn einzelnen Schüler bleiben auf ihrem letzten Stand stehen. Am Schluss zeigen sie, welche Gewohnheiten unabhängig voneinander entstanden sind.</li>
 <li>Deine Jassregeln prüfe ich erst, wenn der beste Spieler feststeht.</li></ul>"""
 FRAGEN="""<p>Im Moment keine. Deine zwei Regelfragen sind beantwortet: Beide Male ist die Regel richtig, mit der die KI schon lernt. Sie muss also nicht neu anfangen.</p>"""

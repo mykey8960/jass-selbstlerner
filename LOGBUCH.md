@@ -63,3 +63,4 @@
 - 2.1., 09:35: Max: spaetestens heute 22 Uhr ist Schluss, dann der ganze Bericht. Plan: besten Spieler gegen 18:30 einfrieren, danach Schlussmessung (Samen 990001), Trainer-Vergleich, Regelheft fertig, Gegenpruefung.
 - Hellseher (sieht alle Karten, hell:NETZ) gegen g1: +41,0 +- 0,7 und +41,2 +- 0,7, also rund 99 zu 58.
 - 09:50: Vorausdenken 100 gegen denselben Stand ohne: +7,14 +- 0,73 (82,1 zu 74,9). Der Posten «Ansager spielt im 2./3. Stich aus» aus der ersten Unterschied-Messung (+1,16) hat sich mit neuen Karten nicht bestaetigt (+0,39 +- 0,26), darum nicht auf der Seite.
+- 09:55: Neue Seite (Abschnitt 1, 2 und Teile von 3 bis 6) nach Pruefung durch frischen Unteragenten: Zahlen stimmten, 20 Saetze praezisiert, fehlende Regel «Ansager zieht weiter Trumpf» ergaenzt.

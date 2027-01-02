@@ -2,6 +2,6 @@ Vorversuche: welche Art zu lernen taugt?;5;7.1
 Die ersten vier Schüler, jeder für sich;4;40.9
 Acht weitere Schüler, jeder für sich;8;242.2
 Der beste Schüler, geübt auf fünf Rechnern;1;290.5
-Ein Schüler mit grösserem Netz, geübt auf vier Rechnern;1;119.8
+Ein Schüler mit mehr Gedächtnis, geübt auf vier Rechnern;1;119.8
 Drei kurze Versuche mit anderen Lernwegen;3;5.1
 Summe;22;705.6

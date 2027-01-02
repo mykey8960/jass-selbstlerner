@@ -1,3 +1,4 @@
+# alt: 72,0 Mio (g1_eigen_0102_0515), neu: 83,6 Mio (g1_0082), 40000 Spiele, Samen 7
 A Ansage Vorhand                                     anders   1.3% (    521 von    40000)  pro Fall -1.22 ± 1.77  pro Spiel -0.016
 A Ansage nach dem Schieben                           anders   1.7% (    398 von    22829)  pro Fall -0.41 ± 2.17  pro Spiel -0.004
 B alle Karten                                        anders   6.8% (  73015 von  1079424)  pro Fall +0.24 ± 0.04  pro Spiel +0.434

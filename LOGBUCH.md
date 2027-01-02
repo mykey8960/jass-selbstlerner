@@ -70,3 +70,5 @@
 - regeln hat jetzt eine Option fuer andere Mitspieler (5. Angabe).
 - 10:25: Die 30 Regeln (regelvergleich.py): bei drei unabhaengigen Schuelern (u2, u3, u4) und mit fremden Mitspielern (u2) alle mit gleichem Vorzeichen und fast gleichen Punkten. h3 verlaesst die Gruppe und prueft das Zurueckspielen mit gedachten Verteilungen.
 - 11:05: Angreifer an1 misslungen (-3,0, zu grosse Schritte 0,0003). Neuer Versuch mit angriff2.sh (feinerer Lernweg, Schritt 0,0001). Vorausdenken 1000 Verteilungen: +11,28±0,71 und +10,21±0,80.
+- 11:15: Zurueckspielen geklaert (gl_03, gl_1): Mit scharfer Annahme ueber die verdeckten Karten (1,0) weichen gedachte und echte Verteilungen an vielen Stellen ab, mit vorsichtiger (0,3) kaum. Regel 13: gedacht +1,14±0,07, echt +1,57±0,14. Nicht mehr unsicher. Bock anspielen frueh: gleiches Vorzeichen in allen Messungen.
+- Neuer Lernweg nach 95 Min: +0,10±0,03 Differenz gegen g1_0082. Bisheriger (h) in der gleichen Stunde +0,03±0,05. Puffer auf 600000 erhoeht.

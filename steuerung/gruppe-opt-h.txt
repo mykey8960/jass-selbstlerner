@@ -1,1 +1,1 @@
-verf=ppo ep=1 lr=0.0012 G=8192 mb=4096 lam=0.5 lrhalb=15e6 lrmin=0.00003 poolanteil=0.2 h=512,512
+verf=denk W=100 lr=0.0001 poolanteil=0.2 puffer=600000

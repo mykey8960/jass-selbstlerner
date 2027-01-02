@@ -1,0 +1,803 @@
+fortgesetzt bei 35332096 Spielen
+35.41 Mio Spiele | 1295/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0031 | lr 0.00023 | Pool 7
+35.50 Mio Spiele | 1272/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0025 | lr 0.00023 | Pool 7
+35.57 Mio Spiele | 1253/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0029 | lr 0.00023 | Pool 7
+35.64 Mio Spiele | 1246/s | Spielen 21% | Unordnung 0.101 | Bewerterfehler 11.1 | KL 0.0024 | lr 0.00023 | Pool 7
+35.72 Mio Spiele | 1241/s | Spielen 21% | Unordnung 0.102 | Bewerterfehler 11.1 | KL 0.0026 | lr 0.00023 | Pool 7
+35.80 Mio Spiele | 1240/s | Spielen 21% | Unordnung 0.101 | Bewerterfehler 11.4 | KL 0.0025 | lr 0.00023 | Pool 7
+35.88 Mio Spiele | 1240/s | Spielen 21% | Unordnung 0.102 | Bewerterfehler 11.1 | KL 0.0020 | lr 0.00023 | Pool 7
+35.96 Mio Spiele | 1241/s | Spielen 21% | Unordnung 0.102 | Bewerterfehler 11.3 | KL 0.0022 | lr 0.00023 | Pool 7
+36.04 Mio Spiele | 1236/s | Spielen 21% | Unordnung 0.102 | Bewerterfehler 10.9 | KL 0.0024 | lr 0.00023 | Pool 7
+36.08 Mio Spiele | 1234/s | Spielen 21% | Unordnung 0.102 | Bewerterfehler 11.3 | KL 0.0023 | lr 0.00023 | Pool 7
+fertig: 36077568 Spiele, 38213 s gesamt
+fortgesetzt bei 36077568 Spielen
+36.15 Mio Spiele | 1214/s | Spielen 20% | Unordnung 0.101 | Bewerterfehler 11.0 | KL 0.0029 | lr 0.00023 | Pool 7
+36.23 Mio Spiele | 1209/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.0 | KL 0.0027 | lr 0.00023 | Pool 7
+36.30 Mio Spiele | 1199/s | Spielen 20% | Unordnung 0.101 | Bewerterfehler 11.0 | KL 0.0024 | lr 0.00022 | Pool 7
+36.37 Mio Spiele | 1195/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.1 | KL 0.0026 | lr 0.00022 | Pool 7
+36.45 Mio Spiele | 1196/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.1 | KL 0.0018 | lr 0.00022 | Pool 7
+36.52 Mio Spiele | 1199/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.3 | KL 0.0022 | lr 0.00022 | Pool 7
+36.59 Mio Spiele | 1200/s | Spielen 20% | Unordnung 0.101 | Bewerterfehler 11.1 | KL 0.0025 | lr 0.00022 | Pool 7
+36.67 Mio Spiele | 1199/s | Spielen 20% | Unordnung 0.100 | Bewerterfehler 11.1 | KL 0.0023 | lr 0.00022 | Pool 7
+36.74 Mio Spiele | 1199/s | Spielen 20% | Unordnung 0.100 | Bewerterfehler 11.2 | KL 0.0025 | lr 0.00022 | Pool 7
+36.80 Mio Spiele | 1197/s | Spielen 20% | Unordnung 0.101 | Bewerterfehler 11.0 | KL 0.0023 | lr 0.00022 | Pool 7
+fertig: 36798464 Spiele, 38815 s gesamt
+fortgesetzt bei 36798464 Spielen
+36.87 Mio Spiele | 1197/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.0 | KL 0.0024 | lr 0.00022 | Pool 7
+36.95 Mio Spiele | 1196/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0023 | lr 0.00022 | Pool 7
+37.02 Mio Spiele | 1199/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.3 | KL 0.0021 | lr 0.00022 | Pool 7
+37.10 Mio Spiele | 1210/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0022 | lr 0.00022 | Pool 7
+37.18 Mio Spiele | 1220/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 10.9 | KL 0.0023 | lr 0.00022 | Pool 7
+37.27 Mio Spiele | 1227/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.0 | KL 0.0024 | lr 0.00021 | Pool 7
+37.35 Mio Spiele | 1229/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.3 | KL 0.0027 | lr 0.00021 | Pool 7
+37.43 Mio Spiele | 1231/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0020 | lr 0.00021 | Pool 7
+37.51 Mio Spiele | 1232/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0025 | lr 0.00021 | Pool 7
+37.54 Mio Spiele | 1234/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0027 | lr 0.00021 | Pool 7
+fertig: 37543936 Spiele, 39419 s gesamt
+fortgesetzt bei 37543936 Spielen
+37.63 Mio Spiele | 1245/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.1 | KL 0.0027 | lr 0.00021 | Pool 7
+37.71 Mio Spiele | 1240/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.2 | KL 0.0025 | lr 0.00021 | Pool 7
+37.79 Mio Spiele | 1238/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 10.9 | KL 0.0022 | lr 0.00021 | Pool 7
+37.86 Mio Spiele | 1228/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.3 | KL 0.0024 | lr 0.00021 | Pool 7
+37.94 Mio Spiele | 1228/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0020 | lr 0.00021 | Pool 7
+38.01 Mio Spiele | 1226/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0020 | lr 0.00021 | Pool 7
+38.09 Mio Spiele | 1228/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0023 | lr 0.00021 | Pool 7
+38.17 Mio Spiele | 1229/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0022 | lr 0.00021 | Pool 7
+38.26 Mio Spiele | 1231/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0019 | lr 0.00020 | Pool 7
+38.29 Mio Spiele | 1230/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.2 | KL 0.0018 | lr 0.00020 | Pool 7
+fertig: 38289408 Spiele, 40026 s gesamt
+fortgesetzt bei 38289408 Spielen
+38.36 Mio Spiele | 1214/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0027 | lr 0.00020 | Pool 7
+38.44 Mio Spiele | 1217/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0019 | lr 0.00020 | Pool 7
+38.51 Mio Spiele | 1204/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.2 | KL 0.0024 | lr 0.00020 | Pool 7
+38.58 Mio Spiele | 1205/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.3 | KL 0.0021 | lr 0.00020 | Pool 7
+38.66 Mio Spiele | 1208/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0018 | lr 0.00020 | Pool 7
+38.73 Mio Spiele | 1208/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.0 | KL 0.0020 | lr 0.00020 | Pool 7
+38.81 Mio Spiele | 1211/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.2 | KL 0.0021 | lr 0.00020 | Pool 7
+38.88 Mio Spiele | 1210/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0021 | lr 0.00020 | Pool 7
+38.95 Mio Spiele | 1212/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 10.8 | KL 0.0023 | lr 0.00020 | Pool 7
+39.02 Mio Spiele | 1212/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.4 | KL 0.0022 | lr 0.00020 | Pool 7
+fertig: 39018496 Spiele, 40627 s gesamt
+fortgesetzt bei 39018496 Spielen
+39.09 Mio Spiele | 1186/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0017 | lr 0.00020 | Pool 7
+39.17 Mio Spiele | 1187/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0023 | lr 0.00020 | Pool 7
+39.24 Mio Spiele | 1192/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.3 | KL 0.0019 | lr 0.00020 | Pool 7
+39.31 Mio Spiele | 1195/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.2 | KL 0.0024 | lr 0.00020 | Pool 7
+39.39 Mio Spiele | 1201/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.2 | KL 0.0020 | lr 0.00019 | Pool 7
+39.46 Mio Spiele | 1205/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.2 | KL 0.0022 | lr 0.00019 | Pool 7
+39.53 Mio Spiele | 1206/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0024 | lr 0.00019 | Pool 7
+39.61 Mio Spiele | 1206/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.2 | KL 0.0018 | lr 0.00019 | Pool 7
+39.68 Mio Spiele | 1205/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 10.9 | KL 0.0023 | lr 0.00019 | Pool 7
+39.75 Mio Spiele | 1204/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0022 | lr 0.00019 | Pool 7
+fertig: 39747584 Spiele, 41233 s gesamt
+fortgesetzt bei 39747584 Spielen
+39.82 Mio Spiele | 1208/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0017 | lr 0.00019 | Pool 8
+39.90 Mio Spiele | 1199/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 10.9 | KL 0.0021 | lr 0.00019 | Pool 8
+39.97 Mio Spiele | 1195/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.1 | KL 0.0022 | lr 0.00019 | Pool 8
+40.04 Mio Spiele | 1194/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.1 | KL 0.0020 | lr 0.00019 | Pool 8
+40.12 Mio Spiele | 1193/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0021 | lr 0.00019 | Pool 8
+40.19 Mio Spiele | 1188/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.2 | KL 0.0019 | lr 0.00019 | Pool 8
+40.26 Mio Spiele | 1192/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 10.8 | KL 0.0021 | lr 0.00019 | Pool 8
+40.34 Mio Spiele | 1194/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.1 | KL 0.0016 | lr 0.00019 | Pool 8
+40.41 Mio Spiele | 1194/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.2 | KL 0.0018 | lr 0.00019 | Pool 8
+40.47 Mio Spiele | 1194/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.2 | KL 0.0022 | lr 0.00019 | Pool 8
+fertig: 40468480 Spiele, 41836 s gesamt
+fortgesetzt bei 40468480 Spielen
+40.54 Mio Spiele | 1194/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.3 | KL 0.0021 | lr 0.00018 | Pool 8
+40.62 Mio Spiele | 1210/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.2 | KL 0.0020 | lr 0.00018 | Pool 8
+40.69 Mio Spiele | 1214/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0018 | lr 0.00018 | Pool 8
+40.76 Mio Spiele | 1215/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0017 | lr 0.00018 | Pool 8
+40.84 Mio Spiele | 1204/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0021 | lr 0.00018 | Pool 8
+40.91 Mio Spiele | 1197/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0017 | lr 0.00018 | Pool 8
+40.98 Mio Spiele | 1195/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0019 | lr 0.00018 | Pool 8
+41.06 Mio Spiele | 1196/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0017 | lr 0.00018 | Pool 8
+41.13 Mio Spiele | 1195/s | Spielen 20% | Unordnung 0.106 | Bewerterfehler 11.1 | KL 0.0020 | lr 0.00018 | Pool 8
+41.19 Mio Spiele | 1194/s | Spielen 20% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0019 | lr 0.00018 | Pool 8
+fertig: 41189376 Spiele, 42440 s gesamt
+fortgesetzt bei 41189376 Spielen
+41.26 Mio Spiele | 1178/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0020 | lr 0.00018 | Pool 8
+41.34 Mio Spiele | 1156/s | Spielen 20% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0020 | lr 0.00018 | Pool 8
+41.41 Mio Spiele | 1168/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0019 | lr 0.00018 | Pool 8
+41.48 Mio Spiele | 1172/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 10.9 | KL 0.0016 | lr 0.00018 | Pool 8
+41.56 Mio Spiele | 1172/s | Spielen 20% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0018 | lr 0.00018 | Pool 8
+41.63 Mio Spiele | 1172/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0018 | lr 0.00018 | Pool 8
+41.71 Mio Spiele | 1178/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.2 | KL 0.0017 | lr 0.00017 | Pool 8
+41.79 Mio Spiele | 1186/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.2 | KL 0.0018 | lr 0.00017 | Pool 8
+41.86 Mio Spiele | 1188/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0022 | lr 0.00017 | Pool 8
+41.90 Mio Spiele | 1184/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0015 | lr 0.00017 | Pool 8
+fertig: 41902080 Spiele, 43042 s gesamt
+fortgesetzt bei 41902080 Spielen
+41.98 Mio Spiele | 1194/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0018 | lr 0.00017 | Pool 8
+42.05 Mio Spiele | 1198/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.0 | KL 0.0018 | lr 0.00017 | Pool 8
+42.12 Mio Spiele | 1204/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.0 | KL 0.0017 | lr 0.00017 | Pool 8
+42.20 Mio Spiele | 1196/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 10.8 | KL 0.0020 | lr 0.00017 | Pool 8
+42.27 Mio Spiele | 1190/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0019 | lr 0.00017 | Pool 8
+42.34 Mio Spiele | 1191/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0016 | lr 0.00017 | Pool 8
+42.42 Mio Spiele | 1195/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0017 | lr 0.00017 | Pool 8
+42.49 Mio Spiele | 1196/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.2 | KL 0.0017 | lr 0.00017 | Pool 8
+42.57 Mio Spiele | 1196/s | Spielen 20% | Unordnung 0.101 | Bewerterfehler 10.9 | KL 0.0014 | lr 0.00017 | Pool 8
+42.62 Mio Spiele | 1199/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.3 | KL 0.0018 | lr 0.00017 | Pool 8
+fertig: 42622976 Spiele, 43644 s gesamt
+fortgesetzt bei 42622976 Spielen
+42.70 Mio Spiele | 1233/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.9 | KL 0.0018 | lr 0.00017 | Pool 8
+42.79 Mio Spiele | 1242/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0021 | lr 0.00017 | Pool 8
+42.87 Mio Spiele | 1238/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0018 | lr 0.00017 | Pool 8
+42.95 Mio Spiele | 1242/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.2 | KL 0.0017 | lr 0.00016 | Pool 8
+43.03 Mio Spiele | 1244/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0016 | lr 0.00016 | Pool 8
+43.11 Mio Spiele | 1242/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0018 | lr 0.00016 | Pool 8
+43.20 Mio Spiele | 1242/s | Spielen 21% | Unordnung 0.101 | Bewerterfehler 11.2 | KL 0.0017 | lr 0.00016 | Pool 8
+43.28 Mio Spiele | 1242/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 10.9 | KL 0.0018 | lr 0.00016 | Pool 8
+43.36 Mio Spiele | 1243/s | Spielen 21% | Unordnung 0.102 | Bewerterfehler 11.2 | KL 0.0019 | lr 0.00016 | Pool 8
+43.38 Mio Spiele | 1244/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0018 | lr 0.00016 | Pool 8
+fertig: 43376640 Spiele, 44249 s gesamt
+fortgesetzt bei 43376640 Spielen
+43.46 Mio Spiele | 1240/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0017 | lr 0.00016 | Pool 8
+43.53 Mio Spiele | 1228/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0018 | lr 0.00016 | Pool 8
+43.61 Mio Spiele | 1224/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0016 | lr 0.00016 | Pool 8
+43.68 Mio Spiele | 1220/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.2 | KL 0.0020 | lr 0.00016 | Pool 8
+43.75 Mio Spiele | 1220/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0015 | lr 0.00016 | Pool 8
+43.83 Mio Spiele | 1221/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.2 | KL 0.0015 | lr 0.00016 | Pool 8
+43.90 Mio Spiele | 1220/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.2 | KL 0.0018 | lr 0.00016 | Pool 8
+43.97 Mio Spiele | 1219/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0016 | lr 0.00016 | Pool 8
+44.05 Mio Spiele | 1216/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 10.9 | KL 0.0015 | lr 0.00016 | Pool 8
+44.11 Mio Spiele | 1216/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0015 | lr 0.00016 | Pool 8
+fertig: 44113920 Spiele, 44856 s gesamt
+fortgesetzt bei 44113920 Spielen
+44.19 Mio Spiele | 1227/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 10.8 | KL 0.0015 | lr 0.00016 | Pool 9
+44.27 Mio Spiele | 1250/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0018 | lr 0.00016 | Pool 9
+44.35 Mio Spiele | 1249/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 10.8 | KL 0.0015 | lr 0.00015 | Pool 9
+44.43 Mio Spiele | 1248/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0016 | lr 0.00015 | Pool 9
+44.52 Mio Spiele | 1248/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0013 | lr 0.00015 | Pool 9
+44.60 Mio Spiele | 1249/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0016 | lr 0.00015 | Pool 9
+44.68 Mio Spiele | 1250/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.1 | KL 0.0016 | lr 0.00015 | Pool 9
+44.76 Mio Spiele | 1251/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0014 | lr 0.00015 | Pool 9
+44.84 Mio Spiele | 1251/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0014 | lr 0.00015 | Pool 9
+44.87 Mio Spiele | 1251/s | Spielen 21% | Unordnung 0.102 | Bewerterfehler 11.1 | KL 0.0015 | lr 0.00015 | Pool 9
+fertig: 44867584 Spiele, 45458 s gesamt
+fortgesetzt bei 44867584 Spielen
+44.94 Mio Spiele | 1217/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0014 | lr 0.00015 | Pool 9
+45.02 Mio Spiele | 1222/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0014 | lr 0.00015 | Pool 9
+45.09 Mio Spiele | 1203/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 10.9 | KL 0.0015 | lr 0.00015 | Pool 9
+45.16 Mio Spiele | 1204/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0017 | lr 0.00015 | Pool 9
+45.24 Mio Spiele | 1204/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 10.9 | KL 0.0014 | lr 0.00015 | Pool 9
+45.31 Mio Spiele | 1206/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0013 | lr 0.00015 | Pool 9
+45.38 Mio Spiele | 1206/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0014 | lr 0.00015 | Pool 9
+45.46 Mio Spiele | 1208/s | Spielen 20% | Unordnung 0.102 | Bewerterfehler 11.0 | KL 0.0012 | lr 0.00015 | Pool 9
+45.53 Mio Spiele | 1206/s | Spielen 20% | Unordnung 0.100 | Bewerterfehler 11.0 | KL 0.0013 | lr 0.00015 | Pool 9
+45.60 Mio Spiele | 1201/s | Spielen 20% | Unordnung 0.099 | Bewerterfehler 11.0 | KL 0.0014 | lr 0.00015 | Pool 9
+fertig: 45596672 Spiele, 46065 s gesamt
+fortgesetzt bei 45596672 Spielen
+45.67 Mio Spiele | 1199/s | Spielen 21% | Unordnung 0.101 | Bewerterfehler 10.9 | KL 0.0014 | lr 0.00015 | Pool 9
+45.74 Mio Spiele | 1193/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0016 | lr 0.00014 | Pool 9
+45.82 Mio Spiele | 1205/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0014 | lr 0.00014 | Pool 9
+45.89 Mio Spiele | 1208/s | Spielen 20% | Unordnung 0.103 | Bewerterfehler 10.9 | KL 0.0013 | lr 0.00014 | Pool 9
+45.97 Mio Spiele | 1210/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0015 | lr 0.00014 | Pool 9
+46.04 Mio Spiele | 1213/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 10.8 | KL 0.0014 | lr 0.00014 | Pool 9
+46.11 Mio Spiele | 1214/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0013 | lr 0.00014 | Pool 9
+46.19 Mio Spiele | 1221/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 10.8 | KL 0.0014 | lr 0.00014 | Pool 9
+46.28 Mio Spiele | 1227/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.2 | KL 0.0013 | lr 0.00014 | Pool 9
+46.34 Mio Spiele | 1230/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0013 | lr 0.00014 | Pool 9
+fertig: 46342144 Spiele, 46671 s gesamt
+fortgesetzt bei 46342144 Spielen
+46.42 Mio Spiele | 1257/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0014 | lr 0.00014 | Pool 9
+46.51 Mio Spiele | 1265/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0012 | lr 0.00014 | Pool 9
+46.59 Mio Spiele | 1263/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.2 | KL 0.0014 | lr 0.00014 | Pool 9
+46.67 Mio Spiele | 1258/s | Spielen 21% | Unordnung 0.102 | Bewerterfehler 11.0 | KL 0.0015 | lr 0.00014 | Pool 9
+46.75 Mio Spiele | 1254/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0013 | lr 0.00014 | Pool 9
+46.83 Mio Spiele | 1250/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0013 | lr 0.00014 | Pool 9
+46.92 Mio Spiele | 1251/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.2 | KL 0.0013 | lr 0.00014 | Pool 9
+47.00 Mio Spiele | 1248/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0014 | lr 0.00014 | Pool 9
+47.08 Mio Spiele | 1249/s | Spielen 21% | Unordnung 0.102 | Bewerterfehler 11.1 | KL 0.0015 | lr 0.00014 | Pool 9
+47.10 Mio Spiele | 1248/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.2 | KL 0.0013 | lr 0.00014 | Pool 9
+fertig: 47095808 Spiele, 47275 s gesamt
+fortgesetzt bei 47095808 Spielen
+47.18 Mio Spiele | 1236/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 10.9 | KL 0.0014 | lr 0.00014 | Pool 9
+47.26 Mio Spiele | 1242/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0015 | lr 0.00014 | Pool 9
+47.34 Mio Spiele | 1240/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.0 | KL 0.0015 | lr 0.00013 | Pool 9
+47.42 Mio Spiele | 1237/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 10.9 | KL 0.0013 | lr 0.00013 | Pool 9
+47.49 Mio Spiele | 1233/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0012 | lr 0.00013 | Pool 9
+47.57 Mio Spiele | 1232/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0014 | lr 0.00013 | Pool 9
+47.64 Mio Spiele | 1229/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0010 | lr 0.00013 | Pool 9
+47.72 Mio Spiele | 1229/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0012 | lr 0.00013 | Pool 9
+47.79 Mio Spiele | 1229/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 10.9 | KL 0.0012 | lr 0.00013 | Pool 9
+47.84 Mio Spiele | 1229/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 10.9 | KL 0.0012 | lr 0.00013 | Pool 9
+fertig: 47841280 Spiele, 47882 s gesamt
+fortgesetzt bei 47841280 Spielen
+47.92 Mio Spiele | 1235/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.1 | KL 0.0014 | lr 0.00013 | Pool 9
+48.00 Mio Spiele | 1228/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0011 | lr 0.00013 | Pool 9
+48.07 Mio Spiele | 1225/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.1 | KL 0.0012 | lr 0.00013 | Pool 9
+48.15 Mio Spiele | 1228/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.8 | KL 0.0012 | lr 0.00013 | Pool 9
+48.23 Mio Spiele | 1228/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.2 | KL 0.0012 | lr 0.00013 | Pool 9
+48.32 Mio Spiele | 1230/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.9 | KL 0.0014 | lr 0.00013 | Pool 9
+48.40 Mio Spiele | 1234/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0012 | lr 0.00013 | Pool 9
+48.48 Mio Spiele | 1240/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0012 | lr 0.00013 | Pool 9
+48.56 Mio Spiele | 1243/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0010 | lr 0.00013 | Pool 9
+48.59 Mio Spiele | 1245/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.9 | KL 0.0011 | lr 0.00013 | Pool 9
+fertig: 48594944 Spiele, 48487 s gesamt
+fortgesetzt bei 48594944 Spielen
+48.68 Mio Spiele | 1253/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0011 | lr 0.00013 | Pool 10
+48.76 Mio Spiele | 1250/s | Spielen 20% | Unordnung 0.106 | Bewerterfehler 11.1 | KL 0.0012 | lr 0.00013 | Pool 10
+48.84 Mio Spiele | 1252/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 10.9 | KL 0.0011 | lr 0.00013 | Pool 10
+48.92 Mio Spiele | 1253/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0012 | lr 0.00013 | Pool 10
+49.00 Mio Spiele | 1255/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 10.9 | KL 0.0009 | lr 0.00012 | Pool 10
+49.09 Mio Spiele | 1251/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0010 | lr 0.00012 | Pool 10
+49.16 Mio Spiele | 1246/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0012 | lr 0.00012 | Pool 10
+49.23 Mio Spiele | 1242/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0012 | lr 0.00012 | Pool 10
+49.31 Mio Spiele | 1235/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0013 | lr 0.00012 | Pool 10
+49.33 Mio Spiele | 1229/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0009 | lr 0.00012 | Pool 10
+fertig: 49332224 Spiele, 49087 s gesamt
+fortgesetzt bei 49332224 Spielen
+49.41 Mio Spiele | 1194/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.9 | KL 0.0011 | lr 0.00012 | Pool 10
+49.48 Mio Spiele | 1191/s | Spielen 20% | Unordnung 0.107 | Bewerterfehler 10.9 | KL 0.0012 | lr 0.00012 | Pool 10
+49.55 Mio Spiele | 1187/s | Spielen 20% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0010 | lr 0.00012 | Pool 10
+49.63 Mio Spiele | 1185/s | Spielen 20% | Unordnung 0.106 | Bewerterfehler 11.2 | KL 0.0013 | lr 0.00012 | Pool 10
+49.70 Mio Spiele | 1184/s | Spielen 20% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0011 | lr 0.00012 | Pool 10
+49.77 Mio Spiele | 1174/s | Spielen 20% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0012 | lr 0.00012 | Pool 10
+49.85 Mio Spiele | 1170/s | Spielen 20% | Unordnung 0.106 | Bewerterfehler 10.9 | KL 0.0011 | lr 0.00012 | Pool 10
+49.92 Mio Spiele | 1169/s | Spielen 20% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0010 | lr 0.00012 | Pool 10
+50.00 Mio Spiele | 1166/s | Spielen 20% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0013 | lr 0.00012 | Pool 10
+50.04 Mio Spiele | 1167/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0011 | lr 0.00012 | Pool 10
+fertig: 50036736 Spiele, 49691 s gesamt
+fortgesetzt bei 50036736 Spielen
+50.10 Mio Spiele | 1081/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.2 | KL 0.0010 | lr 0.00012 | Pool 10
+50.18 Mio Spiele | 1130/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0011 | lr 0.00012 | Pool 10
+50.24 Mio Spiele | 1071/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0010 | lr 0.00012 | Pool 10
+50.30 Mio Spiele | 1026/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0009 | lr 0.00012 | Pool 10
+50.36 Mio Spiele | 993/s | Spielen 19% | Unordnung 0.107 | Bewerterfehler 11.1 | KL 0.0013 | lr 0.00012 | Pool 10
+50.42 Mio Spiele | 999/s | Spielen 19% | Unordnung 0.106 | Bewerterfehler 11.1 | KL 0.0013 | lr 0.00012 | Pool 10
+50.50 Mio Spiele | 1023/s | Spielen 19% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0013 | lr 0.00012 | Pool 10
+50.57 Mio Spiele | 1043/s | Spielen 20% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0011 | lr 0.00012 | Pool 10
+50.64 Mio Spiele | 1053/s | Spielen 20% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0012 | lr 0.00012 | Pool 10
+50.68 Mio Spiele | 1056/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 10.9 | KL 0.0012 | lr 0.00012 | Pool 10
+fertig: 50675712 Spiele, 50296 s gesamt
+fortgesetzt bei 50675712 Spielen
+50.73 Mio Spiele | 862/s | Spielen 19% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0009 | lr 0.00012 | Pool 10
+50.81 Mio Spiele | 1023/s | Spielen 20% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0011 | lr 0.00011 | Pool 10
+50.88 Mio Spiele | 1088/s | Spielen 20% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0013 | lr 0.00011 | Pool 10
+50.95 Mio Spiele | 1122/s | Spielen 20% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0009 | lr 0.00011 | Pool 10
+51.04 Mio Spiele | 1146/s | Spielen 20% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0011 | lr 0.00011 | Pool 10
+51.11 Mio Spiele | 1157/s | Spielen 20% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0011 | lr 0.00011 | Pool 10
+51.18 Mio Spiele | 1165/s | Spielen 20% | Unordnung 0.106 | Bewerterfehler 11.1 | KL 0.0011 | lr 0.00011 | Pool 10
+51.26 Mio Spiele | 1173/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 10.9 | KL 0.0009 | lr 0.00011 | Pool 10
+51.33 Mio Spiele | 1175/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0012 | lr 0.00011 | Pool 10
+51.39 Mio Spiele | 1179/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 10.9 | KL 0.0009 | lr 0.00011 | Pool 10
+fertig: 51388416 Spiele, 50900 s gesamt
+fortgesetzt bei 51388416 Spielen
+51.46 Mio Spiele | 1202/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0009 | lr 0.00011 | Pool 10
+51.54 Mio Spiele | 1207/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0010 | lr 0.00011 | Pool 10
+51.61 Mio Spiele | 1203/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.2 | KL 0.0010 | lr 0.00011 | Pool 10
+51.68 Mio Spiele | 1202/s | Spielen 20% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0008 | lr 0.00011 | Pool 10
+51.77 Mio Spiele | 1210/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 10.9 | KL 0.0008 | lr 0.00011 | Pool 10
+51.84 Mio Spiele | 1209/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 10.9 | KL 0.0009 | lr 0.00011 | Pool 10
+51.91 Mio Spiele | 1207/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.1 | KL 0.0011 | lr 0.00011 | Pool 10
+51.99 Mio Spiele | 1211/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0009 | lr 0.00011 | Pool 10
+52.07 Mio Spiele | 1211/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0009 | lr 0.00011 | Pool 10
+52.12 Mio Spiele | 1212/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0007 | lr 0.00011 | Pool 10
+fertig: 52117504 Spiele, 51502 s gesamt
+fortgesetzt bei 52117504 Spielen
+52.20 Mio Spiele | 1241/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.1 | KL 0.0010 | lr 0.00011 | Pool 10
+52.28 Mio Spiele | 1241/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0009 | lr 0.00011 | Pool 10
+52.36 Mio Spiele | 1239/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.9 | KL 0.0009 | lr 0.00011 | Pool 10
+52.44 Mio Spiele | 1234/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0008 | lr 0.00011 | Pool 10
+52.51 Mio Spiele | 1233/s | Spielen 20% | Unordnung 0.104 | Bewerterfehler 10.9 | KL 0.0008 | lr 0.00011 | Pool 10
+52.59 Mio Spiele | 1233/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0008 | lr 0.00011 | Pool 10
+52.67 Mio Spiele | 1232/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 10.9 | KL 0.0010 | lr 0.00011 | Pool 10
+52.74 Mio Spiele | 1229/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0010 | lr 0.00010 | Pool 10
+52.81 Mio Spiele | 1226/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.2 | KL 0.0008 | lr 0.00010 | Pool 10
+52.85 Mio Spiele | 1225/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0009 | lr 0.00010 | Pool 10
+fertig: 52854784 Spiele, 52104 s gesamt
+fortgesetzt bei 52854784 Spielen
+52.93 Mio Spiele | 1181/s | Spielen 20% | Unordnung 0.109 | Bewerterfehler 11.1 | KL 0.0010 | lr 0.00010 | Pool 11
+53.00 Mio Spiele | 1178/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.1 | KL 0.0009 | lr 0.00010 | Pool 11
+53.08 Mio Spiele | 1184/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.2 | KL 0.0009 | lr 0.00010 | Pool 11
+53.15 Mio Spiele | 1189/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0006 | lr 0.00010 | Pool 11
+53.22 Mio Spiele | 1192/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.1 | KL 0.0009 | lr 0.00010 | Pool 11
+53.30 Mio Spiele | 1188/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0010 | lr 0.00010 | Pool 11
+53.37 Mio Spiele | 1182/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0009 | lr 0.00010 | Pool 11
+53.44 Mio Spiele | 1178/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.9 | KL 0.0008 | lr 0.00010 | Pool 11
+53.52 Mio Spiele | 1176/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.1 | KL 0.0008 | lr 0.00010 | Pool 11
+53.56 Mio Spiele | 1174/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0007 | lr 0.00010 | Pool 11
+fertig: 53559296 Spiele, 52704 s gesamt
+fortgesetzt bei 53559296 Spielen
+53.63 Mio Spiele | 1169/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.1 | KL 0.0012 | lr 0.00010 | Pool 11
+53.71 Mio Spiele | 1187/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0010 | lr 0.00010 | Pool 11
+53.78 Mio Spiele | 1193/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.2 | KL 0.0007 | lr 0.00010 | Pool 11
+53.85 Mio Spiele | 1196/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0009 | lr 0.00010 | Pool 11
+53.94 Mio Spiele | 1202/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0008 | lr 0.00010 | Pool 11
+54.01 Mio Spiele | 1202/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0008 | lr 0.00010 | Pool 11
+54.09 Mio Spiele | 1208/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0009 | lr 0.00010 | Pool 11
+54.17 Mio Spiele | 1210/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0007 | lr 0.00010 | Pool 11
+54.25 Mio Spiele | 1214/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 10.9 | KL 0.0008 | lr 0.00010 | Pool 11
+54.30 Mio Spiele | 1216/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0011 | lr 0.00010 | Pool 11
+fertig: 54296576 Spiele, 53310 s gesamt
+fortgesetzt bei 54296576 Spielen
+54.38 Mio Spiele | 1254/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0009 | lr 0.00010 | Pool 11
+54.45 Mio Spiele | 1238/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0007 | lr 0.00010 | Pool 11
+54.53 Mio Spiele | 1232/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0007 | lr 0.00010 | Pool 11
+54.60 Mio Spiele | 1228/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0008 | lr 0.00010 | Pool 11
+54.68 Mio Spiele | 1229/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0009 | lr 0.00010 | Pool 11
+54.76 Mio Spiele | 1225/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0007 | lr 0.00010 | Pool 11
+54.83 Mio Spiele | 1220/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.1 | KL 0.0009 | lr 0.00010 | Pool 11
+54.90 Mio Spiele | 1220/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0010 | lr 0.00009 | Pool 11
+54.98 Mio Spiele | 1214/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.1 | KL 0.0008 | lr 0.00009 | Pool 11
+55.03 Mio Spiele | 1210/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.1 | KL 0.0008 | lr 0.00009 | Pool 11
+fertig: 55025664 Spiele, 53913 s gesamt
+fortgesetzt bei 55025664 Spielen
+55.10 Mio Spiele | 1225/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.1 | KL 0.0009 | lr 0.00009 | Pool 11
+55.17 Mio Spiele | 1218/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.0 | KL 0.0007 | lr 0.00009 | Pool 11
+55.25 Mio Spiele | 1187/s | Spielen 20% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0008 | lr 0.00009 | Pool 11
+55.32 Mio Spiele | 1187/s | Spielen 20% | Unordnung 0.110 | Bewerterfehler 10.8 | KL 0.0007 | lr 0.00009 | Pool 11
+55.39 Mio Spiele | 1190/s | Spielen 20% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0008 | lr 0.00009 | Pool 11
+55.47 Mio Spiele | 1191/s | Spielen 20% | Unordnung 0.108 | Bewerterfehler 10.8 | KL 0.0008 | lr 0.00009 | Pool 11
+55.54 Mio Spiele | 1191/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0009 | lr 0.00009 | Pool 11
+55.62 Mio Spiele | 1197/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 10.8 | KL 0.0006 | lr 0.00009 | Pool 11
+55.70 Mio Spiele | 1201/s | Spielen 20% | Unordnung 0.108 | Bewerterfehler 11.1 | KL 0.0007 | lr 0.00009 | Pool 11
+55.75 Mio Spiele | 1200/s | Spielen 20% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0008 | lr 0.00009 | Pool 11
+fertig: 55746560 Spiele, 54514 s gesamt
+fortgesetzt bei 55746560 Spielen
+55.83 Mio Spiele | 1280/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 10.8 | KL 0.0008 | lr 0.00009 | Pool 11
+55.91 Mio Spiele | 1268/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.9 | KL 0.0007 | lr 0.00009 | Pool 11
+55.98 Mio Spiele | 1247/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 10.9 | KL 0.0006 | lr 0.00009 | Pool 11
+56.07 Mio Spiele | 1251/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.9 | KL 0.0006 | lr 0.00009 | Pool 11
+56.15 Mio Spiele | 1250/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 11.0 | KL 0.0007 | lr 0.00009 | Pool 11
+56.22 Mio Spiele | 1243/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0008 | lr 0.00009 | Pool 11
+56.30 Mio Spiele | 1238/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 10.9 | KL 0.0009 | lr 0.00009 | Pool 11
+56.38 Mio Spiele | 1239/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 10.8 | KL 0.0007 | lr 0.00009 | Pool 11
+56.45 Mio Spiele | 1236/s | Spielen 21% | Unordnung 0.103 | Bewerterfehler 11.1 | KL 0.0007 | lr 0.00009 | Pool 11
+56.49 Mio Spiele | 1236/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 10.9 | KL 0.0007 | lr 0.00009 | Pool 11
+fertig: 56492032 Spiele, 55117 s gesamt
+fortgesetzt bei 56492032 Spielen
+56.57 Mio Spiele | 1257/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0008 | lr 0.00009 | Pool 11
+56.66 Mio Spiele | 1246/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0007 | lr 0.00009 | Pool 11
+56.73 Mio Spiele | 1237/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0008 | lr 0.00009 | Pool 11
+56.81 Mio Spiele | 1237/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0008 | lr 0.00009 | Pool 11
+56.89 Mio Spiele | 1235/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0008 | lr 0.00009 | Pool 11
+56.98 Mio Spiele | 1240/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0006 | lr 0.00009 | Pool 11
+57.06 Mio Spiele | 1245/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0007 | lr 0.00009 | Pool 11
+57.14 Mio Spiele | 1247/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.2 | KL 0.0006 | lr 0.00009 | Pool 11
+57.22 Mio Spiele | 1246/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.8 | KL 0.0007 | lr 0.00009 | Pool 11
+57.25 Mio Spiele | 1246/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0007 | lr 0.00009 | Pool 11
+fertig: 57245696 Spiele, 55722 s gesamt
+fortgesetzt bei 57245696 Spielen
+57.32 Mio Spiele | 1211/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.8 | KL 0.0005 | lr 0.00008 | Pool 12
+57.40 Mio Spiele | 1230/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 10.8 | KL 0.0008 | lr 0.00008 | Pool 12
+57.48 Mio Spiele | 1228/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.7 | KL 0.0009 | lr 0.00008 | Pool 12
+57.56 Mio Spiele | 1233/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.9 | KL 0.0006 | lr 0.00008 | Pool 12
+57.64 Mio Spiele | 1235/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.8 | KL 0.0008 | lr 0.00008 | Pool 12
+57.72 Mio Spiele | 1235/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 10.9 | KL 0.0006 | lr 0.00008 | Pool 12
+57.80 Mio Spiele | 1236/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00008 | Pool 12
+57.88 Mio Spiele | 1236/s | Spielen 21% | Unordnung 0.104 | Bewerterfehler 10.9 | KL 0.0006 | lr 0.00008 | Pool 12
+57.97 Mio Spiele | 1238/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.0 | KL 0.0007 | lr 0.00008 | Pool 12
+57.99 Mio Spiele | 1238/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.8 | KL 0.0006 | lr 0.00008 | Pool 12
+fertig: 57991168 Spiele, 56324 s gesamt
+fortgesetzt bei 57991168 Spielen
+58.07 Mio Spiele | 1244/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.7 | KL 0.0006 | lr 0.00008 | Pool 12
+58.15 Mio Spiele | 1236/s | Spielen 21% | Unordnung 0.105 | Bewerterfehler 11.1 | KL 0.0007 | lr 0.00008 | Pool 12
+58.23 Mio Spiele | 1235/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 10.8 | KL 0.0005 | lr 0.00008 | Pool 12
+58.30 Mio Spiele | 1233/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.3 | KL 0.0007 | lr 0.00008 | Pool 12
+58.38 Mio Spiele | 1231/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0007 | lr 0.00008 | Pool 12
+58.45 Mio Spiele | 1226/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0006 | lr 0.00008 | Pool 12
+58.52 Mio Spiele | 1223/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.8 | KL 0.0005 | lr 0.00008 | Pool 12
+58.60 Mio Spiele | 1221/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0007 | lr 0.00008 | Pool 12
+58.67 Mio Spiele | 1219/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 10.9 | KL 0.0007 | lr 0.00008 | Pool 12
+58.73 Mio Spiele | 1218/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.1 | KL 0.0008 | lr 0.00008 | Pool 12
+fertig: 58728448 Spiele, 56930 s gesamt
+fortgesetzt bei 58728448 Spielen
+58.80 Mio Spiele | 1217/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0005 | lr 0.00008 | Pool 12
+58.88 Mio Spiele | 1228/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.1 | KL 0.0006 | lr 0.00008 | Pool 12
+58.97 Mio Spiele | 1230/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0008 | lr 0.00008 | Pool 12
+59.04 Mio Spiele | 1228/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.3 | KL 0.0006 | lr 0.00008 | Pool 12
+59.12 Mio Spiele | 1229/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 10.9 | KL 0.0008 | lr 0.00008 | Pool 12
+59.20 Mio Spiele | 1226/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 10.9 | KL 0.0008 | lr 0.00008 | Pool 12
+59.27 Mio Spiele | 1224/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0006 | lr 0.00008 | Pool 12
+59.34 Mio Spiele | 1222/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.2 | KL 0.0006 | lr 0.00008 | Pool 12
+59.42 Mio Spiele | 1220/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.1 | KL 0.0005 | lr 0.00008 | Pool 12
+59.47 Mio Spiele | 1220/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0006 | lr 0.00008 | Pool 12
+fertig: 59465728 Spiele, 57534 s gesamt
+fortgesetzt bei 59465728 Spielen
+59.54 Mio Spiele | 1202/s | Spielen 20% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00008 | Pool 12
+59.61 Mio Spiele | 1192/s | Spielen 20% | Unordnung 0.109 | Bewerterfehler 10.7 | KL 0.0006 | lr 0.00008 | Pool 12
+59.70 Mio Spiele | 1206/s | Spielen 20% | Unordnung 0.109 | Bewerterfehler 11.1 | KL 0.0006 | lr 0.00008 | Pool 12
+59.77 Mio Spiele | 1204/s | Spielen 20% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00008 | Pool 12
+59.85 Mio Spiele | 1213/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.1 | KL 0.0006 | lr 0.00008 | Pool 12
+59.93 Mio Spiele | 1220/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0006 | lr 0.00008 | Pool 12
+60.01 Mio Spiele | 1220/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0006 | lr 0.00008 | Pool 12
+60.08 Mio Spiele | 1219/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.1 | KL 0.0006 | lr 0.00007 | Pool 12
+60.15 Mio Spiele | 1219/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.1 | KL 0.0007 | lr 0.00007 | Pool 12
+60.20 Mio Spiele | 1222/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0006 | lr 0.00007 | Pool 12
+fertig: 60203008 Spiele, 58138 s gesamt
+fortgesetzt bei 60203008 Spielen
+60.28 Mio Spiele | 1250/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0006 | lr 0.00007 | Pool 12
+60.36 Mio Spiele | 1240/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0006 | lr 0.00007 | Pool 12
+60.44 Mio Spiele | 1238/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0005 | lr 0.00007 | Pool 12
+60.52 Mio Spiele | 1237/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.0 | KL 0.0007 | lr 0.00007 | Pool 12
+60.60 Mio Spiele | 1238/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0005 | lr 0.00007 | Pool 12
+60.68 Mio Spiele | 1232/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.0 | KL 0.0005 | lr 0.00007 | Pool 12
+60.75 Mio Spiele | 1227/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.0 | KL 0.0006 | lr 0.00007 | Pool 12
+60.83 Mio Spiele | 1227/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.1 | KL 0.0006 | lr 0.00007 | Pool 12
+60.92 Mio Spiele | 1227/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.8 | KL 0.0006 | lr 0.00007 | Pool 12
+60.94 Mio Spiele | 1227/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0005 | lr 0.00007 | Pool 12
+fertig: 60940288 Spiele, 58738 s gesamt
+fortgesetzt bei 60940288 Spielen
+61.02 Mio Spiele | 1241/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00007 | Pool 12
+61.10 Mio Spiele | 1233/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00007 | Pool 12
+61.19 Mio Spiele | 1237/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0006 | lr 0.00007 | Pool 12
+61.27 Mio Spiele | 1240/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00007 | Pool 12
+61.34 Mio Spiele | 1233/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.2 | KL 0.0006 | lr 0.00007 | Pool 12
+61.42 Mio Spiele | 1231/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0006 | lr 0.00007 | Pool 12
+61.50 Mio Spiele | 1232/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.2 | KL 0.0008 | lr 0.00007 | Pool 12
+61.58 Mio Spiele | 1232/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0005 | lr 0.00007 | Pool 12
+61.65 Mio Spiele | 1228/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0006 | lr 0.00007 | Pool 12
+61.68 Mio Spiele | 1227/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0005 | lr 0.00007 | Pool 12
+fertig: 61677568 Spiele, 59339 s gesamt
+fortgesetzt bei 61677568 Spielen
+61.75 Mio Spiele | 1193/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.1 | KL 0.0006 | lr 0.00007 | Pool 13
+61.83 Mio Spiele | 1197/s | Spielen 20% | Unordnung 0.111 | Bewerterfehler 10.9 | KL 0.0007 | lr 0.00007 | Pool 13
+61.90 Mio Spiele | 1192/s | Spielen 20% | Unordnung 0.111 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00007 | Pool 13
+61.97 Mio Spiele | 1200/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.2 | KL 0.0005 | lr 0.00007 | Pool 13
+62.05 Mio Spiele | 1204/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.2 | KL 0.0006 | lr 0.00007 | Pool 13
+62.12 Mio Spiele | 1207/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 11.0 | KL 0.0005 | lr 0.00007 | Pool 13
+62.19 Mio Spiele | 1209/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00007 | Pool 13
+62.27 Mio Spiele | 1210/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00007 | Pool 13
+62.35 Mio Spiele | 1213/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 11.0 | KL 0.0006 | lr 0.00007 | Pool 13
+62.41 Mio Spiele | 1214/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00007 | Pool 13
+fertig: 62406656 Spiele, 59940 s gesamt
+fortgesetzt bei 62406656 Spielen
+62.48 Mio Spiele | 1159/s | Spielen 20% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00007 | Pool 13
+62.55 Mio Spiele | 1142/s | Spielen 20% | Unordnung 0.110 | Bewerterfehler 11.0 | KL 0.0006 | lr 0.00007 | Pool 13
+62.63 Mio Spiele | 1158/s | Spielen 20% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0007 | lr 0.00007 | Pool 13
+62.70 Mio Spiele | 1166/s | Spielen 20% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00007 | Pool 13
+62.78 Mio Spiele | 1168/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00007 | Pool 13
+62.84 Mio Spiele | 1146/s | Spielen 20% | Unordnung 0.110 | Bewerterfehler 10.7 | KL 0.0005 | lr 0.00007 | Pool 13
+62.91 Mio Spiele | 1151/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0005 | lr 0.00007 | Pool 13
+62.99 Mio Spiele | 1154/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.8 | KL 0.0004 | lr 0.00007 | Pool 13
+63.06 Mio Spiele | 1158/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.1 | KL 0.0005 | lr 0.00007 | Pool 13
+63.11 Mio Spiele | 1161/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00006 | Pool 13
+fertig: 63111168 Spiele, 60547 s gesamt
+fortgesetzt bei 63111168 Spielen
+63.18 Mio Spiele | 1195/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00006 | Pool 13
+63.26 Mio Spiele | 1188/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0005 | lr 0.00006 | Pool 13
+63.33 Mio Spiele | 1187/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00006 | Pool 13
+63.41 Mio Spiele | 1185/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00006 | Pool 13
+63.48 Mio Spiele | 1185/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00006 | Pool 13
+63.55 Mio Spiele | 1186/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00006 | Pool 13
+63.63 Mio Spiele | 1187/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 10.9 | KL 0.0006 | lr 0.00006 | Pool 13
+63.70 Mio Spiele | 1187/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00006 | Pool 13
+63.77 Mio Spiele | 1191/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.1 | KL 0.0006 | lr 0.00006 | Pool 13
+63.83 Mio Spiele | 1195/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00006 | Pool 13
+fertig: 63832064 Spiele, 61151 s gesamt
+fortgesetzt bei 63832064 Spielen
+63.91 Mio Spiele | 1218/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00006 | Pool 13
+63.98 Mio Spiele | 1212/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00006 | Pool 13
+64.05 Mio Spiele | 1204/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.8 | KL 0.0003 | lr 0.00006 | Pool 13
+64.13 Mio Spiele | 1203/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0006 | lr 0.00006 | Pool 13
+64.20 Mio Spiele | 1206/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.7 | KL 0.0003 | lr 0.00006 | Pool 13
+64.27 Mio Spiele | 1208/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00006 | Pool 13
+64.35 Mio Spiele | 1207/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0003 | lr 0.00006 | Pool 13
+64.42 Mio Spiele | 1206/s | Spielen 21% | Unordnung 0.107 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00006 | Pool 13
+64.50 Mio Spiele | 1207/s | Spielen 21% | Unordnung 0.106 | Bewerterfehler 11.0 | KL 0.0006 | lr 0.00006 | Pool 13
+64.56 Mio Spiele | 1208/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00006 | Pool 13
+fertig: 64561152 Spiele, 61754 s gesamt
+fortgesetzt bei 64561152 Spielen
+64.63 Mio Spiele | 1220/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.0 | KL 0.0003 | lr 0.00006 | Pool 13
+64.71 Mio Spiele | 1222/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00006 | Pool 13
+64.78 Mio Spiele | 1217/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.0 | KL 0.0006 | lr 0.00006 | Pool 13
+64.86 Mio Spiele | 1212/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0006 | lr 0.00006 | Pool 13
+64.93 Mio Spiele | 1212/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00006 | Pool 13
+65.00 Mio Spiele | 1214/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00006 | Pool 13
+65.08 Mio Spiele | 1215/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0005 | lr 0.00006 | Pool 13
+65.15 Mio Spiele | 1215/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.8 | KL 0.0005 | lr 0.00006 | Pool 13
+65.22 Mio Spiele | 1212/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 10.7 | KL 0.0005 | lr 0.00006 | Pool 13
+65.29 Mio Spiele | 1205/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.1 | KL 0.0005 | lr 0.00006 | Pool 13
+fertig: 65290240 Spiele, 62359 s gesamt
+fortgesetzt bei 65290240 Spielen
+65.36 Mio Spiele | 1185/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 10.7 | KL 0.0004 | lr 0.00006 | Pool 13
+65.44 Mio Spiele | 1143/s | Spielen 20% | Unordnung 0.108 | Bewerterfehler 10.8 | KL 0.0005 | lr 0.00006 | Pool 13
+65.51 Mio Spiele | 1156/s | Spielen 20% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00006 | Pool 13
+65.59 Mio Spiele | 1165/s | Spielen 20% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00006 | Pool 13
+65.66 Mio Spiele | 1172/s | Spielen 20% | Unordnung 0.109 | Bewerterfehler 10.8 | KL 0.0004 | lr 0.00006 | Pool 13
+65.73 Mio Spiele | 1176/s | Spielen 20% | Unordnung 0.110 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00006 | Pool 13
+65.81 Mio Spiele | 1182/s | Spielen 20% | Unordnung 0.108 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00006 | Pool 13
+65.88 Mio Spiele | 1187/s | Spielen 20% | Unordnung 0.108 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00006 | Pool 13
+65.95 Mio Spiele | 1190/s | Spielen 20% | Unordnung 0.107 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00006 | Pool 13
+66.01 Mio Spiele | 1192/s | Spielen 20% | Unordnung 0.108 | Bewerterfehler 11.1 | KL 0.0004 | lr 0.00006 | Pool 13
+fertig: 66011136 Spiele, 62964 s gesamt
+fortgesetzt bei 66011136 Spielen
+66.08 Mio Spiele | 1179/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.7 | KL 0.0004 | lr 0.00006 | Pool 14
+66.16 Mio Spiele | 1183/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00006 | Pool 14
+66.23 Mio Spiele | 1190/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 11.0 | KL 0.0003 | lr 0.00006 | Pool 14
+66.31 Mio Spiele | 1193/s | Spielen 21% | Unordnung 0.108 | Bewerterfehler 11.1 | KL 0.0003 | lr 0.00006 | Pool 14
+66.38 Mio Spiele | 1186/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00006 | Pool 14
+66.45 Mio Spiele | 1186/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00006 | Pool 14
+66.53 Mio Spiele | 1187/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00006 | Pool 14
+66.60 Mio Spiele | 1192/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0003 | lr 0.00006 | Pool 14
+66.67 Mio Spiele | 1196/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.8 | KL 0.0005 | lr 0.00006 | Pool 14
+66.73 Mio Spiele | 1197/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00005 | Pool 14
+fertig: 66732032 Spiele, 63566 s gesamt
+fortgesetzt bei 66732032 Spielen
+66.81 Mio Spiele | 1187/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00005 | Pool 14
+66.88 Mio Spiele | 1201/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00005 | Pool 14
+66.95 Mio Spiele | 1207/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00005 | Pool 14
+67.03 Mio Spiele | 1210/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00005 | Pool 14
+67.10 Mio Spiele | 1206/s | Spielen 21% | Unordnung 0.109 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00005 | Pool 14
+67.17 Mio Spiele | 1199/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00005 | Pool 14
+67.25 Mio Spiele | 1200/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.0 | KL 0.0005 | lr 0.00005 | Pool 14
+67.32 Mio Spiele | 1199/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00005 | Pool 14
+67.40 Mio Spiele | 1202/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 11.0 | KL 0.0005 | lr 0.00005 | Pool 14
+67.46 Mio Spiele | 1203/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.9 | KL 0.0003 | lr 0.00005 | Pool 14
+fertig: 67461120 Spiele, 64172 s gesamt
+fortgesetzt bei 67461120 Spielen
+67.53 Mio Spiele | 1218/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 10.8 | KL 0.0004 | lr 0.00005 | Pool 14
+67.61 Mio Spiele | 1223/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 11.0 | KL 0.0003 | lr 0.00005 | Pool 14
+67.69 Mio Spiele | 1229/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.9 | KL 0.0005 | lr 0.00005 | Pool 14
+67.77 Mio Spiele | 1238/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.8 | KL 0.0002 | lr 0.00005 | Pool 14
+67.85 Mio Spiele | 1239/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 10.7 | KL 0.0004 | lr 0.00005 | Pool 14
+67.93 Mio Spiele | 1237/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00005 | Pool 14
+68.01 Mio Spiele | 1236/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.9 | KL 0.0003 | lr 0.00005 | Pool 14
+68.08 Mio Spiele | 1233/s | Spielen 21% | Unordnung 0.113 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00005 | Pool 14
+68.16 Mio Spiele | 1232/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.8 | KL 0.0004 | lr 0.00005 | Pool 14
+68.21 Mio Spiele | 1232/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 10.7 | KL 0.0003 | lr 0.00005 | Pool 14
+fertig: 68206592 Spiele, 64777 s gesamt
+fortgesetzt bei 68206592 Spielen
+68.29 Mio Spiele | 1243/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.8 | KL 0.0004 | lr 0.00005 | Pool 14
+68.37 Mio Spiele | 1240/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.8 | KL 0.0004 | lr 0.00005 | Pool 14
+68.45 Mio Spiele | 1238/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.9 | KL 0.0003 | lr 0.00005 | Pool 14
+68.53 Mio Spiele | 1234/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 10.8 | KL 0.0005 | lr 0.00005 | Pool 14
+68.60 Mio Spiele | 1230/s | Spielen 21% | Unordnung 0.110 | Bewerterfehler 11.2 | KL 0.0004 | lr 0.00005 | Pool 14
+68.67 Mio Spiele | 1228/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00005 | Pool 14
+68.75 Mio Spiele | 1227/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.8 | KL 0.0003 | lr 0.00005 | Pool 14
+68.82 Mio Spiele | 1225/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 10.9 | KL 0.0003 | lr 0.00005 | Pool 14
+68.90 Mio Spiele | 1226/s | Spielen 21% | Unordnung 0.113 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00005 | Pool 14
+68.94 Mio Spiele | 1226/s | Spielen 21% | Unordnung 0.114 | Bewerterfehler 10.8 | KL 0.0003 | lr 0.00005 | Pool 14
+fertig: 68943872 Spiele, 65378 s gesamt
+fortgesetzt bei 68943872 Spielen
+69.03 Mio Spiele | 1231/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00005 | Pool 14
+69.11 Mio Spiele | 1231/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.9 | KL 0.0003 | lr 0.00005 | Pool 14
+69.18 Mio Spiele | 1225/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.8 | KL 0.0004 | lr 0.00005 | Pool 14
+69.26 Mio Spiele | 1223/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00005 | Pool 14
+69.33 Mio Spiele | 1223/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.8 | KL 0.0005 | lr 0.00005 | Pool 14
+69.41 Mio Spiele | 1225/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.8 | KL 0.0002 | lr 0.00005 | Pool 14
+69.48 Mio Spiele | 1224/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 11.0 | KL 0.0002 | lr 0.00005 | Pool 14
+69.57 Mio Spiele | 1225/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 11.0 | KL 0.0003 | lr 0.00005 | Pool 14
+69.65 Mio Spiele | 1227/s | Spielen 21% | Unordnung 0.111 | Bewerterfehler 11.0 | KL 0.0003 | lr 0.00005 | Pool 14
+69.68 Mio Spiele | 1227/s | Spielen 21% | Unordnung 0.113 | Bewerterfehler 11.0 | KL 0.0003 | lr 0.00005 | Pool 14
+fertig: 69681152 Spiele, 65980 s gesamt
+fortgesetzt bei 69681152 Spielen
+69.75 Mio Spiele | 1219/s | Spielen 21% | Unordnung 0.113 | Bewerterfehler 10.9 | KL 0.0003 | lr 0.00005 | Pool 14
+69.83 Mio Spiele | 1206/s | Spielen 21% | Unordnung 0.113 | Bewerterfehler 10.9 | KL 0.0003 | lr 0.00005 | Pool 14
+69.90 Mio Spiele | 1207/s | Spielen 21% | Unordnung 0.114 | Bewerterfehler 10.9 | KL 0.0004 | lr 0.00005 | Pool 14
+69.98 Mio Spiele | 1212/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 10.9 | KL 0.0003 | lr 0.00005 | Pool 14
+70.05 Mio Spiele | 1215/s | Spielen 21% | Unordnung 0.113 | Bewerterfehler 10.9 | KL 0.0002 | lr 0.00005 | Pool 14
+70.12 Mio Spiele | 1215/s | Spielen 21% | Unordnung 0.113 | Bewerterfehler 10.8 | KL 0.0003 | lr 0.00005 | Pool 14
+70.20 Mio Spiele | 1212/s | Spielen 21% | Unordnung 0.113 | Bewerterfehler 10.8 | KL 0.0003 | lr 0.00005 | Pool 14
+70.27 Mio Spiele | 1211/s | Spielen 21% | Unordnung 0.114 | Bewerterfehler 11.1 | KL 0.0003 | lr 0.00005 | Pool 14
+70.34 Mio Spiele | 1210/s | Spielen 21% | Unordnung 0.114 | Bewerterfehler 10.8 | KL 0.0003 | lr 0.00005 | Pool 14
+70.41 Mio Spiele | 1206/s | Spielen 21% | Unordnung 0.112 | Bewerterfehler 11.0 | KL 0.0004 | lr 0.00005 | Pool 14
+fertig: 70410240 Spiele, 66584 s gesamt
+unbekannt: W
+denk: 533 Spiele, 4300 Stellen (36/s), andere Karte 50.4%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.1178, Puffer 4300
+denk: 867 Spiele, 6990 Stellen (36/s), andere Karte 50.6%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0771, Puffer 6990
+denk: 1122 Spiele, 9137 Stellen (36/s), andere Karte 50.6%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0711, Puffer 9137
+denk: 1442 Spiele, 11805 Stellen (36/s), andere Karte 50.2%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0730, Puffer 11805
+denk: 1758 Spiele, 14453 Stellen (36/s), andere Karte 50.2%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0641, Puffer 14453
+denk: 2077 Spiele, 17132 Stellen (36/s), andere Karte 50.0%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0608, Puffer 17132
+denk: 2345 Spiele, 19269 Stellen (36/s), andere Karte 50.1%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0608, Puffer 19269
+denk: 2621 Spiele, 21521 Stellen (36/s), andere Karte 50.1%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0605, Puffer 21521
+fertig denk: 2621 Spiele, 21521 Stellen, 70412861 Spiele gesamt
+denk: 314 Spiele, 2678 Stellen (36/s), andere Karte 49.2%, dort 2.17 Punkte, Abstand zum Vorausdenken 0.0966, Puffer 24199
+denk: 569 Spiele, 4829 Stellen (35/s), andere Karte 49.9%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0850, Puffer 26350
+denk: 837 Spiele, 6944 Stellen (35/s), andere Karte 49.9%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0670, Puffer 28465
+denk: 1103 Spiele, 9088 Stellen (35/s), andere Karte 49.4%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0746, Puffer 30609
+denk: 1427 Spiele, 11746 Stellen (35/s), andere Karte 49.6%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0619, Puffer 33267
+denk: 1684 Spiele, 13887 Stellen (35/s), andere Karte 49.8%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0626, Puffer 35408
+denk: 1938 Spiele, 16027 Stellen (35/s), andere Karte 49.9%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0573, Puffer 37548
+denk: 2254 Spiele, 18700 Stellen (35/s), andere Karte 49.9%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0622, Puffer 40221
+denk: 2508 Spiele, 20844 Stellen (35/s), andere Karte 50.0%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0670, Puffer 42365
+fertig denk: 2544 Spiele, 21170 Stellen, 70415405 Spiele gesamt
+denk: 255 Spiele, 2151 Stellen (35/s), andere Karte 51.8%, dort 2.18 Punkte, Abstand zum Vorausdenken 0.1016, Puffer 44842
+denk: 513 Spiele, 4279 Stellen (35/s), andere Karte 50.9%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0958, Puffer 46970
+denk: 772 Spiele, 6399 Stellen (35/s), andere Karte 50.7%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0801, Puffer 49090
+denk: 1023 Spiele, 8539 Stellen (35/s), andere Karte 50.5%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0747, Puffer 51230
+denk: 1279 Spiele, 10681 Stellen (35/s), andere Karte 50.4%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0672, Puffer 53372
+denk: 1527 Spiele, 12836 Stellen (35/s), andere Karte 50.5%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0709, Puffer 55527
+denk: 1771 Spiele, 14964 Stellen (35/s), andere Karte 50.3%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0655, Puffer 57655
+denk: 2023 Spiele, 17106 Stellen (35/s), andere Karte 50.1%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0655, Puffer 59797
+denk: 2278 Spiele, 19247 Stellen (35/s), andere Karte 50.3%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0666, Puffer 61938
+fertig denk: 2498 Spiele, 21156 Stellen, 70417903 Spiele gesamt
+denk: 247 Spiele, 2133 Stellen (35/s), andere Karte 50.8%, dort 2.31 Punkte, Abstand zum Vorausdenken 0.1039, Puffer 65980
+denk: 489 Spiele, 4277 Stellen (35/s), andere Karte 50.4%, dort 2.32 Punkte, Abstand zum Vorausdenken 0.0892, Puffer 68124
+denk: 797 Spiele, 6941 Stellen (36/s), andere Karte 50.3%, dort 2.18 Punkte, Abstand zum Vorausdenken 0.0917, Puffer 70788
+denk: 1037 Spiele, 9081 Stellen (35/s), andere Karte 50.1%, dort 2.15 Punkte, Abstand zum Vorausdenken 0.0799, Puffer 72928
+denk: 1291 Spiele, 11226 Stellen (35/s), andere Karte 50.4%, dort 2.14 Punkte, Abstand zum Vorausdenken 0.0777, Puffer 75073
+denk: 1543 Spiele, 13384 Stellen (35/s), andere Karte 50.2%, dort 2.14 Punkte, Abstand zum Vorausdenken 0.0724, Puffer 77231
+denk: 1862 Spiele, 16083 Stellen (36/s), andere Karte 50.3%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0742, Puffer 79930
+denk: 2175 Spiele, 18761 Stellen (36/s), andere Karte 50.4%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0744, Puffer 82608
+denk: 2492 Spiele, 21415 Stellen (36/s), andere Karte 50.6%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0745, Puffer 85262
+fertig denk: 2496 Spiele, 21446 Stellen, 70420399 Spiele gesamt
+denk: 315 Spiele, 2714 Stellen (36/s), andere Karte 50.4%, dort 2.06 Punkte, Abstand zum Vorausdenken 0.0922, Puffer 88007
+denk: 570 Spiele, 4867 Stellen (36/s), andere Karte 50.9%, dort 2.04 Punkte, Abstand zum Vorausdenken 0.0960, Puffer 90160
+denk: 826 Spiele, 7002 Stellen (36/s), andere Karte 51.2%, dort 2.07 Punkte, Abstand zum Vorausdenken 0.0918, Puffer 92295
+denk: 1135 Spiele, 9672 Stellen (36/s), andere Karte 51.0%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0794, Puffer 94965
+denk: 1456 Spiele, 12356 Stellen (36/s), andere Karte 51.4%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0793, Puffer 97649
+denk: 1780 Spiele, 15017 Stellen (36/s), andere Karte 51.2%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0803, Puffer 100310
+denk: 2089 Spiele, 17692 Stellen (36/s), andere Karte 50.9%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0772, Puffer 102985
+denk: 2345 Spiele, 19812 Stellen (36/s), andere Karte 51.1%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0762, Puffer 105105
+fertig denk: 2544 Spiele, 21518 Stellen, 70422943 Spiele gesamt
+denk: 307 Spiele, 2690 Stellen (36/s), andere Karte 48.6%, dort 2.15 Punkte, Abstand zum Vorausdenken 0.0972, Puffer 109501
+denk: 618 Spiele, 5369 Stellen (36/s), andere Karte 50.8%, dort 2.14 Punkte, Abstand zum Vorausdenken 0.0858, Puffer 112180
+denk: 874 Spiele, 7526 Stellen (36/s), andere Karte 50.7%, dort 2.16 Punkte, Abstand zum Vorausdenken 0.0879, Puffer 114337
+denk: 1188 Spiele, 10185 Stellen (36/s), andere Karte 51.1%, dort 2.14 Punkte, Abstand zum Vorausdenken 0.0839, Puffer 116996
+denk: 1497 Spiele, 12864 Stellen (36/s), andere Karte 50.7%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0786, Puffer 119675
+denk: 1805 Spiele, 15543 Stellen (36/s), andere Karte 50.5%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0742, Puffer 122354
+denk: 2066 Spiele, 17713 Stellen (36/s), andere Karte 50.7%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0799, Puffer 124524
+denk: 2377 Spiele, 20379 Stellen (36/s), andere Karte 50.5%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0768, Puffer 127190
+fertig denk: 2518 Spiele, 21606 Stellen, 70425461 Spiele gesamt
+denk: 308 Spiele, 2658 Stellen (36/s), andere Karte 50.8%, dort 2.06 Punkte, Abstand zum Vorausdenken 0.0912, Puffer 131075
+denk: 557 Spiele, 4810 Stellen (36/s), andere Karte 50.7%, dort 2.14 Punkte, Abstand zum Vorausdenken 0.0901, Puffer 133227
+denk: 807 Spiele, 6985 Stellen (35/s), andere Karte 49.7%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0942, Puffer 135402
+denk: 1059 Spiele, 9149 Stellen (35/s), andere Karte 50.0%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0878, Puffer 137566
+denk: 1373 Spiele, 11824 Stellen (35/s), andere Karte 50.0%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0798, Puffer 140241
+denk: 1620 Spiele, 13987 Stellen (36/s), andere Karte 49.9%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0776, Puffer 142404
+denk: 1923 Spiele, 16646 Stellen (36/s), andere Karte 49.9%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0790, Puffer 145063
+denk: 2241 Spiele, 19297 Stellen (36/s), andere Karte 49.9%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0815, Puffer 147714
+denk: 2501 Spiele, 21529 Stellen (36/s), andere Karte 49.8%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0788, Puffer 149946
+fertig denk: 2501 Spiele, 21529 Stellen, 70427962 Spiele gesamt
+denk: 244 Spiele, 2127 Stellen (35/s), andere Karte 49.8%, dort 2.05 Punkte, Abstand zum Vorausdenken 0.0953, Puffer 152073
+denk: 486 Spiele, 4266 Stellen (35/s), andere Karte 50.3%, dort 2.05 Punkte, Abstand zum Vorausdenken 0.0865, Puffer 154212
+denk: 735 Spiele, 6422 Stellen (35/s), andere Karte 49.8%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0901, Puffer 156368
+denk: 1034 Spiele, 9079 Stellen (36/s), andere Karte 49.2%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0886, Puffer 159025
+denk: 1343 Spiele, 11764 Stellen (36/s), andere Karte 49.3%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0887, Puffer 161710
+denk: 1647 Spiele, 14436 Stellen (36/s), andere Karte 49.7%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0862, Puffer 164382
+denk: 1894 Spiele, 16561 Stellen (36/s), andere Karte 50.0%, dort 2.14 Punkte, Abstand zum Vorausdenken 0.0813, Puffer 166507
+denk: 2134 Spiele, 18675 Stellen (35/s), andere Karte 50.1%, dort 2.15 Punkte, Abstand zum Vorausdenken 0.0849, Puffer 168621
+denk: 2383 Spiele, 20817 Stellen (35/s), andere Karte 50.4%, dort 2.15 Punkte, Abstand zum Vorausdenken 0.0799, Puffer 170763
+fertig denk: 2423 Spiele, 21159 Stellen, 70430385 Spiele gesamt
+denk: 248 Spiele, 2153 Stellen (32/s), andere Karte 49.9%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0988, Puffer 173258
+denk: 493 Spiele, 4283 Stellen (33/s), andere Karte 51.7%, dort 2.07 Punkte, Abstand zum Vorausdenken 0.0941, Puffer 175388
+denk: 740 Spiele, 6422 Stellen (33/s), andere Karte 51.4%, dort 2.14 Punkte, Abstand zum Vorausdenken 0.0921, Puffer 177527
+denk: 987 Spiele, 8567 Stellen (33/s), andere Karte 50.9%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0937, Puffer 179672
+denk: 1225 Spiele, 10712 Stellen (33/s), andere Karte 51.5%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0882, Puffer 181817
+denk: 1461 Spiele, 12849 Stellen (32/s), andere Karte 51.0%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0901, Puffer 183954
+denk: 1701 Spiele, 14990 Stellen (32/s), andere Karte 51.1%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0858, Puffer 186095
+denk: 1941 Spiele, 17128 Stellen (32/s), andere Karte 51.1%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0776, Puffer 188233
+denk: 2191 Spiele, 19285 Stellen (33/s), andere Karte 51.1%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0826, Puffer 190390
+fertig denk: 2235 Spiele, 19644 Stellen, 70432620 Spiele gesamt
+denk: 305 Spiele, 2676 Stellen (36/s), andere Karte 48.4%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0946, Puffer 193425
+denk: 612 Spiele, 5339 Stellen (36/s), andere Karte 49.1%, dort 2.14 Punkte, Abstand zum Vorausdenken 0.0904, Puffer 196088
+denk: 911 Spiele, 7996 Stellen (36/s), andere Karte 49.9%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0896, Puffer 198745
+denk: 1147 Spiele, 10152 Stellen (36/s), andere Karte 50.1%, dort 2.06 Punkte, Abstand zum Vorausdenken 0.0874, Puffer 200901
+denk: 1389 Spiele, 12295 Stellen (36/s), andere Karte 50.0%, dort 2.05 Punkte, Abstand zum Vorausdenken 0.0827, Puffer 203044
+denk: 1706 Spiele, 14980 Stellen (36/s), andere Karte 50.1%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0855, Puffer 205729
+denk: 1948 Spiele, 17116 Stellen (36/s), andere Karte 50.3%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0863, Puffer 207865
+denk: 2189 Spiele, 19236 Stellen (36/s), andere Karte 50.3%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0833, Puffer 209985
+fertig denk: 2422 Spiele, 21300 Stellen, 70435042 Spiele gesamt
+denk: 246 Spiele, 2160 Stellen (31/s), andere Karte 50.3%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0981, Puffer 214209
+denk: 492 Spiele, 4329 Stellen (33/s), andere Karte 51.0%, dort 2.20 Punkte, Abstand zum Vorausdenken 0.0968, Puffer 216378
+denk: 797 Spiele, 6999 Stellen (34/s), andere Karte 50.5%, dort 2.15 Punkte, Abstand zum Vorausdenken 0.0911, Puffer 219048
+denk: 1032 Spiele, 9140 Stellen (34/s), andere Karte 49.9%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0880, Puffer 221189
+denk: 1269 Spiele, 11281 Stellen (35/s), andere Karte 49.8%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0886, Puffer 223330
+denk: 1521 Spiele, 13426 Stellen (35/s), andere Karte 49.6%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0842, Puffer 225475
+denk: 1761 Spiele, 15566 Stellen (35/s), andere Karte 50.0%, dort 2.14 Punkte, Abstand zum Vorausdenken 0.0835, Puffer 227615
+denk: 2060 Spiele, 18227 Stellen (35/s), andere Karte 50.1%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0895, Puffer 230276
+denk: 2303 Spiele, 20410 Stellen (35/s), andere Karte 49.9%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0941, Puffer 232459
+fertig denk: 2380 Spiele, 21092 Stellen, 70437422 Spiele gesamt
+denk: 244 Spiele, 2118 Stellen (35/s), andere Karte 50.2%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0928, Puffer 235259
+denk: 544 Spiele, 4796 Stellen (36/s), andere Karte 51.5%, dort 2.16 Punkte, Abstand zum Vorausdenken 0.0960, Puffer 237937
+denk: 771 Spiele, 6934 Stellen (35/s), andere Karte 51.2%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0904, Puffer 240075
+denk: 1019 Spiele, 9057 Stellen (35/s), andere Karte 50.7%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0880, Puffer 242198
+denk: 1261 Spiele, 11208 Stellen (35/s), andere Karte 51.0%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0893, Puffer 244349
+denk: 1496 Spiele, 13334 Stellen (35/s), andere Karte 50.6%, dort 2.07 Punkte, Abstand zum Vorausdenken 0.0865, Puffer 246475
+denk: 1794 Spiele, 16021 Stellen (35/s), andere Karte 50.4%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0854, Puffer 249162
+denk: 2035 Spiele, 18189 Stellen (35/s), andere Karte 50.5%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0895, Puffer 251330
+denk: 2268 Spiele, 20341 Stellen (35/s), andere Karte 50.6%, dort 2.07 Punkte, Abstand zum Vorausdenken 0.0820, Puffer 253482
+fertig denk: 2369 Spiele, 21192 Stellen, 70439791 Spiele gesamt
+denk: 301 Spiele, 2678 Stellen (37/s), andere Karte 50.6%, dort 2.03 Punkte, Abstand zum Vorausdenken 0.0961, Puffer 257011
+denk: 608 Spiele, 5359 Stellen (37/s), andere Karte 50.9%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0930, Puffer 259692
+denk: 913 Spiele, 8049 Stellen (37/s), andere Karte 50.9%, dort 2.07 Punkte, Abstand zum Vorausdenken 0.0944, Puffer 262382
+denk: 1207 Spiele, 10713 Stellen (37/s), andere Karte 50.5%, dort 2.06 Punkte, Abstand zum Vorausdenken 0.0933, Puffer 265046
+denk: 1451 Spiele, 12869 Stellen (36/s), andere Karte 50.3%, dort 2.07 Punkte, Abstand zum Vorausdenken 0.0827, Puffer 267202
+denk: 1751 Spiele, 15550 Stellen (36/s), andere Karte 50.4%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0919, Puffer 269883
+denk: 1990 Spiele, 17705 Stellen (36/s), andere Karte 50.4%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0867, Puffer 272038
+denk: 2239 Spiele, 19866 Stellen (36/s), andere Karte 50.3%, dort 2.07 Punkte, Abstand zum Vorausdenken 0.0922, Puffer 274199
+fertig denk: 2454 Spiele, 21769 Stellen, 70442245 Spiele gesamt
+denk: 304 Spiele, 2672 Stellen (37/s), andere Karte 49.5%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0995, Puffer 278774
+denk: 591 Spiele, 5338 Stellen (36/s), andere Karte 49.3%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0938, Puffer 281440
+denk: 828 Spiele, 7479 Stellen (36/s), andere Karte 49.1%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0932, Puffer 283581
+denk: 1140 Spiele, 10189 Stellen (36/s), andere Karte 49.5%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0926, Puffer 286291
+denk: 1443 Spiele, 12854 Stellen (36/s), andere Karte 49.5%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0869, Puffer 288956
+denk: 1745 Spiele, 15529 Stellen (36/s), andere Karte 49.6%, dort 2.14 Punkte, Abstand zum Vorausdenken 0.0937, Puffer 291631
+denk: 2050 Spiele, 18199 Stellen (36/s), andere Karte 49.9%, dort 2.15 Punkte, Abstand zum Vorausdenken 0.0905, Puffer 294301
+denk: 2357 Spiele, 20894 Stellen (36/s), andere Karte 49.9%, dort 2.14 Punkte, Abstand zum Vorausdenken 0.0896, Puffer 296996
+fertig denk: 2466 Spiele, 21853 Stellen, 70444711 Spiele gesamt
+denk: 307 Spiele, 2663 Stellen (35/s), andere Karte 52.2%, dort 2.20 Punkte, Abstand zum Vorausdenken 0.0969, Puffer 300618
+denk: 545 Spiele, 4819 Stellen (36/s), andere Karte 51.6%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0983, Puffer 302774
+denk: 788 Spiele, 6961 Stellen (35/s), andere Karte 51.6%, dort 2.17 Punkte, Abstand zum Vorausdenken 0.0904, Puffer 304916
+denk: 1031 Spiele, 9113 Stellen (35/s), andere Karte 51.5%, dort 2.15 Punkte, Abstand zum Vorausdenken 0.0931, Puffer 307068
+denk: 1268 Spiele, 11258 Stellen (35/s), andere Karte 51.5%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0918, Puffer 309213
+denk: 1561 Spiele, 13935 Stellen (35/s), andere Karte 51.1%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0927, Puffer 311890
+denk: 1808 Spiele, 16079 Stellen (35/s), andere Karte 51.0%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0874, Puffer 314034
+denk: 2053 Spiele, 18232 Stellen (35/s), andere Karte 51.0%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0908, Puffer 316187
+denk: 2350 Spiele, 20908 Stellen (36/s), andere Karte 50.8%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0908, Puffer 318863
+fertig denk: 2405 Spiele, 21396 Stellen, 70447116 Spiele gesamt
+denk: 237 Spiele, 2155 Stellen (36/s), andere Karte 52.1%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0975, Puffer 321506
+denk: 542 Spiele, 4812 Stellen (36/s), andere Karte 51.2%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0983, Puffer 324163
+denk: 833 Spiele, 7483 Stellen (36/s), andere Karte 50.7%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0940, Puffer 326834
+denk: 1123 Spiele, 10182 Stellen (36/s), andere Karte 50.7%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0892, Puffer 329533
+denk: 1411 Spiele, 12846 Stellen (36/s), andere Karte 50.4%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0938, Puffer 332197
+denk: 1709 Spiele, 15512 Stellen (36/s), andere Karte 50.6%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0858, Puffer 334863
+denk: 1953 Spiele, 17665 Stellen (36/s), andere Karte 50.5%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0905, Puffer 337016
+denk: 2188 Spiele, 19819 Stellen (36/s), andere Karte 50.3%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0807, Puffer 339170
+fertig denk: 2395 Spiele, 21681 Stellen, 70449511 Spiele gesamt
+denk: 302 Spiele, 2686 Stellen (37/s), andere Karte 49.1%, dort 2.00 Punkte, Abstand zum Vorausdenken 0.0932, Puffer 343718
+denk: 605 Spiele, 5380 Stellen (37/s), andere Karte 49.8%, dort 2.04 Punkte, Abstand zum Vorausdenken 0.0906, Puffer 346412
+denk: 903 Spiele, 8050 Stellen (37/s), andere Karte 49.8%, dort 2.06 Punkte, Abstand zum Vorausdenken 0.0910, Puffer 349082
+denk: 1133 Spiele, 10207 Stellen (36/s), andere Karte 49.6%, dort 2.05 Punkte, Abstand zum Vorausdenken 0.0958, Puffer 351239
+denk: 1424 Spiele, 12886 Stellen (36/s), andere Karte 50.0%, dort 2.05 Punkte, Abstand zum Vorausdenken 0.0907, Puffer 353918
+denk: 1726 Spiele, 15567 Stellen (36/s), andere Karte 49.9%, dort 2.05 Punkte, Abstand zum Vorausdenken 0.0943, Puffer 356599
+denk: 1963 Spiele, 17724 Stellen (36/s), andere Karte 50.0%, dort 2.07 Punkte, Abstand zum Vorausdenken 0.0941, Puffer 358756
+denk: 2209 Spiele, 19871 Stellen (36/s), andere Karte 49.9%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0876, Puffer 360903
+fertig denk: 2372 Spiele, 21362 Stellen, 70451883 Spiele gesamt
+denk: 290 Spiele, 2667 Stellen (36/s), andere Karte 51.9%, dort 2.16 Punkte, Abstand zum Vorausdenken 0.0953, Puffer 365061
+denk: 531 Spiele, 4800 Stellen (35/s), andere Karte 51.5%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0960, Puffer 367194
+denk: 767 Spiele, 6932 Stellen (35/s), andere Karte 51.1%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0932, Puffer 369326
+denk: 1066 Spiele, 9604 Stellen (35/s), andere Karte 51.1%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0942, Puffer 371998
+denk: 1361 Spiele, 12280 Stellen (35/s), andere Karte 50.7%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0899, Puffer 374674
+denk: 1655 Spiele, 14939 Stellen (36/s), andere Karte 50.5%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0908, Puffer 377333
+denk: 1894 Spiele, 17076 Stellen (35/s), andere Karte 50.6%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0897, Puffer 379470
+denk: 2132 Spiele, 19232 Stellen (35/s), andere Karte 50.4%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0927, Puffer 381626
+fertig denk: 2366 Spiele, 21328 Stellen, 70454249 Spiele gesamt
+denk: 298 Spiele, 2665 Stellen (37/s), andere Karte 51.2%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0966, Puffer 386387
+denk: 542 Spiele, 4844 Stellen (37/s), andere Karte 50.6%, dort 2.05 Punkte, Abstand zum Vorausdenken 0.0936, Puffer 388566
+denk: 844 Spiele, 7516 Stellen (37/s), andere Karte 50.5%, dort 2.07 Punkte, Abstand zum Vorausdenken 0.0937, Puffer 391238
+denk: 1140 Spiele, 10202 Stellen (37/s), andere Karte 50.4%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0910, Puffer 393924
+denk: 1431 Spiele, 12869 Stellen (37/s), andere Karte 50.4%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0904, Puffer 396591
+denk: 1725 Spiele, 15575 Stellen (36/s), andere Karte 50.6%, dort 2.07 Punkte, Abstand zum Vorausdenken 0.0897, Puffer 399297
+denk: 2032 Spiele, 18248 Stellen (37/s), andere Karte 50.6%, dort 2.07 Punkte, Abstand zum Vorausdenken 0.0884, Puffer 401970
+denk: 2332 Spiele, 20915 Stellen (36/s), andere Karte 50.5%, dort 2.06 Punkte, Abstand zum Vorausdenken 0.0913, Puffer 404637
+fertig denk: 2448 Spiele, 21960 Stellen, 70456697 Spiele gesamt
+denk: 290 Spiele, 2675 Stellen (37/s), andere Karte 51.4%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0993, Puffer 408357
+denk: 581 Spiele, 5354 Stellen (37/s), andere Karte 50.5%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0899, Puffer 411036
+denk: 876 Spiele, 8038 Stellen (37/s), andere Karte 49.7%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0929, Puffer 413720
+denk: 1180 Spiele, 10733 Stellen (36/s), andere Karte 50.3%, dort 2.09 Punkte, Abstand zum Vorausdenken 0.0972, Puffer 416415
+denk: 1480 Spiele, 13396 Stellen (37/s), andere Karte 50.2%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0891, Puffer 419078
+denk: 1710 Spiele, 15550 Stellen (36/s), andere Karte 50.2%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0915, Puffer 421232
+denk: 2004 Spiele, 18225 Stellen (36/s), andere Karte 50.1%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0890, Puffer 423907
+denk: 2304 Spiele, 20901 Stellen (36/s), andere Karte 50.1%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0915, Puffer 426583
+fertig denk: 2416 Spiele, 21927 Stellen, 70459113 Spiele gesamt
+denk: 295 Spiele, 2685 Stellen (37/s), andere Karte 51.8%, dort 2.15 Punkte, Abstand zum Vorausdenken 0.0931, Puffer 430294
+denk: 594 Spiele, 5378 Stellen (36/s), andere Karte 51.1%, dort 2.16 Punkte, Abstand zum Vorausdenken 0.0919, Puffer 432987
+denk: 874 Spiele, 8046 Stellen (37/s), andere Karte 50.7%, dort 2.16 Punkte, Abstand zum Vorausdenken 0.0922, Puffer 435655
+denk: 1168 Spiele, 10719 Stellen (37/s), andere Karte 51.0%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0906, Puffer 438328
+denk: 1461 Spiele, 13389 Stellen (37/s), andere Karte 51.2%, dort 2.10 Punkte, Abstand zum Vorausdenken 0.0955, Puffer 440998
+denk: 1694 Spiele, 15538 Stellen (36/s), andere Karte 51.0%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0969, Puffer 443147
+denk: 1986 Spiele, 18210 Stellen (36/s), andere Karte 51.0%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0897, Puffer 445819
+denk: 2279 Spiele, 20880 Stellen (36/s), andere Karte 51.0%, dort 2.11 Punkte, Abstand zum Vorausdenken 0.0895, Puffer 448489
+fertig denk: 2393 Spiele, 21909 Stellen, 70461506 Spiele gesamt
+denk: 297 Spiele, 2671 Stellen (37/s), andere Karte 50.2%, dort 2.20 Punkte, Abstand zum Vorausdenken 0.0997, Puffer 452189
+denk: 589 Spiele, 5358 Stellen (37/s), andere Karte 50.1%, dort 2.17 Punkte, Abstand zum Vorausdenken 0.0926, Puffer 454876
+denk: 885 Spiele, 8047 Stellen (37/s), andere Karte 49.7%, dort 2.16 Punkte, Abstand zum Vorausdenken 0.0945, Puffer 457565
+denk: 1186 Spiele, 10730 Stellen (37/s), andere Karte 49.7%, dort 2.15 Punkte, Abstand zum Vorausdenken 0.0959, Puffer 460248
+denk: 1484 Spiele, 13389 Stellen (37/s), andere Karte 49.6%, dort 2.14 Punkte, Abstand zum Vorausdenken 0.0973, Puffer 462907
+denk: 1780 Spiele, 16068 Stellen (37/s), andere Karte 49.5%, dort 2.13 Punkte, Abstand zum Vorausdenken 0.0926, Puffer 465586
+denk: 2015 Spiele, 18223 Stellen (36/s), andere Karte 49.5%, dort 2.14 Punkte, Abstand zum Vorausdenken 0.0938, Puffer 467741
+denk: 2302 Spiele, 20906 Stellen (36/s), andere Karte 49.5%, dort 2.12 Punkte, Abstand zum Vorausdenken 0.0936, Puffer 470424
+fertig denk: 2405 Spiele, 21838 Stellen, 70463911 Spiele gesamt
+denk: 292 Spiele, 2681 Stellen (36/s), andere Karte 50.5%, dort 2.01 Punkte, Abstand zum Vorausdenken 0.0929, Puffer 474037
+denk: 533 Spiele, 4839 Stellen (35/s), andere Karte 50.4%, dort 2.04 Punkte, Abstand zum Vorausdenken 0.0962, Puffer 476195
+denk: 775 Spiele, 7001 Stellen (35/s), andere Karte 50.2%, dort 2.04 Punkte, Abstand zum Vorausdenken 0.0993, Puffer 478357
+denk: 1006 Spiele, 9137 Stellen (35/s), andere Karte 50.0%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0924, Puffer 480493
+denk: 1243 Spiele, 11298 Stellen (35/s), andere Karte 50.1%, dort 2.06 Punkte, Abstand zum Vorausdenken 0.0926, Puffer 482654
+denk: 1538 Spiele, 13979 Stellen (35/s), andere Karte 50.0%, dort 2.06 Punkte, Abstand zum Vorausdenken 0.0964, Puffer 485335
+denk: 1763 Spiele, 16143 Stellen (35/s), andere Karte 50.2%, dort 2.07 Punkte, Abstand zum Vorausdenken 0.0903, Puffer 487499
+denk: 1995 Spiele, 18277 Stellen (35/s), andere Karte 50.2%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0929, Puffer 489633
+denk: 2285 Spiele, 20969 Stellen (35/s), andere Karte 50.2%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0971, Puffer 492325
+fertig denk: 2309 Spiele, 21227 Stellen, 70466220 Spiele gesamt
+denk: 290 Spiele, 2698 Stellen (36/s), andere Karte 51.8%, dort 2.02 Punkte, Abstand zum Vorausdenken 0.0976, Puffer 495281
+denk: 578 Spiele, 5385 Stellen (37/s), andere Karte 50.8%, dort 2.00 Punkte, Abstand zum Vorausdenken 0.0927, Puffer 497968
+denk: 872 Spiele, 8073 Stellen (37/s), andere Karte 51.1%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0918, Puffer 500656
+denk: 1165 Spiele, 10772 Stellen (37/s), andere Karte 51.2%, dort 2.08 Punkte, Abstand zum Vorausdenken 0.0941, Puffer 503355
+denk: 1458 Spiele, 13427 Stellen (37/s), andere Karte 51.0%, dort 2.06 Punkte, Abstand zum Vorausdenken 0.0940, Puffer 506010
+denk: 1749 Spiele, 16113 Stellen (37/s), andere Karte 50.9%, dort 2.05 Punkte, Abstand zum Vorausdenken 0.0919, Puffer 508696
+denk: 2040 Spiele, 18797 Stellen (37/s), andere Karte 51.0%, dort 2.06 Punkte, Abstand zum Vorausdenken 0.0982, Puffer 511380
+denk: 2330 Spiele, 21481 Stellen (37/s), andere Karte 51.1%, dort 2.05 Punkte, Abstand zum Vorausdenken 0.0896, Puffer 514064
+fertig denk: 2384 Spiele, 21997 Stellen, 70468604 Spiele gesamt

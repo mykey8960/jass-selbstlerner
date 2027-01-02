@@ -7,12 +7,14 @@
 #include <chrono>
 #include <map>
 #include <filesystem>
+#include <unistd.h>
 namespace fs=std::filesystem;
 static double now(){return std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count();}
 struct Smp{u16 f[150];u16 fo[27];uint8_t n,no,kind,a;u64 legal;float lp,adv,ret,v,base;float qa[9];};
 struct BidS{u16 f[9];uint8_t n;float y;};
 int main(int ac,char**av){
-  std::map<std::string,std::string> A{{"dir","lauf"},{"verf","ppo"},{"seed","1"},{"h","256,256"},{"hc","256,256"},{"G","4096"},{"lr","0.0005"},{"lrmin","0.0001"},{"lrhalb","20e6"},{"ent","0.01"},{"entmin","0.002"},{"lam","0.9"},{"ep","2"},{"mb","8192"},{"clip","0.2"},{"eps","0.05"},{"tau","3"},{"sek","60"},{"spiele","1e12"},{"pool",""},{"poolanteil","0.3"},{"sichern","300"},{"orakel","1"},{"anteil","0.35"},{"temp","8"},{"scharf","1"},{"boden","0"}};
+  for(int i=1;i<ac;i++)if(!strcmp(av[i],"verf=denk")){execv("./denk",av);perror("denk");return 1;}
+  std::map<std::string,std::string> A{{"dir","lauf"},{"verf","ppo"},{"seed","1"},{"h","256,256"},{"hc","256,256"},{"G","4096"},{"lr","0.0005"},{"lrmin","0.0001"},{"lrhalb","20e6"},{"ent","0.01"},{"entmin","0.002"},{"lam","0.9"},{"ep","2"},{"mb","8192"},{"clip","0.2"},{"eps","0.05"},{"tau","3"},{"sek","60"},{"spiele","1e12"},{"pool",""},{"poolanteil","0.3"},{"sichern","300"},{"orakel","1"},{"angriff","0"},{"anteil","0.35"},{"temp","8"},{"scharf","1"},{"boden","0"}};
   for(int i=1;i<ac;i++){std::string s=av[i];auto p=s.find('=');std::string k=s.substr(0,p);if(!A.count(k)){fprintf(stderr,"unbekannt: %s\n",k.c_str());return 1;}A[k]=s.substr(p+1);}
   auto num=[&](const char*k){return atof(A[k].c_str());};auto lst=[&](const char*k){std::vector<int>v;const char*s=A[k].c_str();while(*s){v.push_back(strtol(s,(char**)&s,10));if(*s==',')s++;}return v;};
   int T=omp_get_max_threads();std::string D=A["dir"];fs::create_directories(D);u64 seed=atoll(A["seed"].c_str());bool ppo=A["verf"]=="ppo",alle=A["verf"]=="alle",orc=num("orakel")>0;
@@ -36,7 +38,7 @@ int main(int ac,char**av){
     {int t=omp_get_thread_num();auto&bu=buf[t];bu.clear();auto&bd=bb[t];bd.clear();Rng r(seed*1000003ULL+0x4C45524EULL*(u64)(B.games/G+1)+t*0x1234567ULL);float act[2400],o[36],q[7];
      #pragma omp for schedule(dynamic,8)
      for(int gi=0;gi<G;gi++){u64 h[4];deal(r,h);int f=r.below(4);const Brain*seat[4]={0,0,0,0}; // 0 = Schueler
-       if(!opp.empty()&&r.uni()<num("poolanteil")){int w=r.below(3),s=r.below(2);const Brain*x=opp[r.below(opp.size())].get(),*y=opp[r.below(opp.size())].get();
+       if(!opp.empty()&&r.uni()<num("poolanteil")){int w=num("angriff")>0?0:r.below(3),s=r.below(2);const Brain*x=opp[r.below(opp.size())].get(),*y=opp[r.below(opp.size())].get();
          if(w==0){seat[s]=seat[s+2]=x;}              // fremde Gegner
          else if(w==1){seat[r.below(4)]=x;}          // ein fremder Mitspieler oder Gegner
          else {seat[s]=x;seat[s+2]=x;seat[(s+1)&3]=y;}} // Schueler mit fremdem Partner gegen Fremde

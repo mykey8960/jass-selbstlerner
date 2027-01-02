@@ -57,3 +57,5 @@
 - s1 (9,5 Mio Spiele) hat dieselben Regeln wie der beste Stand, 2 von 55 Lagen mit anderem Vorzeichen (beide unter 1 Punkt). Empfehlung an Max: heute Mittag aufhoeren.
 - Etappe 8 (2.1., 08:45): messwerte/runde_e8.txt, etappe8.txt. g gegen g1_vor +0,22 +- 0,04 (um 08:00 schon +0,23): kein Fortschritt mehr. h gegen h1 e7 +0,67 +- 0,05, liegt noch 0,46 +- 0,06 hinter g. Gegen den starken Rechner: g1 +11,4 +- 0,6, h1 +10,9 +- 0,6. Fuer g erste Messung ohne klaren Fortschritt. Schrittgroesse von g auf 0.00003 gesenkt.
 - 2.1., 09:25: Neuer Auftrag von Max: eigene Punkte als Paar, letzte 10 Mio Spiele, Ziel eingrenzen, Regelheft mit Regelspieler, weiterlernen bis zur 48-Stunden-Grenze (3.1., 14:08 Schweizer Zeit), Seite neu ordnen. schnapp.sh behaelt alle 2 Mio Spiele einen Stand (Zweig staende).
+- Lernen vom Vorausdenken: src/denk.cpp (verf=denk). W=100 Verteilungen an Stellen, wo der Schueler schwankt (beste Karte unter 97 %), sonst nur an jeder zehnten. Ziel: eigene Wahrscheinlichkeiten mal exp(Vorteil/1,5). Versuch mit Gruppe g, Vergleich: Gruppe h lernt wie bisher.
+- angriff.sh: Angreifer, lernt nur gegen den eingefrorenen Stand.

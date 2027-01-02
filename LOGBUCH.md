@@ -79,3 +79,4 @@
 - 13:25: Angreifer an2 (2 Std): +0,17±0,05 zweimal. Lernwege: h neu +0,21±0,04, g alt +0,04±0,03; beide laufen weiter. Hauptrechner stand 11:06-12:07 UTC still (Sitzung im Leerlauf), g5 danach vom Stand g1 neu gestartet. regeln mit Rechner am Tisch laeuft auf h4.
 - 13:30: Seite aktualisiert nach zweiter Gegenpruefung (Regel 12 enger gefasst: +3,4; Zeichen-Messung ohne eigenen Bock: 18 statt 39 / 34 statt 45).
 - 13:35: Neue Anweisung von Max: rechnen bis Sonntag 3.1., Schlussbericht mit Empfehlungen auf 08:00 CH (07:00 UTC). Einfrieren neu ca. 04:00 CH (03:00 UTC). Ersetzt 22 Uhr.
+- 14:15: Mitteln ueber die Zeit bringt nichts (+0,00 / -0,03 +- 0,03). g1 +0,05 +- 0,04 und h1 +0,05 +- 0,02 in 1 Std, g1 gegen h1 +0,35 +- 0,06. Neuer Versuch: breiteres Netz, das am Anfang genau gleich spielt (breiter.py, Kontrolle 0,00 +- 0,00). Gruppe k (k1 k2 auf g3, g4): 1024,512; Gruppe m (m1 auf h4): 512,512. lr 0.00006. Ausgang g1_1310. Gruppe g neu g1 g2 g5.

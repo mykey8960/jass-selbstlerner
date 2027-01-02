@@ -1,7 +1,7 @@
 #!/bin/bash
 # gruppe.sh NAME [SEKUNDEN] : mehrere Rechner lernen gemeinsam EINEN Schueler. Jede Runde: Staende der anderen holen, mitteln, weiterlernen, sichern.
-# Zwei Gruppen: Namen mit g (gruppe*.txt) und mit h (gruppe*-h.txt). Steuerung auf main: gruppe.txt (Mitglieder), gruppe-basis.txt (Zweig Ordner), gruppe-opt.txt (Optionen), pool-g.txt (fremde Mitspieler), STOPP / STOPP-NAME
-cd "$(dirname "$0")"; N=$1; SEK=${2:-600}; X=""; [ "${N:0:1}" = h ] && X=-h; D=laeufe/$N; T=$(mktemp -d); mkdir -p $D/alt; F=0; C=0
+# Gruppen: Namen mit g (gruppe*.txt), h, k, m (gruppe*-h.txt usw.; k und m = breitere Netze). Steuerung auf main: gruppe.txt (Mitglieder), gruppe-basis.txt (Zweig Ordner), gruppe-opt.txt (Optionen), pool-g.txt (fremde Mitspieler), STOPP / STOPP-NAME
+cd "$(dirname "$0")"; N=$1; SEK=${2:-600}; X=""; case ${N:0:1} in h|k|m) X=-${N:0:1};; esac; D=laeufe/$N; T=$(mktemp -d); mkdir -p $D/alt; F=0; C=0
 m(){ git show origin/main:steuerung/$1 2>/dev/null; }
 hol(){ git fetch -q origin $1 2>/dev/null && git show FETCH_HEAD:$2/stand.bin > $3.s && git show FETCH_HEAD:$2/bewerter.bin > $3.b; }
 git fetch -q origin +main:refs/remotes/origin/main

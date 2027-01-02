@@ -78,3 +78,4 @@
 - 12:10: Signal beim Wegwerfen nachgewiesen (signal.cpp, messwerte/signal*.txt), neue Regel 12 (weggeworfene Farbe des Partners meiden, +4,0), alte Regel 12 raus. Einhaltung neu gezaehlt: nur Faelle mit Wahl zwischen den beiden Moeglichkeiten. Seite gebaut, noch nicht aktualisiert (Pruefung zusammen mit den Resultaten um 14:15).
 - 13:25: Angreifer an2 (2 Std): +0,17±0,05 zweimal. Lernwege: h neu +0,21±0,04, g alt +0,04±0,03; beide laufen weiter. Hauptrechner stand 11:06-12:07 UTC still (Sitzung im Leerlauf), g5 danach vom Stand g1 neu gestartet. regeln mit Rechner am Tisch laeuft auf h4.
 - 13:30: Seite aktualisiert nach zweiter Gegenpruefung (Regel 12 enger gefasst: +3,4; Zeichen-Messung ohne eigenen Bock: 18 statt 39 / 34 statt 45).
+- 13:35: Neue Anweisung von Max: rechnen bis Sonntag 3.1., Schlussbericht mit Empfehlungen auf 08:00 CH (07:00 UTC). Einfrieren neu ca. 04:00 CH (03:00 UTC). Ersetzt 22 Uhr.

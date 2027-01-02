@@ -76,3 +76,4 @@
 - Kontrolle 10:23 UTC: alles lebt (g1-g5, h1-h3 lernen vom Vorausdenken, h4 Angreifer an2).
 - 11:35: Neuer Lernweg bringt dem besten Schueler +0,09 in 2 Std, der bisherige +0,13 bis +0,16 pro Stunde. Gruppe g zurueck auf den bisherigen Weg. Gruppe h bleibt bis ca. 12:15 UTC auf dem neuen (Vergleichsstand staende/h1_vor_denk.bin).
 - 12:10: Signal beim Wegwerfen nachgewiesen (signal.cpp, messwerte/signal*.txt), neue Regel 12 (weggeworfene Farbe des Partners meiden, +4,0), alte Regel 12 raus. Einhaltung neu gezaehlt: nur Faelle mit Wahl zwischen den beiden Moeglichkeiten. Seite gebaut, noch nicht aktualisiert (Pruefung zusammen mit den Resultaten um 14:15).
+- 13:25: Angreifer an2 (2 Std): +0,17±0,05 zweimal. Lernwege: h neu +0,21±0,04, g alt +0,04±0,03; beide laufen weiter. Hauptrechner stand 11:06-12:07 UTC still (Sitzung im Leerlauf), g5 danach vom Stand g1 neu gestartet. regeln mit Rechner am Tisch laeuft auf h4.

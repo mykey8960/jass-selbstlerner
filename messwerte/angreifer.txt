@@ -1,2 +1,4 @@
 -3.03 ± 0.06  (N=100000 Verteilungen x2, 0s)  A=an1  B=laeufe/best/g1_e8.bin
 -2.99 ± 0.06  (N=100000 Verteilungen x2, 0s)  A=an1  B=laeufe/best/g1_e8.bin
++0.17 ± 0.05  (N=100000 Verteilungen x2, 0s)  A=an2  B=laeufe/best/g1_e8.bin
++0.17 ± 0.05  (N=100000 Verteilungen x2, 0s)  A=an2  B=laeufe/best/g1_e8.bin

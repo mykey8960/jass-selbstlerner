@@ -21,8 +21,8 @@ D=[l.split() for l in open(sys.argv[1]) if len(l.split()) in (9,10)];out=open(sy
 for ps in (0,1):
     d=[x for x in D if x[0]==str(ps) and len(x)==(9 if ps else 10)][:60000];n=len(d)*3//4;M=6 if ps else 7;H=[int(x[1],16) for x in d];Y=np.array([[float(v) for v in x[3:3+M]] for x in d]);ki=np.array([int(x[2]) for x in d])
     C=[];P=np.zeros((len(d),M));X={}
-    for m in range(M):X[m]=np.array([mk(h,m) for h in H],float)
-    A=np.concatenate([X[m][:n] for m in range(4)]);b=np.concatenate([Y[:n,m] for m in range(4)]);I=1e-1*np.eye(48)
+    for m in range(M):X[m]=np.array([mk(h,m) for h in H],float);AUS=([20,22,10] if m in(4,5) else [2,3,4] if m==6 else []);X[m][:,AUS]=0
+    A=np.concatenate([X[m][:n] for m in range(4)]);b=np.concatenate([Y[:n,m] for m in range(4)]);I=1e-2*np.eye(48)
     cf=np.linalg.solve(A.T@A+I,A.T@b)
     for m in range(M):
         c=cf if m<4 else np.linalg.solve(X[m][:n].T@X[m][:n]+I,X[m][:n].T@Y[:n,m]);C.append(c);P[:,m]=X[m]@c

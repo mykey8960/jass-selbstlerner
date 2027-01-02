@@ -1,34 +1,70 @@
-# Regelheft. Jede Regel: (Schluessel in regeln_best*, tun?, Satz, Bedingungen, Ausnahme, unsicher?)
-T='Trumpf anspielen | ';A='Ass anspielen (Nebenfarbe) | ';S='Mit Trumpf stechen, Gegner gewinnt | ';U='Partner mit Trumpf ueberstechen | ';B='Hoechste Karte einer Farbe (Bock) anspielen | ';Q='Schmieren (10er-Karte oder mehr geben), Partner gewinnt | '
+# Regelheft: Kapitel, Regeln, Zahlen aus messwerte/regeln_best*.txt (Muster = regulaerer Ausdruck auf die Lagen in src/lagen.h), Beispiele aus messwerte/beispiele.txt
+import json,os
+NF='Eine Nebenfarbe ist ausgespielt. ';BK='Bock heisst: die stärkste Karte, die in dieser Farbe noch im Spiel ist.'
+# (Kapitel, tun?, Muster, Satz, Bedingung, Ausnahme, unsicher?)
 H=[
-([T+'Ansager erstes Mal mit 4 Truempfen',T+'Ansager erstes Mal mit 5 Truempfen',T+'Ansager erstes Mal mit 6+ Truempfen'],1,'Als Ansager mit 4 oder mehr Trümpfen zuerst Trumpf ziehen.','Du hast Trumpf gemacht und bist am Ausspielen. Noch niemand hat Trumpf gezogen, und die anderen haben noch Trümpfe.','Mit nur 1 oder 2 Trümpfen in der Hand nicht ziehen. Mit 3 Trümpfen zieht sie in '+str(round(R[T+'Ansager erstes Mal mit 3 Truempfen'][5]))+' von 100 Fällen.',0),
-([T+'Ansager (schon gezogen)'],0,'Als Ansager nach dem ersten Mal eher nicht weiter Trumpf ziehen.','Du hast Trumpf gemacht, bist am Ausspielen und hast noch Trumpf. Trumpf wurde schon mindestens einmal gezogen, und es sind noch Trümpfe draussen.','Die KI zieht trotzdem in '+str(round(R[T+'Ansager (schon gezogen)'][5]))+' von 100 Fällen weiter. Wann genau, kommt als Nächstes ins Heft.',0),
-([T+'Partner des Ansagers (erstes Mal)'],1,'Auch der Partner des Ansagers zieht zuerst Trumpf.','Dein Partner hat Trumpf gemacht, Du bist am Ausspielen und hast selbst noch Trumpf. Noch niemand hat Trumpf gezogen.','',0),
-([T+'Partner des Ansagers (schon gezogen)'],0,'Als Partner des Ansagers kein zweites Mal Trumpf ziehen.','Dein Partner hat Trumpf gemacht, und Du hast selbst noch Trumpf. Trumpf wurde schon mindestens einmal gezogen, und es sind noch Trümpfe draussen.','',0),
-([T+'Gegner (erstes Mal)',T+'Gegner (schon gezogen)'],0,'Als Gegner keinen Trumpf anspielen.','Die andere Partei hat Trumpf gemacht, Du bist am Ausspielen und hast Trumpf. Es sind noch weitere Trümpfe draussen.','',0),
-([A+'Ansager, Truempfe noch draussen'],0,'Als Ansager kein Nebenass anspielen, solange noch Trümpfe draussen sind.','Du hast Trumpf gemacht und bist am Ausspielen. Ein Trumpf, den Du nicht selbst hast, ist noch im Spiel.','',0),
-([A+'Partner des Ansagers, Truempfe noch draussen'],0,'Als Partner des Ansagers kein Nebenass anspielen, solange noch Trümpfe draussen sind.','Dein Partner hat Trumpf gemacht, und Du bist am Ausspielen. Ein Trumpf, den Du nicht selbst hast, ist noch im Spiel.','',0),
-([A+'Ansager, keine Truempfe mehr draussen',A+'Partner des Ansagers, keine Truempfe mehr draussen'],1,'Sind keine Trümpfe mehr draussen, das Ass anspielen.','Deine Partei hat Trumpf gemacht, und die anderen haben keinen Trumpf mehr.','',0),
-(['Ass wegwerfen, Gegner gewinnt | Trumpf'],0,'Im Trumpfspiel kein Ass wegwerfen, wenn der Gegner den Stich hat.','Eine Nebenfarbe ist ausgespielt, Du kannst nicht bekennen, und der Stich gehört im Moment dem Gegner. Verglichen ist das Ass mit einer anderen Nebenkarte, nicht mit dem Stechen.','',0),
-([S+'10+ Punkte liegen',S+'10+ Punkte liegen, Letzter'],1,'Liegen 10 oder mehr Punkte, mit Trumpf stechen.','Eine Nebenfarbe ist ausgespielt. Du kannst nicht bekennen, der Gegner hat den Stich, und Du kannst stechen.','',0),
-([S+'0-3 Punkte liegen',S+'0-3 Punkte liegen, Letzter'],0,'Liegen nur 0 bis 3 Punkte, nicht stechen.','Eine Nebenfarbe ist ausgespielt. Du kannst nicht bekennen, der Gegner hat den Stich, und Du könntest stechen.','',0),
-([k for k in R if k.startswith(U)],0,'Den Partner nicht mit Trumpf überstechen.','Eine Nebenfarbe ist ausgespielt. Du kannst nicht bekennen, und der Stich gehört im Moment dem Partner.','',0),
-([Q+'Trumpf, ich bin Letzter'],1,'Schmieren, wenn der Partner den Stich hat und Du Letzter bist.','Trumpfspiel, eine Nebenfarbe ist ausgespielt. Du kannst einen Zehner geben, der nicht Bock ist. Bock heisst: die stärkste Karte, die in dieser Farbe noch im Spiel ist.','Kommt nach Dir noch ein Gegner, kostet Schmieren im Schnitt '+n1(-R[Q+'Trumpf, ein Gegner kommt noch'][1])+' Punkte.',0),
-([B+'Undenufe, Gegner',B+'Obenabe, Gegner'],1,'Bei Obenabe und Undenufe als Gegner den Bock anspielen.','Die andere Partei hat Obenabe oder Undenufe gemacht. Bock ist die stärkste Karte, die in dieser Farbe noch im Spiel ist, bei Undenufe also die tiefste.','',1),
-(['Ass wegwerfen, Gegner gewinnt | Undenufe','Ass wegwerfen, Gegner gewinnt | Obenabe'],0,'Bei Undenufe keinen Sechser, bei Obenabe kein Ass wegwerfen.','Du kannst nicht bekennen, und der Stich gehört im Moment dem Gegner.','',0),
-(['Farbe des Partners zurueckspielen | Trumpfspiel'],1,'Die Farbe des Partners zurückspielen.','Trumpfspiel. Dein Partner hat vorher eine Nebenfarbe angespielt, und Du hast davon noch eine Karte. Verglichen ist mit anderen Nebenfarben, nicht mit Trumpf.','',1),
-(['Zu zweit die 7 auf den Sechser | Partner spielt aus'],0,'Undenufe: die 7 zu zweit nicht auf den Sechser des Partners legen.','Dein Partner spielt den Sechser aus. Du hast in dieser Farbe die 7 und genau eine weitere Karte.','',0)]
-def zus(ks):
+('Trumpf ziehen',1,r'Trumpf anspielen \| Ansager erstes Mal mit ([345]|6\+) Truempfen','Als Ansager mit drei oder mehr Trümpfen zuerst Trumpf ziehen.','Du hast Trumpf gemacht und spielst aus. Noch niemand hat Trumpf gezogen, und die anderen haben noch Trümpfe.','Mit nur einem oder zwei Trümpfen nicht ziehen.',0),
+('Trumpf ziehen',1,r'F Womit ziehen \| nur Bauer:.*','Hast Du den Bauer ohne das Nell, mit dem Bauer beginnen.','Du hast Trumpf gemacht und ziehst zum ersten Mal Trumpf.','',0),
+('Trumpf ziehen',1,r'Trumpf anspielen \| Partner des Ansagers \(erstes Mal\)','Hat der Partner Trumpf gemacht, auch Du zuerst Trumpf spielen.','Du spielst aus und hast Trumpf. Noch niemand hat Trumpf gezogen.','Mit genau zwei Trümpfen ist es knapp: Da zieht die KI in {p:F Partner zieht zuerst | mit 2 Truempfen} von 100 Fällen.',0),
+('Trumpf ziehen',0,r'F Trumpf weiterziehen \| (Ansager|Partner), nur der Partner kann noch Trumpf haben','Nie weiter Trumpf ziehen, wenn nur noch der Partner Trumpf haben kann.','Deine Partei hat Trumpf gemacht. Beide Gegner konnten Trumpf nicht mehr bekennen.','',0),
+('Trumpf ziehen',1,r'F Trumpf weiterziehen \| Ansager, 3 eigene, 2 draussen.*','Hast Du nach dem ersten Mal noch drei Trümpfe und sind zwei draussen, weiterziehen.','Du hast Trumpf gemacht, und ein Gegner kann noch Trumpf haben.','Sind noch drei draussen, ist es knapp.',0),
+('Trumpf ziehen',0,r'F Trumpf weiterziehen \| Ansager, 1 eigene,.*','Den letzten eigenen Trumpf nicht anspielen.','Du hast Trumpf gemacht, und ein Gegner kann noch Trumpf haben.','',0),
+('Trumpf ziehen',0,r'F Trumpf weiterziehen \| Partner, ein Gegner kann noch Trumpf haben','Als Partner des Ansagers kein zweites Mal Trumpf ziehen.','Dein Partner hat Trumpf gemacht, und Trumpf wurde schon mindestens einmal gezogen.','',0),
+('Trumpf ziehen',0,r'Trumpf anspielen \| Gegner.*','Als Gegner keinen Trumpf anspielen.','Die andere Partei hat Trumpf gemacht, Du spielst aus und hast Trumpf.','',0),
+('Nebenfarben anspielen',0,r'F Nebenbock anspielen \| (Ansager|Partner|Gegner), ein Gegner kann stechen, Stich 1 bis 3','In den ersten drei Stichen keinen Bock anspielen, wenn ein Gegner noch Trumpf haben kann.','Trumpfspiel, Du spielst aus. '+BK,'',0),
+('Nebenfarben anspielen',1,r'F Nebenbock anspielen \| (Ansager|Partner|Gegner), (k?ein Gegner kann stechen, Stich 7 bis 9|kein Gegner kann stechen, Stich 4 bis 6)','Gegen Ende den Bock anspielen.','Trumpfspiel, Du spielst aus. Es sind die letzten drei Stiche, oder kein Gegner kann mehr Trumpf haben.','',0),
+('Nebenfarben anspielen',0,r'F Einzelne Nebenkarte anspielen \| (Ansager|Gegner|Partner), hat Trumpf','Keine einzelne Nebenkarte anspielen, um nachher zu stechen.','Trumpfspiel, Du spielst aus und hast noch Trumpf. In einer Nebenfarbe hast Du genau eine Karte, die nicht Bock ist.','',0),
+('Nebenfarben anspielen',1,r'F Farbe anspielen, die der Partner nicht mehr hat.*Partner','Eine Farbe anspielen, die der Partner nicht mehr hat.','Dein Partner hat Trumpf gemacht und kann noch Trumpf haben. In dieser Farbe hat er schon nicht mehr bekannt.','',0),
+('Nebenfarben anspielen',1,r'Farbe des Partners zurueckspielen \| Trumpfspiel','Die Farbe des Partners zurückspielen.','Trumpfspiel. Dein Partner hat vorher eine Nebenfarbe angespielt, und Du hast davon noch eine Karte. Verglichen ist mit anderen Nebenfarben.','',1),
+('Stechen, schmieren, zugeben',0,r'Partner mit Trumpf ueberstechen.*','Den Partner nicht mit Trumpf überstechen.',NF+'Du kannst nicht bekennen, und der Stich gehört im Moment dem Partner.','',0),
+('Stechen, schmieren, zugeben',1,r'Mit Trumpf stechen, Gegner gewinnt \| 10\+.*','Liegen 10 oder mehr Punkte, stechen.',NF+'Du kannst nicht bekennen, und der Gegner hat den Stich.','',0),
+('Stechen, schmieren, zugeben',0,r'Mit Trumpf stechen, Gegner gewinnt \| 0-3.*','Liegen nur 0 bis 3 Punkte, nicht stechen.',NF+'Du kannst nicht bekennen, und der Gegner hat den Stich.','',0),
+('Stechen, schmieren, zugeben',1,r'F Schmieren, Partner hat den Stich (sicher \| Trumpf, (Dritter|Letzter)|nicht sicher \| Trumpf, Letzter)','Schmieren, wenn der Stich dem Partner sicher ist.',NF+'Du kannst nicht bekennen und hast einen Zehner, der nicht Bock ist. Sicher heisst: Du bist Letzter, oder der Partner hat den Stich mit Trumpf oder mit dem Bock.','',0),
+('Stechen, schmieren, zugeben',0,r'F Schmieren, Partner hat den Stich nicht sicher \| Trumpf, Dritter','Nicht schmieren, wenn der Gegner den Partner noch überbieten kann.',NF+'Du bist Dritter und kannst nicht bekennen. In der Farbe ist noch eine höhere Karte im Spiel.','',0),
+('Stechen, schmieren, zugeben',1,r'F Partner zieht Trumpf: teuren Trumpf geben \| Partner, Dritter','Zieht der Ansager Trumpf, ihm als Partner den teuren Trumpf geben.','Dein Partner hat Trumpf gemacht, spielt Trumpf und hat den Stich. Du kannst zwischen Ass oder Zehner und einem billigen Trumpf wählen.','',0),
+('Stechen, schmieren, zugeben',1,r'F Mit einer mittleren Karte uebernehmen, die nicht Bock ist \| (Trumpf|Obenabe|Undenufe), (Dritter|Letzter)','Als Dritter oder Letzter übernehmen, auch ohne Bock.',NF+'Der Gegner hat den Stich, und Du kannst ihn mit einer Karte derselben Farbe nehmen, die nicht Bock ist.','Als Zweiter tut die KI das nur in etwa der Hälfte der Fälle.',0),
+('Wegwerfen',0,r'Ass wegwerfen, Gegner gewinnt \| Trumpf','Kein Ass wegwerfen, wenn der Gegner den Stich hat.','Trumpfspiel. '+NF+'Du kannst nicht bekennen. Verglichen ist mit anderen Nebenkarten, nicht mit dem Stechen.','',0),
+('Wegwerfen',1,r'F Keinen Zehner \(.*Gegner hat den Stich \| Trumpf','Auch keinen Zehner wegwerfen, wenn der Gegner den Stich hat.','Gleiche Lage wie beim Ass: Trumpfspiel, Du kannst nicht bekennen.','',0),
+('Wegwerfen',1,r'F Wegwerfen aus einer Farbe ohne eigenen Bock.*Trumpf, (Partner|Gegner) hat den Stich','Lieber aus einer Farbe wegwerfen, in der Du keinen Bock hast.','Trumpfspiel, Du kannst nicht bekennen. In einer anderen Nebenfarbe hast Du den Bock und weitere Karten.','',0),
+('Obenabe und Undenufe',1,r'F (Obenabe|Undenufe): Bock anspielen \| (Ansager|Partner|Gegner), Stich (4 bis 6|7 bis 9)','Ab dem vierten Stich die Böcke anspielen.','Du spielst aus. Bei Undenufe ist der Bock die tiefste Karte, die in der Farbe noch im Spiel ist.','',0),
+('Obenabe und Undenufe',0,r'F (Obenabe|Undenufe): Bock anspielen \| Partner, Stich 1 bis 3','Als Partner des Ansagers in den ersten drei Stichen mit dem Bock noch warten.','Dein Partner hat Obenabe oder Undenufe angesagt, und Du spielst aus.','',0),
+('Obenabe und Undenufe',1,r'F (Obenabe|Undenufe): ohne Bock die laengste Farbe anspielen \| Partner','Hast Du als Partner keinen Bock, die längste Farbe anspielen.','Dein Partner hat Obenabe oder Undenufe angesagt, und Du spielst aus.','',0),
+('Obenabe und Undenufe',0,r'Ass wegwerfen, Gegner gewinnt \| (Undenufe|Obenabe)','Bei Undenufe keinen Sechser, bei Obenabe kein Ass wegwerfen.','Du kannst nicht bekennen, und der Stich gehört dem Gegner.','',0),
+('Obenabe und Undenufe',0,r'F Bock der verlangten Farbe zugeben \| (Undenufe|Obenabe), Letzter, Partner hat den Stich','Als Letzter den Bock behalten, wenn der Partner den Stich schon hat.','Du kannst bekennen und könntest auch eine andere Karte derselben Farbe geben.','',0),
+('Obenabe und Undenufe',1,r'F Zweithoechste Karte zu zweit nicht blosslegen \| (Undenufe|Obenabe), Gegner hat den Stich','Eine 7 (Undenufe) oder einen König (Obenabe) zu zweit nicht blosslegen.','Du kannst nicht bekennen und wirfst etwas weg. Zu zweit heisst: Du hast in der Farbe genau diese und noch eine Karte. Wirf die andere nicht weg.','',0),
+('Die letzten drei Stiche',1,r'F Ende \| Stich [78], Bock zuerst statt spaeter \| ohne Trumpf','Bei Obenabe und Undenufe im siebten und achten Stich zuerst den Bock.','Du spielst aus und hast einen Bock und eine andere Karte.','',0)]
+def zus(muster):
+    ks=[k for k in R if re.fullmatch(muster,k)];assert ks,muster
     n=sum(R[k][0] for k in ks);w=lambda i:sum(R[k][0]*R[k][i] for k in ks)/n
-    return n,w(1),(sum((R[k][0]*R[k][2])**2 for k in ks))**.5/n,w(3),w(4),w(5)
+    return n,w(1),sum((R[k][0]*R[k][2])**2 for k in ks)**.5/n,w(3),w(4),w(5)
 L=[]
-for ks,tun,satz,bed,aus,uns in H:
-    n,m,se,b,s,k=zus(ks)
+for kap,tun,mu,satz,bed,aus,uns in H:
+    n,m,se,b,s,k=zus(mu)
     if not tun:m=-m;b,s=s,b;k=100-k
-    L.append((m*n/SP/2,n/SP/2,m,se,b,100-round(b)-round(s),s,k,satz,bed,aus,uns))
-L.sort(key=lambda x:-x[0]*(0 if x[11] else 1)-(0 if not x[11] else x[0]/1000))
+    aus=re.sub(r'\{p:(.*?)\}',lambda x:str(round(R[x[1]][5])),aus)
+    L.append(dict(w=m*n/SP/2,f=n/SP/2,m=m,se=se,b=round(b),g=100-round(b)-round(s),s=round(s),k=k,satz=satz,bed=bed,aus=aus,uns=uns,kap=kap))
+BSP=[json.loads(l) for l in open('messwerte/beispiele.txt')] if os.path.exists('messwerte/beispiele.txt') else []
+FN=['Schaufel','Herz','Kreuz','Ecken'];KN=['6','7','8','9','10','Bauer','Dame','König','Ass'];FK='SHKE'
+def kk(c,x=''):return FK[c//9]+KN[c%9]+x
+def kname(c):return FN[c//9]+'-'+KN[c%9]
+def sortiert(h,a):return sorted(h,key=lambda c:(c//9!=a,c//9,-(c%9)))
+def beispiel(j):
+    if 'fehlt' in j:return ''
+    a=j['ansage'];an=(FN[a]+' ist Trumpf') if a<4 else 'Es gilt '+('Obenabe' if a==4 else 'Undenufe')
+    wer={0:'Du hast angesagt',2:'Dein Partner hat angesagt'}.get(j['rolle'],'Ein Gegner hat angesagt')
+    nn=lambda q:{1:'Gegner rechts',2:'Partner',3:'Gegner links',0:'Du'}[(q-j['ich'])%4]
+    V=j['verlauf'];t=len(V)%4;tisch=V[len(V)-t:] if t else [];weg=[c for _,c in V[:len(V)-t]]
+    o=f'<p>{an}. {wer}. Es ist der {j["stich"]}. Stich, '+('Du spielst aus' if not t else f'auf dem Tisch liegt schon etwas')+'.</p>'
+    if tisch:o+='<p class="kl">Auf dem Tisch</p><div class="hand tisch">'+''.join(f'<div class="kw"><span>{nn(q)}</span><div class="hand" data-k="{kk(c)}"></div></div>' for q,c in tisch)+'</div>'
+    o+='<p class="kl">Deine Karten</p><div class="hand" data-k="'+','.join(kk(c,'!' if c==j['karte'] else '') for c in sortiert(j['hand'],a))+'"></div>'
+    if weg:
+        o+='<p class="kl">Schon gespielt</p><p class="weg">'+' · '.join(FN[f]+' '+', '.join(KN[c%9] for c in sorted([c for c in weg if c//9==f],key=lambda c:-(c%9))) for f in range(4) if any(c//9==f for c in weg))+'</p>'
+    return o+f'<p>Die KI legt <b>{kname(j["karte"])}</b> und darf damit im Schnitt {n1(j["punkte"])} Punkte erwarten. Mit {kname(j["statt"])} wären es {n1(j["punkte_statt"])}.</p>'
+for x,j in zip(L,BSP):x['bsp']=j
 def haeufig(f):return f'{n1(f)}-mal pro Spiel' if f>=1 else 'etwa einmal in 100 Spielen' if f<.015 else f'{round(f*100)}-mal in 100 Spielen'
 def regel(i,x):
-    w,f,m,se,b,g,s,k,satz,bed,aus,uns=x
-    grob='' if k>=80 else ' <span class="un">noch zu grob</span>'
-    return f'<div class="regel"><h4>{i}. {satz}</h4>'+('<p><span class="un">unsicher</span></p>' if uns else '')+f'<p>{bed}</p>'+(f'<p><b>Ausnahme:</b> {aus}</p>' if aus else '')+f'<div class="fakt"><span>Bringt im Schnitt <b>{n1(m)} Punkte</b> (± {n1(se,2 if se<.1 else 1)})</span><span>Besser in <b>{round(b)}</b>, gleich in <b>{g}</b>, schlechter in <b>{round(s)}</b> von 100 Fällen</span><span>Die KI hält sich in <b>{round(k)} von 100</b> Fällen daran{grob}</span><span>Kommt für Deine Partei <b>{haeufig(f)}</b> vor</span></div></div>'
+    grob='' if round(x['k'])>=80 else ' <span class="un">mit Ausnahmen</span>'
+    o=f'<div class="regel"><h4>{i}. {x["satz"]}</h4>'+('<p><span class="un">unsicher</span></p>' if x['uns'] else '')+f'<p>{x["bed"]}</p>'+(f'<p><b>Ausnahme:</b> {x["aus"]}</p>' if x['aus'] else '')
+    o+=f'<div class="fakt"><span>Bringt im Schnitt <b>{n1(x["m"])} Punkte</b> (± {n1(x["se"],2 if x["se"]<.1 else 1)})</span><span>Besser in <b>{x["b"]}</b>, gleich in <b>{x["g"]}</b>, schlechter in <b>{x["s"]}</b> von 100 Fällen</span><span>Die KI hält sich in <b>{round(x["k"])} von 100</b> Fällen daran{grob}</span><span>Kommt für Deine Partei <b>{haeufig(x["f"])}</b> vor</span></div>'
+    b=beispiel(x['bsp']) if x.get('bsp') else ''
+    return o+(f'<details><summary>Beispiel aus einem Spiel der KI</summary>{b}</details>' if b else '')+'</div>'

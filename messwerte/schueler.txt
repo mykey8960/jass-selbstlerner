@@ -1,0 +1,3 @@
++1.25 ± 0.10  (N=30000 Verteilungen x2, 8.6s)  A=laeufe/best/g1_e8.bin  B=laeufe/fertig/u2.bin  Ansagen A S/H
++1.45 ± 0.10  (N=30000 Verteilungen x2, 13.3s)  A=laeufe/best/g1_e8.bin  B=laeufe/fertig/u3.bin  Ansagen A S/
++2.26 ± 0.11  (N=30000 Verteilungen x2, 16.6s)  A=laeufe/best/g1_e8.bin  B=laeufe/fertig/u4.bin  Ansagen A S/

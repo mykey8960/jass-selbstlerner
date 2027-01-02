@@ -61,10 +61,13 @@ def beispiel(j):
         o+='<p class="kl">Schon gespielt</p><p class="weg">'+' · '.join(FN[f]+' '+', '.join(KN[c%9] for c in sorted([c for c in weg if c//9==f],key=lambda c:-(c%9))) for f in range(4) if any(c//9==f for c in weg))+'</p>'
     return o+f'<p>Die KI legt <b>{kname(j["karte"])}</b> und darf damit im Schnitt {n1(j["punkte"])} Punkte erwarten. Mit {kname(j["statt"])} wären es {n1(j["punkte_statt"])}.</p>'
 for x,j in zip(L,BSP):x['bsp']=j
+VG=json.load(open('messwerte/regelvergleich.json'))
+for i,x in enumerate(L):
+    x['alle']=all(VG[u][i][0]>2*VG[u][i][1] and abs(VG[u][i][2]-VG['KI'][i][2])<=10 for u in('u2','u3','u4'));x['mit']=VG['mit_u2'][i]
 def haeufig(f):return f'{n1(f)}-mal pro Spiel' if f>=1 else 'etwa einmal in 100 Spielen' if f<.015 else f'{round(f*100)}-mal in 100 Spielen'
 def regel(i,x):
     grob='' if round(x['k'])>=80 else ' <span class="un">mit Ausnahmen</span>'
     o=f'<div class="regel"><h4>{i}. {x["satz"]}</h4>'+('<p><span class="un">unsicher</span></p>' if x['uns'] else '')+f'<p>{x["bed"]}</p>'+(f'<p><b>Ausnahme:</b> {x["aus"]}</p>' if x['aus'] else '')
-    o+=f'<div class="fakt"><span>Bringt im Schnitt <b>{n1(x["m"])} Punkte</b> (± {n1(x["se"],2 if x["se"]<.1 else 1)})</span><span>Besser in <b>{x["b"]}</b>, gleich in <b>{x["g"]}</b>, schlechter in <b>{x["s"]}</b> von 100 Fällen</span><span>Die KI hält sich in <b>{round(x["k"])} von 100</b> Fällen daran{grob}</span><span>Kommt für Deine Partei <b>{haeufig(x["f"])}</b> vor</span></div>'
+    o+=f'<div class="fakt"><span>Bringt im Schnitt <b>{n1(x["m"])} Punkte</b> (± {n1(x["se"],2 if x["se"]<.1 else 1)})</span><span>Besser in <b>{x["b"]}</b>, gleich in <b>{x["g"]}</b>, schlechter in <b>{x["s"]}</b> von 100 Fällen</span><span>Die KI hält sich in <b>{round(x["k"])} von 100</b> Fällen daran{grob}</span><span>Kommt für Deine Partei <b>{haeufig(x["f"])}</b> vor</span><span>Mit fremden Mitspielern: <b>{n1(x["mit"][0])} Punkte</b> (± {n1(x["mit"][1])})</span>{"<span>Alle verglichenen Schüler machen es gleich</span>" if x["alle"] else ""}</div>'
     b=beispiel(x['bsp']) if x.get('bsp') else ''
     return o+(f'<details><summary>Beispiel aus einem Spiel der KI</summary>{b}</details>' if b else '')+'</div>'

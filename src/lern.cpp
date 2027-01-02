@@ -12,7 +12,7 @@ static double now(){return std::chrono::duration<double>(std::chrono::steady_clo
 struct Smp{u16 f[150];u16 fo[27];uint8_t n,no,kind,a;u64 legal;float lp,adv,ret,v,base;float qa[9];};
 struct BidS{u16 f[9];uint8_t n;float y;};
 int main(int ac,char**av){
-  std::map<std::string,std::string> A{{"dir","lauf"},{"verf","ppo"},{"seed","1"},{"h","256,256"},{"hc","256,256"},{"G","4096"},{"lr","0.0005"},{"lrmin","0.0001"},{"lrhalb","20e6"},{"ent","0.01"},{"entmin","0.002"},{"lam","0.9"},{"ep","2"},{"mb","8192"},{"clip","0.2"},{"eps","0.05"},{"tau","3"},{"sek","60"},{"spiele","1e12"},{"pool",""},{"poolanteil","0.3"},{"sichern","300"},{"orakel","1"},{"anteil","0.35"},{"temp","2"},{"scharf","2"}};
+  std::map<std::string,std::string> A{{"dir","lauf"},{"verf","ppo"},{"seed","1"},{"h","256,256"},{"hc","256,256"},{"G","4096"},{"lr","0.0005"},{"lrmin","0.0001"},{"lrhalb","20e6"},{"ent","0.01"},{"entmin","0.002"},{"lam","0.9"},{"ep","2"},{"mb","8192"},{"clip","0.2"},{"eps","0.05"},{"tau","3"},{"sek","60"},{"spiele","1e12"},{"pool",""},{"poolanteil","0.3"},{"sichern","300"},{"orakel","1"},{"anteil","0.35"},{"temp","8"},{"scharf","1"},{"boden","0"}};
   for(int i=1;i<ac;i++){std::string s=av[i];auto p=s.find('=');std::string k=s.substr(0,p);if(!A.count(k)){fprintf(stderr,"unbekannt: %s\n",k.c_str());return 1;}A[k]=s.substr(p+1);}
   auto num=[&](const char*k){return atof(A[k].c_str());};auto lst=[&](const char*k){std::vector<int>v;const char*s=A[k].c_str();while(*s){v.push_back(strtol(s,(char**)&s,10));if(*s==',')s++;}return v;};
   int T=omp_get_max_threads();std::string D=A["dir"];fs::create_directories(D);u64 seed=atoll(A["seed"].c_str());bool ppo=A["verf"]=="ppo",alle=A["verf"]=="alle",orc=num("orakel")>0;
@@ -77,10 +77,10 @@ int main(int ac,char**av){
              k=s.legal;while(k){int x=lo(k);k&=k-1;d[x]=w*((x==s.a)-p[x])+ent*p[x]*(logf(p[x]+1e-12f)+H);}
              B.pi.bwd(s.f,s.n,s.kind*FB,act,d,g.data(),tmp);
              u16 fv[200];memcpy(fv,s.f,2*s.n);memcpy(fv+s.n,s.fo,2*s.no);int n=s.n+s.no;float q=V.fwd(fv,n,s.kind*FC,act)[0];float dv=q-(s.ret-s.base)/40;V.bwd(fv,n,s.kind*FC,act,&dv,gv.data(),tmp);}
-           else if(alle){ // Werte der Karten (Mittel abgezogen) an echte Punktunterschiede angleichen; wichtige Karten zaehlen mehr
-             int id[9],k9=0;u64 k=s.legal;float m=-1e9,z=0,w[9],wo=0,wq=0,W=0,T0=num("temp");while(k){int x=lo(k);k&=k-1;id[k9++]=x;m=std::max(m,o[x]);}for(int j=0;j<k9;j++)z+=w[j]=expf(o[id[j]]-m);
-             for(int j=0;j<k9;j++){w[j]=w[j]/z+0.1f;W+=w[j];}for(int j=0;j<k9;j++){w[j]/=W;wo+=w[j]*o[id[j]];wq+=w[j]*s.qa[j]/T0;}
-             for(int j=0;j<k9;j++){float e=(o[id[j]]-wo)-(s.qa[j]/T0-wq);d[id[j]]=w[j]*e;qs+=w[j]*e*e*T0*T0;}kn++;B.pi.bwd(s.f,s.n,s.kind*FB,act,d,g.data(),tmp);}
+           else if(alle){ // Wahrscheinlichkeiten in Richtung der echten Punktunterschiede schieben; boden = Mindestgewicht fuer selten gespielte Karten
+             int id[9],k9=0;u64 k=s.legal;float m=-1e9,z=0,p[9],w[9],W=0,wq=0,H=0,bo=num("boden");while(k){int x=lo(k);k&=k-1;id[k9++]=x;m=std::max(m,o[x]);}for(int j=0;j<k9;j++)z+=p[j]=expf(o[id[j]]-m);
+             for(int j=0;j<k9;j++){p[j]/=z;H-=p[j]*logf(p[j]+1e-12f);w[j]=p[j]+(m-o[id[j]]<6?bo:0);W+=w[j];}for(int j=0;j<k9;j++)wq+=w[j]/W*s.qa[j];
+             for(int j=0;j<k9;j++){float e=s.qa[j]-wq;d[id[j]]=-w[j]*e/num("temp")+ent*p[j]*(logf(p[j]+1e-12f)+H);qs+=p[j]*e*e;}kn++;B.pi.bwd(s.f,s.n,s.kind*FB,act,d,g.data(),tmp);}
            else{float y=(s.ret-s.base)/40,e=o[s.a]-y;d[s.a]=e;qs+=e*e*1600;kn++;B.pi.bwd(s.f,s.n,s.kind*FB,act,d,g.data(),tmp);}}
         }
         aP.step(B.pi,gP,1.f/mb,lr,0.5f);if(ppo)aV.step(V,gV,1.f/mb,lr*1.5f,1.f);}}

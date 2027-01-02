@@ -13,16 +13,18 @@ header{background:var(--felt);color:#fff}header p{font-size:22px;max-width:1100p
 .hell{background:var(--hell)}.vor{display:inline-block;background:var(--gelb);color:#16201b;font-weight:700;font-size:15px;border-radius:4px;padding:1px 9px;margin-bottom:12px}
 .hand{display:flex;flex-wrap:wrap;gap:8px;margin:14px auto 16px}.k{width:74px;height:106px;background:#fff;border:1px solid #9fada5;border-radius:8px;padding:6px 4px;text-align:center;font-size:14px;line-height:1.15;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 2px 0 #b9c6be}.k i{font-style:normal;font-size:34px;line-height:1}.k b{font-size:17px}.r{color:var(--rot)}
 .bal{margin:8px auto;display:grid;gap:7px}.bal div{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3.2em;gap:10px;align-items:center;font-size:17px}.bal s{display:block;height:20px;background:var(--hell);border-radius:0 4px 4px 0;text-decoration:none}.hell .bal s{background:#dbe6df}.bal u{display:block;height:20px;background:var(--felt);border-radius:0 4px 4px 0;text-decoration:none}.bal b{text-align:right}
-.zwei{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px}svg{display:block;width:100%;height:330px}svg text{font:15px "Source Sans 3",sans-serif;fill:var(--ink)}
+.rg{display:grid;gap:0;margin:6px auto 30px}.rg div{display:grid;grid-template-columns:minmax(0,1fr) 5.2em;gap:14px;padding:11px 0;border-top:1px solid var(--lin);align-items:start}.rg b.z{font:700 23px/1.25 Bitter,Georgia,serif;text-align:right;white-space:nowrap}.rg small{display:block;font:600 14px/1.1 "Source Sans 3",sans-serif}.rg .p{color:var(--felt)}.rg .m{color:var(--rot)}.zwei{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px}svg{display:block;width:100%;height:330px}svg text{font:15px "Source Sans 3",sans-serif;fill:var(--ink)}
 footer{padding:26px max(5vw,18px);background:var(--felt2);color:#d5e8dd;font-size:16px}
 </style></head><body>
 <header><h1>Die KI lernt jassen</h1>
 <p><!--KOPF--></p><p class="stand"><!--STAND--></p>
 <div class="zahlen"><!--ZAHLEN--></div></header>
+<section><h2>Die Jassregeln der KI</h2><span class="vor">vorläufig</span><!--REGELN--></section>
+<section class="hell"><h2>Weiterrechnen?</h2><!--WEITER--></section>
 <section><h2>Wie stark ist sie?</h2><p>Null heisst: gleich stark wie die starke Messlatte. Sie ist ein Rechner, der die verdeckten Karten 100-mal passend verteilt und für jede Verteilung die beste Karte sucht. Die Zahl sagt, wie viele Punkte pro Spiel die KI mehr oder weniger macht als dieser Gegner.</p>
 <svg id="kurve" role="img" aria-label="Stärke der KI gegen die Messlatte nach Anzahl Spielen"></svg>
 <p style="margin-top:14px">Der senkrechte Strich bei jedem Punkt ist die Unsicherheit (zwei Standardfehler nach oben und unten). Beide Parteien spielen immer dieselben Karten, damit das Glück nicht zählt.</p><!--KURVENTEXT--></section>
-<section class="hell"><h2>Erste Erkenntnisse</h2><span class="vor">vorläufig</span><!--ERKENNTNISSE--></section>
+<section class="hell"><h2>Mehr zur Ansage</h2><span class="vor">vorläufig</span><!--ERKENNTNISSE--></section>
 <section><div class="zwei"><div><h2>Was nicht geklappt hat</h2><!--FEHL--></div><div><h2>Was als Nächstes kommt</h2><!--NAECHST--></div></div></section>
 <section class="hell"><h2>Fragen an Dich</h2><!--FRAGEN--></section>
 <footer>Alle Stärken und Häufigkeiten sind gemessen. Nur die erwarteten Punkte je Ansage schätzt die KI selbst. Die KI kennt nur die Spielregeln, die Karten und die Punkte.</footer>
@@ -37,7 +39,7 @@ const X=v=>l+(Math.log10(v)-x0)/(x1-x0)*(W-l-r),Y=v=>t+(hi-v)/(hi-lo)*(H-t-b);le
 for(let v=Math.ceil(lo/10)*10;v<=hi;v+=10)o+=`<line x1="${l}" x2="${W-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v?'#dfe7e2':'#16201b'}" stroke-width="${v?1:2}"/><text x="${l-8}" y="${Y(v)+5}" text-anchor="end">${v>0?'+'+v:v}</text>`;
 o+=`<text x="${l+6}" y="${Y(0)-8}" font-weight="700">starke Messlatte</text><polyline fill="none" stroke="#14613f" stroke-width="3" points="${P.map(p=>X(p[0])+','+Y(p[1])).join(' ')}"/>`;
 let last=-99;for(const p of P){const x=X(p[0]),y=Y(p[1]);o+=`<line x1="${x}" x2="${x}" y1="${Y(p[1]-2*p[2])}" y2="${Y(p[1]+2*p[2])}" stroke="#14613f" stroke-width="2"/><circle cx="${x}" cy="${y}" r="7" fill="#c8202f" stroke="#fff" stroke-width="2"><title>${fm(p[0])} Spiele: ${p[1]} Punkte pro Spiel (± ${p[2]})</title></circle>`;
-if(x-last>72){const e=x>W-60?'end':x<l+36?'start':'middle';o+=`<text x="${x}" y="${H-22}" text-anchor="${e}">${fm(p[0])}</text>`;last=x}}
+if(x-last>84){const e=x>W-60?'end':x<l+36?'start':'middle';o+=`<text x="${x}" y="${H-22}" text-anchor="${e}">${fm(p[0])}</text>`;last=x}}
 o+=`<text x="${(l+W-r)/2}" y="${H-3}" text-anchor="middle">Spiele gegen sich selbst</text>`;const q=P[P.length-1];o+=`<text x="${X(q[0])+16}" y="${Y(q[1]+2*q[2])-10}" text-anchor="end" font-weight="700">${(q[1]>0?'+':'')+String(q[1]).replace('.',',').replace('-','−')} Punkte</text>`;s.innerHTML=o};
 const ro=new ResizeObserver(draw);ro.observe(s);
 }</script></body></html>

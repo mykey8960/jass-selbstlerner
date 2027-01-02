@@ -64,3 +64,4 @@
 - Hellseher (sieht alle Karten, hell:NETZ) gegen g1: +41,0 +- 0,7 und +41,2 +- 0,7, also rund 99 zu 58.
 - 09:50: Vorausdenken 100 gegen denselben Stand ohne: +7,14 +- 0,73 (82,1 zu 74,9). Der Posten «Ansager spielt im 2./3. Stich aus» aus der ersten Unterschied-Messung (+1,16) hat sich mit neuen Karten nicht bestaetigt (+0,39 +- 0,26), darum nicht auf der Seite.
 - 09:55: Neue Seite (Abschnitt 1, 2 und Teile von 3 bis 6) nach Pruefung durch frischen Unteragenten: Zahlen stimmten, 20 Saetze praezisiert, fehlende Regel «Ansager zieht weiter Trumpf» ergaenzt.
+- 09:55: heftsuche (Lagen und einfache Kartenwahlen, Baum mit 30 Regeln): erster Versuch verliert auf der Pruefhaelfte noch rund 12 Punkte pro Partei und Spiel gegen die KI. Kartenwahlen und Ansage verbessern.

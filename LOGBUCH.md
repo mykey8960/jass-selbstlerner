@@ -75,3 +75,4 @@
 - 11:30: Seite mit Regelheft (30 Regeln, Beispiele, Gegenprobe, Heft-Spieler 70,0:87,0 gegen KI, 75,2:81,8 gegen starken Rechner) nach Gegenpruefung durch frischen Unteragenten korrigiert und aktualisiert. Regeln 12, 20, 29 genauer gefasst, alles neu gemessen (regelmessung.sh, Samen 950200).
 - Kontrolle 10:23 UTC: alles lebt (g1-g5, h1-h3 lernen vom Vorausdenken, h4 Angreifer an2).
 - 11:35: Neuer Lernweg bringt dem besten Schueler +0,09 in 2 Std, der bisherige +0,13 bis +0,16 pro Stunde. Gruppe g zurueck auf den bisherigen Weg. Gruppe h bleibt bis ca. 12:15 UTC auf dem neuen (Vergleichsstand staende/h1_vor_denk.bin).
+- 12:10: Signal beim Wegwerfen nachgewiesen (signal.cpp, messwerte/signal*.txt), neue Regel 12 (weggeworfene Farbe des Partners meiden, +4,0), alte Regel 12 raus. Einhaltung neu gezaehlt: nur Faelle mit Wahl zwischen den beiden Moeglichkeiten. Seite gebaut, noch nicht aktualisiert (Pruefung zusammen mit den Resultaten um 14:15).

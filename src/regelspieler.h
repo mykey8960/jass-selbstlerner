@@ -21,7 +21,7 @@ static const Schr SCH[]={
  {"Mit Trumpf ansagen wie Tabelle",1,1},{"Ansager: nach Trumpf Nebenkarte hoch statt tief",0,1},{"letzte Trumpfkarte sparen beim Weiterziehen",0,1},{"Partnerfarbe vor Bock",0,1},
  {"Trumpf verlangt: mit dem hoechsten Trumpf uebernehmen ab Punkten",12,24},{"Partner hat den Trumpfstich: nicht uebernehmen",1,1},{"Zweiter: mittlere Karte vor dem Bock",1,1},{"Zweiter: mittlere Karte 0 hoch 1 tief 2 teuer",0,2},
  {"Dritter: mittlere Karte vor dem Bock",0,1},{"Dritter: mittlere Karte 0 hoch 1 tief 2 teuer",0,2},{"Letzter: 0 teuerste mittlere 1 Bock vor mittlerer 2 tiefste mittlere",0,2},{"Partner unsicher, Dritter: mittlere Karte (0 nie 1 Trumpf 2 ohne 3 immer)",1,3},
- {"Bekennen ohne Uebernahme: 0 tiefste 1 billigste",0,1},{"Bekennen: Bock behalten",1,1}};
+ {"Bekennen ohne Uebernahme: 0 tiefste 1 billigste",0,1},{"Bekennen: Bock behalten",1,1},{"vom Partner zuerst weggeworfene Farbe meiden (0 nie 1 Trumpf 2 ohne 3 immer)",3,3}};
 static const int NS=sizeof SCH/sizeof*SCH;
 struct Regelheft{int q[NS];void lade(const char*d){FILE*f=fopen(d,"r");if(!f){fprintf(stderr,"kein %s\n",d);exit(1);}int i=0,v;while(i<NS&&fscanf(f,"%d%*[^\n]",&v)==1)q[i++]=v;fclose(f);}Regelheft(){for(int i=0;i<NS;i++)q[i]=SCH[i].v;}
   int karte(const Game&g)const{u64 l=g.legal();if(!(l&(l-1)))return lo(l);Lage x=lage(g);int p=x.p;auto P=[&](int c){return (int)TB.pts[g.mode][c];};u64 B=x.bock&x.nt,nb=l&x.nt,tr=l&x.T;
@@ -33,12 +33,13 @@ struct Regelheft{int q[NS];void lade(const char*d){FILE*f=fopen(d,"r");if(!f){fp
        if(!zog&&x.d==2&&x.nT>=q[4])return q[5]==1||(q[5]==2&&(tr&b))?hi(tr):lo(tr);
        bool w=false;if(zog&&x.d==0)w=x.nT>=q[6]||(x.nT==2&&q[7]&&x.aus==q[7])||(q[8]&&!par&&(tr&x.bock)&&!(q[60]&&x.nT==1));if(zog&&x.d==2)w=x.nT>=q[10];if(x.d&1)w=x.nT>=q[11];
        if(w)return q[9]==0?(tr&x.bock?hi(tr):lo(tr)):q[9]==1?lo(tr):hi(tr);}
+     u64 wf=0;if(q[72]&(x.tm?1:2)){int pa=(p+2)&3;for(int i=0;i<g.nh;i++)if(g.histp[i]==pa){int L=g.hist[i/4*4]/9,f=g.hist[i]/9;if(f==L||f==g.trump||L==g.trump)continue;wf=sm(f)&~B;break;}}
      auto bock=[&]()->int{if(!(nb&B))return -1;int ab=x.tm?q[x.d==0?13:x.d==2?14:15]:q[x.d==0?18:x.d==2?19:20];if(g.trick>=ab||(x.tm&&q[16]&&!geg)){int w=x.tm?q[17]:q[21];return O(nb&B,w==0?5:w==1?7:w==2?3:2);}return -1;};
-     auto pfarbe=[&]()->int{if(q[23]&(x.tm?1:2)){u64 y=nb&x.parf;if(q[25]&&(y&~B))y&=~B;if(y)return q[24]?hi(y):lo(y);}return -1;};
+     auto pfarbe=[&]()->int{if(q[23]&(x.tm?1:2)){u64 y=nb&x.parf&~wf;if(q[25]&&(y&~B))y&=~B;if(y)return q[24]?hi(y):lo(y);}return -1;};
      int c=q[61]?pfarbe():bock();if(c<0)c=q[61]?bock():-1;if(c>=0)return c;
      if(x.tm&&par&&(q[22]==2||(q[22]==1&&x.d==2))){u64 pk=0;for(int s=0;s<4;s++)if(!(g.can[(p+2)&3]&sm(s)&~g.played&~x.h))pk|=sm(s);if(nb&pk&~B)return lo(nb&pk&~B);}
      if(!q[61]){c=pfarbe();if(c>=0)return c;}
-     u64 X=nb&~B?nb&~B:nb;if(q[27]){u64 ge=0;for(int i=0;i<g.nh;i+=4)if((g.histp[i]^p)&1)ge|=sm(g.hist[i]/9);if(X&~ge)X&=~ge;}
+     u64 X=nb&~B?nb&~B:nb;if(X&~wf)X&=~wf;if(q[27]){u64 ge=0;for(int i=0;i<g.nh;i+=4)if((g.histp[i]^p)&1)ge|=sm(g.hist[i]/9);if(X&~ge)X&=~ge;}
      if(q[28]){u64 mb=0;for(int s=0;s<4;s++)if(x.h&B&sm(s))mb|=sm(s);if(X&~mb)X&=~mb;}if(q[31]){u64 e=0;for(int s=0;s<4;s++)if(x.laeng[s]==1)e|=sm(s);if(X&~e)X&=~e;}
      bool h=x.tm?q[29]:q[30];if(q[59]&&x.d==0)h=true;if(q[26]==2){int c=O(X,8);return h?hi(X&sm(c/9)):c;}return O(X,(q[26]?6:4)+h);}
    // ---- Zugeben

@@ -1,0 +1,6 @@
+A Werfer hat den Bock | Trumpf, Partner hat Stich, billige Karte | andere Farbe                 n=   54750   38.3% ± 0.2
+A Werfer hat den Bock | Trumpf, Partner hat Stich, billige Karte | weggeworfene Farbe           n=   58665   18.7% ± 0.2
+A Werfer hat den Bock | ohne Trumpf, Partner hat Stich, billige Karte | andere Farbe            n=   29805   52.5% ± 0.3
+A Werfer hat den Bock | ohne Trumpf, Partner hat Stich, billige Karte | weggeworfene Farbe      n=   15236   20.2% ± 0.3
+B Partner spielt die weggeworfene Farbe an | Trumpf, billige Karte, kein Bock in der Farbe      n=   41694   20.4% ± 0.2
+B Partner spielt die weggeworfene Farbe an | ohne Trumpf, billige Karte, kein Bock in der Farbe n=   15515   10.5% ± 0.2

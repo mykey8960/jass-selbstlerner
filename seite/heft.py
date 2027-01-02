@@ -14,7 +14,7 @@ H=[
 ('Nebenfarben anspielen',0,r'F Nebenbock anspielen \| (Ansager|Partner|Gegner), ein Gegner kann stechen, Stich 1 bis 3','In den ersten drei Stichen keinen Bock einer Nebenfarbe anspielen, wenn ein Gegner noch Trumpf haben kann.','Trumpfspiel, Du spielst aus. '+BK,'',0),
 ('Nebenfarben anspielen',1,r'F Nebenbock anspielen \| (Ansager|Partner|Gegner), (k?ein Gegner kann stechen, Stich 7 bis 9|kein Gegner kann stechen, Stich 4 bis 6)','Gegen Ende den Bock einer Nebenfarbe anspielen.','Trumpfspiel, Du spielst aus. Es sind die letzten drei Stiche, oder ab dem vierten Stich, wenn kein Gegner mehr Trumpf haben kann.','',0),
 ('Nebenfarben anspielen',0,r'F Einzelne Nebenkarte anspielen \| (Ansager|Gegner|Partner), hat Trumpf','Keine einzelne Nebenkarte anspielen.','Trumpfspiel, Du spielst aus und hast noch Trumpf. In einer Nebenfarbe hast Du genau eine Karte, die nicht Bock ist. Verglichen ist mit anderen Nebenkarten, die auch nicht Bock sind.','',0),
-('Nebenfarben anspielen',1,r'F Farbe anspielen, in der der Partner nicht bekannt hat.*Partner','Eine Farbe anspielen, die der Partner nicht mehr hat.','Dein Partner hat Trumpf gemacht und kann noch Trumpf haben. In dieser Farbe hat er schon nicht mehr bekannt.','',0),
+('Nebenfarben anspielen',1,r'F Weggeworfene Farbe des Partners meiden.*','Die Farbe, die der Partner zuerst weggeworfen hat, nicht anspielen.','Gilt in allen Spielarten. Du spielst aus. Dein Partner konnte einmal nicht bekennen und hat eine Nebenkarte abgeworfen. Verglichen sind nur Nebenkarten, die nicht Bock sind.','Bei Obenabe und Undenufe bringt es viel, im Trumpfspiel wenig. Hast Du in dieser Farbe den Bock, gilt die Regel nicht.',0),
 ('Nebenfarben anspielen',1,r'Farbe des Partners zurueckspielen \| Trumpfspiel','Die Farbe des Partners zurückspielen.','Trumpfspiel. Dein Partner hat vorher eine Nebenfarbe angespielt, und Du hast davon noch eine Karte. Verglichen ist mit anderen Nebenfarben.','',0),
 ('Stechen, schmieren, zugeben',0,r'Partner mit Trumpf ueberstechen.*','Den Partner nicht mit Trumpf überstechen.',NF+'Du kannst nicht bekennen, und der Stich gehört im Moment dem Partner.','',0),
 ('Stechen, schmieren, zugeben',1,r'Mit Trumpf stechen, Gegner gewinnt \| 10\+.*','Liegen 10 oder mehr Punkte, stechen.',NF+'Du kannst nicht bekennen, und der Gegner hat den Stich.','',0),
@@ -36,7 +36,7 @@ H=[
 def zus(muster):
     ks=[k for k in R if re.fullmatch(muster,k)];assert ks,muster
     n=sum(R[k][0] for k in ks);w=lambda i:sum(R[k][0]*R[k][i] for k in ks)/n
-    return n,w(1),sum((R[k][0]*R[k][2])**2 for k in ks)**.5/n,w(3),w(4),w(5)
+    return n,w(1),sum((R[k][0]*R[k][2])**2 for k in ks)**.5/n,w(3),w(4),sum(R[k][6]*R[k][5] for k in ks)/max(1,sum(R[k][6] for k in ks))
 L=[]
 for kap,tun,mu,satz,bed,aus,uns in H:
     n,m,se,b,s,k=zus(mu)

@@ -15,12 +15,12 @@ def regelmessung(*fs):
     for f in fs:
         sp+=int(open(f).readline().split()[0])
         for l in open(f):
-            m=re.match(r'(.*?) +n= *(\d+) +([+-][\d.]+) ± ([\d.]+) .*besser +(\d+)% schlechter +(\d+)% +KI macht es +(\d+)%',l)
-            if m:Q.setdefault(m[1],[]).append([float(x) for x in m.groups()[1:]])
+            m=re.match(r'(.*?) +n= *(\d+) +([+-][\d.]+) ± ([\d.]+) .*besser +(\d+)% schlechter +(\d+)% +KI macht es +(\d+)%(?: von +(\d+))?',l)
+            if m:Q.setdefault(m[1],[]).append([float(x) for x in m.groups()[1:7]]+[float(m[8] or m[2])])
     R={}
     for k,v in Q.items():
         n=sum(x[0] for x in v);w=lambda i:sum(x[0]*x[i] for x in v)/n
-        R[k]=(int(n),w(1),sum((x[0]*x[2])**2 for x in v)**.5/n,w(3),w(4),w(5))
+        R[k]=(int(n),w(1),sum((x[0]*x[2])**2 for x in v)**.5/n,w(3),w(4),sum(x[6]*x[5] for x in v)/max(1,sum(x[6] for x in v)),sum(x[6] for x in v))
     return R,sp
 R,SP=regelmessung('messwerte/regeln_best1.txt','messwerte/regeln_best2.txt','messwerte/regeln_best3.txt')
 exec(open('seite/heft.py').read())

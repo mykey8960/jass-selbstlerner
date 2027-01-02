@@ -68,3 +68,4 @@
 - 10:15: Vorausdenken 300 Verteilungen gegen ohne: +9,08 +- 0,60 (83,0 zu 74,0, 867 Verteilungen). 1000 laeuft auf zwei Rechnern.
 - Ansage-Rechnung (messwerte/ansage_punkte.*): 91 % gleich wie die KI, -0,39 +- 0,09 Punkte als Vorhand, -0,20 +- 0,12 nach dem Schieben.
 - regeln hat jetzt eine Option fuer andere Mitspieler (5. Angabe).
+- 10:25: Die 30 Regeln (regelvergleich.py): bei drei unabhaengigen Schuelern (u2, u3, u4) und mit fremden Mitspielern (u2) alle mit gleichem Vorzeichen und fast gleichen Punkten. h3 verlaesst die Gruppe und prueft das Zurueckspielen mit gedachten Verteilungen.

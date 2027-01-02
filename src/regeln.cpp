@@ -11,7 +11,10 @@ typedef std::map<std::string,St> Tab;
 int main(int ac,char**av){Brain*b=getBrain(av[1]);double sek=atof(av[2]);u64 sa=atoll(av[3]);int W=ac>4?atoi(av[4]):64;int nT=omp_get_max_threads();std::vector<Tab> tt(nT);double t0=omp_get_wtime();long sp=0;
   #pragma omp parallel reduction(+:sp)
   {int t=omp_get_thread_num();Rng r(0x52454745ULL+sa*1000003+t*7919);Tab&M=tt[t];Denker d;d.b=b;std::vector<Reg> v;std::vector<Game> ws;
-   Player*M2=ac>5?mk(av[5]):nullptr;if(M2)M2->r=Rng(sa*31+t); // andere Mitspieler: nur ein Platz ist die KI, die drei anderen spielen wie av[5]
+   Player*M2=nullptr;
+   #pragma omp critical
+   if(ac>5)M2=mk(av[5]);
+   if(M2)M2->r=Rng(sa*31+t); // andere Mitspieler: nur ein Platz ist die KI, die drei anderen spielen wie av[5]
    while(omp_get_wtime()-t0<sek){u64 h[4];deal(r,h);int f=r.below(4),m=b->bestBid(h[f],false);bool ps=m==PUSH;if(ps)m=b->bestBid(h[(f+2)&3],true);Game g;g.start(h,f,m,ps);sp++;
      int ich=r.below(4);while(!g.over()){int p=g.turn();if(M2&&p!=ich){g.play(M2->card(g));continue;}int c0=b->best(g,p);regeln(g,v);
        if(W==0&&!v.empty()){float o[36],act[2400];u16 ff[200];int nn;View vw;b->cards(g,p,o,act,ff,nn,vw);int E[36];memset(E,-1,sizeof E);auto wert=[&](int c){if(E[c]<0){Game y=g;y.play(c);int q;if(M2){while(!y.over())y.play(y.turn()==ich?b->best(y,ich):M2->card(y));q=y.pts[0];}else q=d.ende(y);E[c]=(p&1)?157-q:q;}return E[c];};

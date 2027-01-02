@@ -1,6 +1,7 @@
 // Lernen durch Spiel gegen sich selbst. Belohnung: nur die Endpunkte. Kein Jasswissen.
 // verf=ppo : Spieler mit Wahrscheinlichkeiten, Bewerter sieht beim Training die offenen Karten (nur er)
 // verf=dmc : Deep Monte Carlo, Spieler schaetzt Endpunkte je Karte
+// verf=alle: an ausgelosten Stellen JEDE erlaubte Karte mit dem eigenen Netz zu Ende spielen und die Endpunkte vergleichen (Belohnung bleibt: nur Endpunkte)
 #include "player.h"
 #include <omp.h>
 #include <chrono>
@@ -8,24 +9,24 @@
 #include <filesystem>
 namespace fs=std::filesystem;
 static double now(){return std::chrono::duration<double>(std::chrono::steady_clock::now().time_since_epoch()).count();}
-struct Smp{u16 f[150];u16 fo[27];uint8_t n,no,kind,a;u64 legal;float lp,adv,ret,v,base;};
+struct Smp{u16 f[150];u16 fo[27];uint8_t n,no,kind,a;u64 legal;float lp,adv,ret,v,base;float qa[9];};
 struct BidS{u16 f[9];uint8_t n;float y;};
 int main(int ac,char**av){
-  std::map<std::string,std::string> A{{"dir","lauf"},{"verf","ppo"},{"seed","1"},{"h","256,256"},{"hc","256,256"},{"G","4096"},{"lr","0.0005"},{"lrmin","0.0001"},{"lrhalb","20e6"},{"ent","0.01"},{"entmin","0.002"},{"lam","0.9"},{"ep","2"},{"mb","8192"},{"clip","0.2"},{"eps","0.05"},{"tau","3"},{"sek","60"},{"spiele","1e12"},{"pool",""},{"poolanteil","0.3"},{"sichern","300"},{"orakel","1"}};
+  std::map<std::string,std::string> A{{"dir","lauf"},{"verf","ppo"},{"seed","1"},{"h","256,256"},{"hc","256,256"},{"G","4096"},{"lr","0.0005"},{"lrmin","0.0001"},{"lrhalb","20e6"},{"ent","0.01"},{"entmin","0.002"},{"lam","0.9"},{"ep","2"},{"mb","8192"},{"clip","0.2"},{"eps","0.05"},{"tau","3"},{"sek","60"},{"spiele","1e12"},{"pool",""},{"poolanteil","0.3"},{"sichern","300"},{"orakel","1"},{"anteil","0.35"},{"temp","2"},{"scharf","2"}};
   for(int i=1;i<ac;i++){std::string s=av[i];auto p=s.find('=');std::string k=s.substr(0,p);if(!A.count(k)){fprintf(stderr,"unbekannt: %s\n",k.c_str());return 1;}A[k]=s.substr(p+1);}
   auto num=[&](const char*k){return atof(A[k].c_str());};auto lst=[&](const char*k){std::vector<int>v;const char*s=A[k].c_str();while(*s){v.push_back(strtol(s,(char**)&s,10));if(*s==',')s++;}return v;};
-  int T=omp_get_max_threads();std::string D=A["dir"];fs::create_directories(D);u64 seed=atoll(A["seed"].c_str());bool ppo=A["verf"]=="ppo",orc=num("orakel")>0;
+  int T=omp_get_max_threads();std::string D=A["dir"];fs::create_directories(D);u64 seed=atoll(A["seed"].c_str());bool ppo=A["verf"]=="ppo",alle=A["verf"]=="alle",orc=num("orakel")>0;
   Rng r0(seed*7919+13);Brain B;Net V;Adam aP,aV,aB;double spent=0;
-  if(B.load(D+"/stand.bin")){FILE*f=fopen((D+"/bewerter.bin").c_str(),"rb");if(f){if(ppo&&!V.load(f))return 2;if(fread(&spent,8,1,f)!=1)spent=0;fclose(f);}
+  if(B.load(D+"/stand.bin")){FILE*f=fopen((D+"/bewerter.bin").c_str(),"rb");if(f){if((ppo||alle)&&!V.load(f))return 2;if(fread(&spent,8,1,f)!=1)spent=0;fclose(f);}
     f=fopen((D+"/adam.bin").c_str(),"rb");if(f){for(Adam*a:{&aP,&aV,&aB}){size_t n;if(fread(&a->t,8,1,f)!=1||fread(&n,8,1,f)!=1)break;a->m.resize(n);a->v.resize(n);if(fread(a->m.data(),4,n,f)!=n||fread(a->v.data(),4,n,f)!=n){a->m.clear();a->v.clear();break;}}fclose(f);}
     r0=Rng(seed*7919+13+(u64)B.games*31);printf("fortgesetzt bei %ld Spielen\n",B.games);}
-  else{B.type=ppo?0:1;B.pi.init(KINDS*FB,lst("h"),36,r0);B.bid.init(BF,{128,64},1,r0);}
-  if(ppo&&!V.n)V.init(KINDS*FC,lst("hc"),1,r0);
+  else{B.type=ppo||alle?0:1;B.pi.init(KINDS*FB,lst("h"),36,r0);B.bid.init(BF,{128,64},1,r0);}
+  if((ppo||alle)&&!V.n)V.init(KINDS*FC,lst("hc"),1,r0);
   int G=num("G");std::vector<std::vector<Smp>> buf(T);std::vector<std::vector<BidS>> bb(T);std::vector<FV> gP(T),gV(T),gB(T);
   for(int t=0;t<T;t++){gP[t].assign(B.pi.n,0);gV[t].assign(V.n,0);gB[t].assign(B.bid.n,0);}
   std::vector<std::string> pool;auto scan=[&]{pool.clear();if(A["pool"]!=""&&fs::exists(A["pool"]))for(auto&e:fs::directory_iterator(A["pool"]))if(e.path().extension()==".bin")pool.push_back(e.path().string());std::sort(pool.begin(),pool.end());};scan();
   double t0=now(),last=t0,lastLog=t0;long g0=B.games;int it=0;double sek=num("sek"),maxG=num("spiele");double roll=0,lern=0;
-  auto save=[&]{double tot=spent+now()-t0;{FILE*f=fopen((D+"/bewerter.tmp").c_str(),"wb");if(ppo)V.save(f);fwrite(&tot,8,1,f);fclose(f);rename((D+"/bewerter.tmp").c_str(),(D+"/bewerter.bin").c_str());}
+  auto save=[&]{double tot=spent+now()-t0;{FILE*f=fopen((D+"/bewerter.tmp").c_str(),"wb");if(ppo||alle)V.save(f);fwrite(&tot,8,1,f);fclose(f);rename((D+"/bewerter.tmp").c_str(),(D+"/bewerter.bin").c_str());}
     {FILE*f=fopen((D+"/adam.tmp").c_str(),"wb");for(Adam*a:{&aP,&aV,&aB}){size_t n=a->m.size();fwrite(&a->t,8,1,f);fwrite(&n,8,1,f);fwrite(a->m.data(),4,n,f);fwrite(a->v.data(),4,n,f);}fclose(f);rename((D+"/adam.tmp").c_str(),(D+"/adam.bin").c_str());}B.save(D+"/stand.bin");};
   while(now()-t0<sek&&B.games<maxG){
     double dec=pow(0.5,B.games/num("lrhalb"));float lr=std::max(num("lrmin"),num("lr")*dec),ent=std::max(num("entmin"),num("ent")*dec),lam=num("lam"),eps=num("eps"),tau=num("tau");
@@ -33,7 +34,7 @@ int main(int ac,char**av){
     double sEnt=0,sVe=0;long nS=0;
     #pragma omp parallel reduction(+:sEnt,sVe,nS)
     {int t=omp_get_thread_num();auto&bu=buf[t];bu.clear();auto&bd=bb[t];bd.clear();Rng r(seed*1000003ULL+0x4C45524EULL*(u64)(B.games/G+1)+t*0x1234567ULL);float act[2400],o[36],q[7];
-     #pragma omp for schedule(static)
+     #pragma omp for schedule(dynamic,8)
      for(int gi=0;gi<G;gi++){u64 h[4];deal(r,h);int f=r.below(4);const Brain*seat[4]={0,0,0,0}; // 0 = Schueler
        if(!opp.empty()&&r.uni()<num("poolanteil")){int w=r.below(3),s=r.below(2);const Brain*x=opp[r.below(opp.size())].get(),*y=opp[r.below(opp.size())].get();
          if(w==0){seat[s]=seat[s+2]=x;}              // fremde Gegner
@@ -53,10 +54,14 @@ int main(int ac,char**av){
          if(ppo){u16 fv[200];memcpy(fv,s.f,2*n);memcpy(fv+n,s.fo,2*s.no);float a2[2400];s.v=s.base+40*V.fwd(fv,n+s.no,v.kind*FC,a2)[0];ch[nc++]={s.v,p&1,seat[p]?-1:(int)(bu.size())};}
          if(seat[p]){g.play(seat[p]->best(g,p));continue;}
          if(ppo){float m=-1e9,z=0;u64 k=l;while(k){int x=lo(k);k&=k-1;m=std::max(m,o[x]);}k=l;while(k){int x=lo(k);k&=k-1;z+=o[x]=expf(o[x]-m);}float u=r.uni()*z;k=l;while(k){c=lo(k);k&=k-1;if((u-=o[c])<=0)break;}s.lp=logf(o[c]/z+1e-12f);k=l;while(k){int x=lo(k);k&=k-1;float pr=o[x]/z;sEnt-=pr*logf(pr+1e-12f);}}
+         else if(alle){float m=-1e9,z=0,sh=num("scharf");u64 k=l;while(k){int x=lo(k);k&=k-1;m=std::max(m,o[x]);}k=l;while(k){int x=lo(k);k&=k-1;z+=o[x]=expf((o[x]-m)*sh);}float u=r.uni()*z;k=l;while(k){c=lo(k);k&=k-1;if((u-=o[c])<=0)break;}k=l;while(k){int x=lo(k);k&=k-1;float pr=o[x]/z;sEnt-=pr*logf(pr+1e-12f);}nS++;
+           if(r.uni()>=num("anteil")){g.play(c);continue;}
+           float q36[36];k=l;while(k){int x=lo(k);k&=k-1;Game y=g;y.play(x);while(!y.over()){int pp=y.turn();y.play((seat[pp]?seat[pp]:&B)->best(y,pp));}q36[mp(v,x)]=y.pts[p&1];}
+           u64 ml=0;k=l;while(k){ml|=1ULL<<mp(v,lo(k));k&=k-1;}int j=0;while(ml){s.qa[j++]=q36[lo(ml)];ml&=ml-1;}}
          else{if(r.uni()<eps){int k=r.below(pc(l));u64 x=l;while(k--)x&=x-1;c=lo(x);}else{u64 k=l;while(k){int x=lo(k);k&=k-1;if(c<0||o[x]>o[c])c=x;}}}
          s.a=mp(v,c);s.legal=0;u64 k=l;while(k){s.legal|=1ULL<<mp(v,lo(k));k&=k-1;}s.ret=p&1;bu.push_back(s);g.play(c);}
        for(size_t i=st;i<bu.size();i++){int tm=(int)bu[i].ret;bu[i].ret=g.pts[tm];}
-       if(ppo){float gae=0,nx=g.pts[0];for(int i=nc-1;i>=0;i--){float v0=ch[i].team?157-ch[i].v:ch[i].v;gae=nx-v0+lam*gae;nx=v0;if(ch[i].idx>=0){Smp&s=bu[ch[i].idx];s.adv=ch[i].team?-gae:gae;s.ret=s.v+s.adv;}float e=ch[i].v-g.pts[ch[i].team];sVe+=e*e;}nS+=nc;}else nS+=bu.size()-st;
+       if(ppo){float gae=0,nx=g.pts[0];for(int i=nc-1;i>=0;i--){float v0=ch[i].team?157-ch[i].v:ch[i].v;gae=nx-v0+lam*gae;nx=v0;if(ch[i].idx>=0){Smp&s=bu[ch[i].idx];s.adv=ch[i].team?-gae:gae;s.ret=s.v+s.adv;}float e=ch[i].v-g.pts[ch[i].team];sVe+=e*e;}nS+=nc;}else if(!alle)nS+=bu.size()-st;
        for(int i=0;i<nb;i++){bs[i].y=(g.pts[bt[i]]-78.5f)/40;bd.push_back(bs[i]);}}
     }
     double a1=now();roll+=a1-a0;
@@ -72,6 +77,10 @@ int main(int ac,char**av){
              k=s.legal;while(k){int x=lo(k);k&=k-1;d[x]=w*((x==s.a)-p[x])+ent*p[x]*(logf(p[x]+1e-12f)+H);}
              B.pi.bwd(s.f,s.n,s.kind*FB,act,d,g.data(),tmp);
              u16 fv[200];memcpy(fv,s.f,2*s.n);memcpy(fv+s.n,s.fo,2*s.no);int n=s.n+s.no;float q=V.fwd(fv,n,s.kind*FC,act)[0];float dv=q-(s.ret-s.base)/40;V.bwd(fv,n,s.kind*FC,act,&dv,gv.data(),tmp);}
+           else if(alle){ // Werte der Karten (Mittel abgezogen) an echte Punktunterschiede angleichen; wichtige Karten zaehlen mehr
+             int id[9],k9=0;u64 k=s.legal;float m=-1e9,z=0,w[9],wo=0,wq=0,W=0,T0=num("temp");while(k){int x=lo(k);k&=k-1;id[k9++]=x;m=std::max(m,o[x]);}for(int j=0;j<k9;j++)z+=w[j]=expf(o[id[j]]-m);
+             for(int j=0;j<k9;j++){w[j]=w[j]/z+0.1f;W+=w[j];}for(int j=0;j<k9;j++){w[j]/=W;wo+=w[j]*o[id[j]];wq+=w[j]*s.qa[j]/T0;}
+             for(int j=0;j<k9;j++){float e=(o[id[j]]-wo)-(s.qa[j]/T0-wq);d[id[j]]=w[j]*e;qs+=w[j]*e*e*T0*T0;}kn++;B.pi.bwd(s.f,s.n,s.kind*FB,act,d,g.data(),tmp);}
            else{float y=(s.ret-s.base)/40,e=o[s.a]-y;d[s.a]=e;qs+=e*e*1600;kn++;B.pi.bwd(s.f,s.n,s.kind*FB,act,d,g.data(),tmp);}}
         }
         aP.step(B.pi,gP,1.f/mb,lr,0.5f);if(ppo)aV.step(V,gV,1.f/mb,lr*1.5f,1.f);}}

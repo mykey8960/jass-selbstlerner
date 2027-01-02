@@ -17,16 +17,16 @@ header{background:var(--felt);color:#fff}header p{font-size:22px;max-width:1100p
 footer{padding:26px max(5vw,18px);background:var(--felt2);color:#d5e8dd;font-size:16px}
 </style></head><body>
 <header><h1>Die KI lernt jassen</h1>
-<p>Die KI macht jetzt knapp 10 Punkte pro Spiel mehr als die starke Messlatte, mit Vorausdenken sogar rund 14. Zuletzt gelernt: vorauszudenken, ohne zu glauben, dass alle so spielen wie sie.</p><p class="stand">Stand: 2. Januar 2027, 00:40 Uhr. Die Zahlen sind vorläufig.</p>
-<div class="zahlen"><div><b>327 Mio</b><span>Spiele haben alle Schüler zusammen gegen sich selbst gespielt</span></div>
-<div><b>5</b><span>Schüler lernen jetzt auf neun Rechnern, fünf Rechner davon gemeinsam an einem</span></div>
-<div><b>+14</b><span>Punkte pro Spiel mehr als die starke Messlatte, mit Vorausdenken (± 1,3)</span></div></div></header>
+<p>Die KI macht jetzt gut 11 Punkte pro Spiel mehr als die starke Messlatte, noch ohne Vorausdenken. Zuletzt geholfen haben kleinere Lernschritte.</p><p class="stand">Stand: 2. Januar 2027, 03:00 Uhr. Die Zahlen sind vorläufig.</p>
+<div class="zahlen"><div><b>423 Mio</b><span>Spiele haben alle Schüler zusammen gegen sich selbst gespielt</span></div>
+<div><b>2</b><span>Gruppen lernen weiter, auf neun Rechnern. Zehn einzelne Schüler sind eingefroren</span></div>
+<div><b>+11</b><span>Punkte pro Spiel mehr als die starke Messlatte, ohne Vorausdenken (± 0,6)</span></div></div></header>
 <section><h2>Wie stark ist sie?</h2><p>Null heisst: gleich stark wie die starke Messlatte. Sie ist ein Rechner, der die verdeckten Karten 100-mal passend verteilt und für jede Verteilung die beste Karte sucht. Die Zahl sagt, wie viele Punkte pro Spiel die KI mehr oder weniger macht als dieser Gegner.</p>
 <svg id="kurve" role="img" aria-label="Stärke der KI gegen die Messlatte nach Anzahl Spielen"></svg>
-<p style="margin-top:14px">Der senkrechte Strich bei jedem Punkt ist die Unsicherheit (zwei Standardfehler nach oben und unten). Beide Parteien spielen immer dieselben Karten, damit das Glück nicht zählt.</p><p>Die Kurve zeigt die KI ohne Vorausdenken: zuerst den ersten Versuch, dann den Durchschnitt der Schüler auf dem ersten Rechner. Die drei letzten Punkte sind der Durchschnitt von je zwei starken Schülern. Zuletzt waren das u2 mit 10,2 und der gemeinsame Schüler mit 9,4 Punkten (je ± 0,8).</p>
-<p>Im direkten Vergleich schlagen u1 und u2 ihre eigenen Stände von 22 Uhr um 0,9 und 0,7 Punkte pro Spiel (± 0,1). Es geht also weiter aufwärts, aber in kleinen Schritten.</p>
+<p style="margin-top:14px">Der senkrechte Strich bei jedem Punkt ist die Unsicherheit (zwei Standardfehler nach oben und unten). Beide Parteien spielen immer dieselben Karten, damit das Glück nicht zählt.</p><p>Die Kurve zeigt die KI ohne Vorausdenken: zuerst den ersten Versuch, dann den Durchschnitt der Schüler auf dem ersten Rechner. Die vier letzten Punkte sind der Durchschnitt von je zwei starken Schülern. Zuletzt waren das der gemeinsame Schüler mit 11,5 und u1 mit 11,0 Punkten (je ± 0,8).</p>
+<p>Im direkten Vergleich schlägt der gemeinsame Schüler seinen eigenen Stand von Mitternacht um 1,7 Punkte pro Spiel (± 0,1). Die Schüler, die allein lernten, kamen nur um 0,4 bis 0,7 Punkte weiter.</p>
 <h3>Vorausdenken bringt noch einmal rund 4 Punkte</h3>
-<p>Vor jeder Karte stellt sich die KI 100 mögliche Verteilungen vor und spielt sie in Gedanken zu Ende. Ohne Vorausdenken liegt der gemeinsame Schüler bei 9,4 Punkten (± 0,8), mit Vorausdenken bei 13,8 (± 1,3). Das ist mit neuen Karten bestätigt.</p></section>
+<p>Vor jeder Karte stellt sich die KI 100 mögliche Verteilungen vor und spielt sie in Gedanken zu Ende. Gemessen um Mitternacht: Ohne Vorausdenken lag der gemeinsame Schüler bei 9,4 Punkten (± 0,8), mit Vorausdenken bei 13,8 (± 1,3). Das ist mit neuen Karten bestätigt.</p></section>
 <section class="hell"><h2>Erste Erkenntnisse</h2><span class="vor">vorläufig</span><h3>Ohne den Trumpf-Bauer sagt sie vierblättrig nicht an</h3>
 <p>So oft wählt die Vorhand eine Farbe mit genau vier Karten als Trumpf. Gezeigt ist der Durchschnitt von sechs Schülern, die unabhängig voneinander bei null begonnen haben. Sie weichen höchstens 2 von 100 davon ab. Gemessen an 100'000 Händen.</p>
 <div class="bal" data-max="100" data-e="%" data-w="Bauer und Nell=98.6;Nur Bauer=88.4;Nur Nell=1.6;Keines von beiden=0"></div>
@@ -41,17 +41,18 @@ footer{padding:26px max(5vw,18px);background:var(--felt2);color:#d5e8dd;font-siz
 <h3 style="margin-top:36px">Fremde Partner verstehen sich fast sofort</h3>
 <p>Die beiden stärksten Schüler sind sich nie begegnet. Als Partner spielen sie gleich gut wie ein eingespieltes Paar (Unterschied 0,0 ± 0,1 Punkte pro Spiel). Die KI hat also keine Geheimsprache gelernt. Das ist wichtig, damit ihre Erkenntnisse auch Dir etwas nützen.</p></section>
 <section><div class="zwei"><div><h2>Was nicht geklappt hat</h2><ul><li><b>Zu festes Vorausdenken schadet.</b> In der ersten Fassung nahm die KI an, dass alle so spielen wie sie selbst. Gegen die Messlatte fiel ihr Vorsprung damit von 8,7 auf 1,3 Punkte (± 1,2). Seit sie vorsichtiger annimmt, hilft das Vorausdenken.</li>
-<li>Das gemeinsame Lernen auf fünf Rechnern bringt bisher nichts. Grössere Lernschritte halfen auch nicht: Der gemeinsame Schüler liegt jetzt etwa einen halben Punkt hinter u1, der allein lernt.</li>
+<li><b>Gemeinsames Lernen mit grossen Schritten brachte nichts.</b> Erst mit viel kleineren Schritten hat es geholfen. Jetzt liegt der gemeinsame Schüler vor allen anderen.</li>
 <li>Die Messlatte sollte jede Verteilung exakt durchrechnen. Bei vollen Händen dauert das mehrere Sekunden pro Verteilung. In den ersten vier Stichen spielt sie die Karten darum sehr oft durch und rechnet erst danach exakt.</li>
 <li>Vier Lernvarianten sind angetreten. Die schwächste verlor gegen die beste mit 3,1 Punkten pro Spiel (± 0,2) und ist ausgeschieden.</li>
 <li>Grössere Netze bringen bisher nur wenig. Mit gleich vielen Spielen sind sie leicht besser, dafür brauchen sie mehr Zeit pro Spiel.</li>
-<li>Das zweite Lernverfahren (Deep Monte Carlo) ist ausgeschieden. Es verlor nach 18 Mio Spielen mit 1,6 Punkten pro Spiel (± 0,2) gegen Schüler 1, der nur 5 Mio gespielt hatte.</li></ul></div><div><h2>Was als Nächstes kommt</h2><ul><li>Die Gruppe lernt ab jetzt mit viel kleineren Schritten. Bei den Schülern, die allein lernen, scheint genau das zu helfen.</li>
-<li>Die Rechner arbeiten die Nacht durch. Die nächste Messung kommt gegen 3 Uhr.</li>
+<li>Das zweite Lernverfahren (Deep Monte Carlo) ist ausgeschieden. Es verlor nach 18 Mio Spielen mit 1,6 Punkten pro Spiel (± 0,2) gegen Schüler 1, der nur 5 Mio gespielt hatte.</li></ul></div><div><h2>Was als Nächstes kommt</h2><ul><li>Die erste Gruppe lernt auf fünf Rechnern weiter. Vier Rechner bilden neu eine zweite Gruppe mit einem grösseren Netz. So sehe ich, ob mehr Platz zum Merken hilft.</li>
+<li>Die zehn einzelnen Schüler bleiben auf ihrem letzten Stand stehen. Am Schluss zeigen sie, welche Gewohnheiten unabhängig voneinander entstanden sind.</li>
+<li>Die nächste Messung kommt gegen 6 Uhr.</li>
 <li>Deine Jassregeln prüfe ich erst, wenn der beste Spieler feststeht.</li></ul></div></div></section>
 <section class="hell"><h2>Fragen an Dich</h2><p>Im Moment keine. Deine zwei Regelfragen sind beantwortet: Beide Male ist die Regel richtig, mit der die KI schon lernt. Sie muss also nicht neu anfangen.</p></section>
 <footer>Alle Stärken und Häufigkeiten sind gemessen. Nur die erwarteten Punkte je Ansage schätzt die KI selbst. Die KI kennt nur die Spielregeln, die Karten und die Punkte.</footer>
 <script>{
-const P=[[90112, -29.47, 1.36], [344064, -4.85, 1.21], [831488, 0.61, 1.24], [3802112, 1.69, 1.14], [9654272, 5.0, 1.11], [21553152, 8.88, 0.57], [32362480, 9.22, 0.56], [45510656, 9.8, 0.55]];
+const P=[[90112, -29.47, 1.36], [344064, -4.85, 1.21], [831488, 0.61, 1.24], [3802112, 1.69, 1.14], [9654272, 5.0, 1.11], [21553152, 8.88, 0.57], [32362480, 9.22, 0.56], [45510656, 9.8, 0.55], [48721920, 11.29, 0.56]];
 const F={S:['♠','Schaufel',0],H:['♥','Herz',1],K:['♣','Kreuz',0],E:['♦','Ecken',1]};
 document.querySelectorAll('.hand').forEach(h=>h.innerHTML=h.dataset.k.split(',').map(c=>{const f=F[c[0]],r=c.slice(1);return `<div class="k ${f[2]?'r':''}"><b>${r}</b><i>${f[0]}</i><span>${f[1]}</span></div>`}).join(''));
 document.querySelectorAll('.bal').forEach(b=>{const mx=+b.dataset.max;b.innerHTML=b.dataset.w.split(';').map(x=>{const[n,v]=x.split('=');return `<div><span>${n}</span><s><u style="width:${100*v/mx}%"></u></s><b>${v.replace('.',',')}${b.dataset.e||''}</b></div>`}).join('')});

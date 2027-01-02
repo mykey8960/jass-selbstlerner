@@ -1,13 +1,13 @@
-PUNKTE=[[90112,-29.47,1.36],[344064,-4.85,1.21],[831488,0.61,1.24],[3802112,1.69,1.14],[9654272,5.0,1.11],[21553152,8.88,0.57],[32362480,9.22,0.56],[45510656,9.80,0.55]]
-KOPF="""Die KI macht jetzt knapp 10 Punkte pro Spiel mehr als die starke Messlatte, mit Vorausdenken sogar rund 14. Zuletzt gelernt: vorauszudenken, ohne zu glauben, dass alle so spielen wie sie."""
-STAND="""Stand: 2. Januar 2027, 00:40 Uhr. Die Zahlen sind vorläufig."""
-ZAHLEN="""<div><b>327 Mio</b><span>Spiele haben alle Schüler zusammen gegen sich selbst gespielt</span></div>
-<div><b>5</b><span>Schüler lernen jetzt auf neun Rechnern, fünf Rechner davon gemeinsam an einem</span></div>
-<div><b>+14</b><span>Punkte pro Spiel mehr als die starke Messlatte, mit Vorausdenken (± 1,3)</span></div>"""
-KURVENTEXT="""<p>Die Kurve zeigt die KI ohne Vorausdenken: zuerst den ersten Versuch, dann den Durchschnitt der Schüler auf dem ersten Rechner. Die drei letzten Punkte sind der Durchschnitt von je zwei starken Schülern. Zuletzt waren das u2 mit 10,2 und der gemeinsame Schüler mit 9,4 Punkten (je ± 0,8).</p>
-<p>Im direkten Vergleich schlagen u1 und u2 ihre eigenen Stände von 22 Uhr um 0,9 und 0,7 Punkte pro Spiel (± 0,1). Es geht also weiter aufwärts, aber in kleinen Schritten.</p>
+PUNKTE=[[90112,-29.47,1.36],[344064,-4.85,1.21],[831488,0.61,1.24],[3802112,1.69,1.14],[9654272,5.0,1.11],[21553152,8.88,0.57],[32362480,9.22,0.56],[45510656,9.80,0.55],[48721920,11.29,0.56]]
+KOPF="""Die KI macht jetzt gut 11 Punkte pro Spiel mehr als die starke Messlatte, noch ohne Vorausdenken. Zuletzt geholfen haben kleinere Lernschritte."""
+STAND="""Stand: 2. Januar 2027, 03:00 Uhr. Die Zahlen sind vorläufig."""
+ZAHLEN="""<div><b>423 Mio</b><span>Spiele haben alle Schüler zusammen gegen sich selbst gespielt</span></div>
+<div><b>2</b><span>Gruppen lernen weiter, auf neun Rechnern. Zehn einzelne Schüler sind eingefroren</span></div>
+<div><b>+11</b><span>Punkte pro Spiel mehr als die starke Messlatte, ohne Vorausdenken (± 0,6)</span></div>"""
+KURVENTEXT="""<p>Die Kurve zeigt die KI ohne Vorausdenken: zuerst den ersten Versuch, dann den Durchschnitt der Schüler auf dem ersten Rechner. Die vier letzten Punkte sind der Durchschnitt von je zwei starken Schülern. Zuletzt waren das der gemeinsame Schüler mit 11,5 und u1 mit 11,0 Punkten (je ± 0,8).</p>
+<p>Im direkten Vergleich schlägt der gemeinsame Schüler seinen eigenen Stand von Mitternacht um 1,7 Punkte pro Spiel (± 0,1). Die Schüler, die allein lernten, kamen nur um 0,4 bis 0,7 Punkte weiter.</p>
 <h3>Vorausdenken bringt noch einmal rund 4 Punkte</h3>
-<p>Vor jeder Karte stellt sich die KI 100 mögliche Verteilungen vor und spielt sie in Gedanken zu Ende. Ohne Vorausdenken liegt der gemeinsame Schüler bei 9,4 Punkten (± 0,8), mit Vorausdenken bei 13,8 (± 1,3). Das ist mit neuen Karten bestätigt.</p>"""
+<p>Vor jeder Karte stellt sich die KI 100 mögliche Verteilungen vor und spielt sie in Gedanken zu Ende. Gemessen um Mitternacht: Ohne Vorausdenken lag der gemeinsame Schüler bei 9,4 Punkten (± 0,8), mit Vorausdenken bei 13,8 (± 1,3). Das ist mit neuen Karten bestätigt.</p>"""
 ERKENNTNISSE="""<h3>Ohne den Trumpf-Bauer sagt sie vierblättrig nicht an</h3>
 <p>So oft wählt die Vorhand eine Farbe mit genau vier Karten als Trumpf. Gezeigt ist der Durchschnitt von sechs Schülern, die unabhängig voneinander bei null begonnen haben. Sie weichen höchstens 2 von 100 davon ab. Gemessen an 100'000 Händen.</p>
 <div class="bal" data-max="100" data-e="%" data-w="Bauer und Nell=98.6;Nur Bauer=88.4;Nur Nell=1.6;Keines von beiden=0"></div>
@@ -22,12 +22,13 @@ ERKENNTNISSE="""<h3>Ohne den Trumpf-Bauer sagt sie vierblättrig nicht an</h3>
 <h3 style="margin-top:36px">Fremde Partner verstehen sich fast sofort</h3>
 <p>Die beiden stärksten Schüler sind sich nie begegnet. Als Partner spielen sie gleich gut wie ein eingespieltes Paar (Unterschied 0,0 ± 0,1 Punkte pro Spiel). Die KI hat also keine Geheimsprache gelernt. Das ist wichtig, damit ihre Erkenntnisse auch Dir etwas nützen.</p>"""
 FEHL="""<ul><li><b>Zu festes Vorausdenken schadet.</b> In der ersten Fassung nahm die KI an, dass alle so spielen wie sie selbst. Gegen die Messlatte fiel ihr Vorsprung damit von 8,7 auf 1,3 Punkte (± 1,2). Seit sie vorsichtiger annimmt, hilft das Vorausdenken.</li>
-<li>Das gemeinsame Lernen auf fünf Rechnern bringt bisher nichts. Grössere Lernschritte halfen auch nicht: Der gemeinsame Schüler liegt jetzt etwa einen halben Punkt hinter u1, der allein lernt.</li>
+<li><b>Gemeinsames Lernen mit grossen Schritten brachte nichts.</b> Erst mit viel kleineren Schritten hat es geholfen. Jetzt liegt der gemeinsame Schüler vor allen anderen.</li>
 <li>Die Messlatte sollte jede Verteilung exakt durchrechnen. Bei vollen Händen dauert das mehrere Sekunden pro Verteilung. In den ersten vier Stichen spielt sie die Karten darum sehr oft durch und rechnet erst danach exakt.</li>
 <li>Vier Lernvarianten sind angetreten. Die schwächste verlor gegen die beste mit 3,1 Punkten pro Spiel (± 0,2) und ist ausgeschieden.</li>
 <li>Grössere Netze bringen bisher nur wenig. Mit gleich vielen Spielen sind sie leicht besser, dafür brauchen sie mehr Zeit pro Spiel.</li>
 <li>Das zweite Lernverfahren (Deep Monte Carlo) ist ausgeschieden. Es verlor nach 18 Mio Spielen mit 1,6 Punkten pro Spiel (± 0,2) gegen Schüler 1, der nur 5 Mio gespielt hatte.</li></ul>"""
-NAECHST="""<ul><li>Die Gruppe lernt ab jetzt mit viel kleineren Schritten. Bei den Schülern, die allein lernen, scheint genau das zu helfen.</li>
-<li>Die Rechner arbeiten die Nacht durch. Die nächste Messung kommt gegen 3 Uhr.</li>
+NAECHST="""<ul><li>Die erste Gruppe lernt auf fünf Rechnern weiter. Vier Rechner bilden neu eine zweite Gruppe mit einem grösseren Netz. So sehe ich, ob mehr Platz zum Merken hilft.</li>
+<li>Die zehn einzelnen Schüler bleiben auf ihrem letzten Stand stehen. Am Schluss zeigen sie, welche Gewohnheiten unabhängig voneinander entstanden sind.</li>
+<li>Die nächste Messung kommt gegen 6 Uhr.</li>
 <li>Deine Jassregeln prüfe ich erst, wenn der beste Spieler feststeht.</li></ul>"""
 FRAGEN="""<p>Im Moment keine. Deine zwei Regelfragen sind beantwortet: Beide Male ist die Regel richtig, mit der die KI schon lernt. Sie muss also nicht neu anfangen.</p>"""

@@ -59,3 +59,4 @@
 - 2.1., 09:25: Neuer Auftrag von Max: eigene Punkte als Paar, letzte 10 Mio Spiele, Ziel eingrenzen, Regelheft mit Regelspieler, weiterlernen bis zur 48-Stunden-Grenze (3.1., 14:08 Schweizer Zeit), Seite neu ordnen. schnapp.sh behaelt alle 2 Mio Spiele einen Stand (Zweig staende).
 - Lernen vom Vorausdenken: src/denk.cpp (verf=denk). W=100 Verteilungen an Stellen, wo der Schueler schwankt (beste Karte unter 97 %), sonst nur an jeder zehnten. Ziel: eigene Wahrscheinlichkeiten mal exp(Vorteil/1,5). Versuch mit Gruppe g, Vergleich: Gruppe h lernt wie bisher.
 - angriff.sh: Angreifer, lernt nur gegen den eingefrorenen Stand.
+- 09:33: Gruppe g lernt mit verf=denk. Vergleichsstand: laeufe/staende/g1_0082.bin (83,6 Mio Spiele)

@@ -53,6 +53,17 @@ struct SuchP:NetP{Denker d;int W;SuchP(const Brain*x,int w):NetP(x),W(w){d.b=x;}
       if(i&&m==(int)ws.size()){double mu=s/m,se=sqrt(std::max(0.0,s2/m-mu*mu)/m)+0.05;if(mu-se>bd){bd=mu-se;best=cs[i];}}}
     return best;}
 };
+// Regelspieler: spielt nur nach dem Regelheft (Regelbaum aus heftsuche). Ansage: nach Tabelle in DATEI.ansage, sonst wie das Netz b.
+#include "heftregeln.h"
+struct HeftP:Player{struct Kn{int f,l,r,a;};std::vector<Kn> K[2];const Brain*b;double AG[2][7][48];bool ag=false;
+  HeftP(const std::string&d,const Brain*x,const std::string&an=""):b(x){FILE*f;if(d=="-"){f=fopen(an.c_str(),"r");if(!f)exit(1);ag=true;for(auto&x:AG)for(auto&y:x)for(auto&z:y)if(fscanf(f,"%lf",&z)!=1)exit(1);fclose(f);return;}f=fopen(d.c_str(),"r");if(!f){fprintf(stderr,"kein Heft %s\n",d.c_str());exit(1);}for(auto&k:K){int n;if(fscanf(f,"%d",&n)!=1)exit(1);k.resize(n);for(auto&q:k)if(fscanf(f,"%d %d %d %d",&q.f,&q.l,&q.r,&q.a)!=4)exit(1);}fclose(f);
+    f=fopen((d+".ansage").c_str(),"r");if(f){ag=true;for(auto&x:AG)for(auto&y:x)for(auto&z:y)if(fscanf(f,"%lf",&z)!=1)exit(1);fclose(f);}}
+  // Merkmale einer Hand fuer Ansage m: Anzahl je Art (siehe ansage_fit.py)
+  static void mk(u64 h,int m,int*v){for(int i=0;i<48;i++)v[i]=0;v[0]=1;if(m<4){u64 t=h>>(9*m)&511;int n=pc(t),k=(t>>5&1?2:0)+(t>>3&1);v[1+std::min(n,6)*4+k]=1;for(int s=0;s<4;s++)if(s!=m){u64 y=h>>(9*s)&511;v[30]+=y>>8&1;v[31]+=(y>>7&3)==3;v[32]+=(y>>7&1)&&!(y>>8&1)&&pc(y)>=2;v[33]+=!y;}}
+    else if(m<6){for(int s=0;s<4;s++){u64 y=h>>(9*s)&511;int a=0;while(a<9&&(m==OBEN?y>>(8-a)&1:y>>a&1))a++;v[10+std::min(a,5)]++;v[20]+=y>>2&1;int zw=m==OBEN?y>>7&1:y>>1&1;v[21]+=!a&&zw&&pc(y)>=2;v[22]+=!a&&!zw;if(a)v[23]+=pc(y);}}
+    else {for(int s=0;s<4;s++){u64 y=h>>(9*s)&511;v[1]+=y>>8&1;v[2]+=y&1;v[3]+=y>>5&1;v[4]+=y>>3&1;}}}
+  int bid(const u64 h[4],int fore,bool ps)override{u64 H=h[ps?(fore+2)&3:fore];if(!ag)return b->bestBid(H,ps);int be=0;double bw=-1e9;for(int m=0;m<(ps?6:7);m++){int v[48];mk(H,m,v);double w=0;for(int i=0;i<48;i++)w+=AG[ps][m][i]*v[i];if(w>bw)bw=w,be=m;}return be;}
+  int card(const Game&g)override{u64 l=g.legal();if(!(l&(l-1)))return lo(l);Lage x=lage(g);auto&k=K[g.np?1:0];int n=0;while(k[n].f>=0)n=LD[k[n].f].f(g,x)?k[n].l:k[n].r;return wahl(g,x,k[n].a);}};
 // Hellseher (nur zum Messen der Obergrenze): sieht alle Karten. Bis Karte X jede Karte mit dem Netz zu Ende spielen, danach exakt rechnen.
 struct HellP:NetP{Denker d;Solver sv;int X;HellP(const Brain*x,int k):NetP(x),sv(20),X(k){d.b=x;}
   int bid(const u64 h[4],int fore,bool ps)override{int be=0,bw=-1;for(int m=0;m<(ps?6:7);m++){Game g;if(m==PUSH){int bb=-1;for(int k=0;k<6;k++){g.start(h,fore,k,true);int q=d.ende(g);if(fore&1)q=157-q;bb=std::max(bb,q);}if(bb>bw){bw=bb;be=m;}continue;}g.start(h,fore,m,ps);int q=d.ende(g);if(fore&1)q=157-q;if(q>bw){bw=q;be=m;}}return be;}
@@ -61,4 +72,4 @@ struct HellP:NetP{Denker d;Solver sv;int X;HellP(const Brain*x,int k):NetP(x),sv
 };
 static std::map<std::string,std::shared_ptr<Brain>> brains;
 static Brain* getBrain(const std::string&f){auto&x=brains[f];if(!x){x=std::make_shared<Brain>();if(!x->load(f)){fprintf(stderr,"kann %s nicht laden\n",f.c_str());exit(1);}}return x.get();}
-static Player* mk(const std::string&s){if(s=="random")return new RandomP;if(s.rfind("rechner",0)==0){int w=20,i=2000,x=16;sscanf(s.c_str(),"rechner:%d:%d:%d",&w,&i,&x);return new CalcP(w,i,x);}if(s.rfind("hell:",0)==0)return new HellP(getBrain(s.substr(5)),12);if(s.rfind("such:",0)==0){size_t q=s.rfind(':');return new SuchP(getBrain(s.substr(5,q-5)),atoi(s.c_str()+q+1));}return new NetP(getBrain(s));}
+static Player* mk(const std::string&s){if(s=="random")return new RandomP;if(s.rfind("rechner",0)==0){int w=20,i=2000,x=16;sscanf(s.c_str(),"rechner:%d:%d:%d",&w,&i,&x);return new CalcP(w,i,x);}if(s.rfind("heft:",0)==0){auto q=s.find(':',5);return new HeftP(s.substr(5,q-5),getBrain(s.substr(q+1)));}if(s.rfind("hell:",0)==0)return new HellP(getBrain(s.substr(5)),12);if(s.rfind("such:",0)==0){size_t q=s.rfind(':');return new SuchP(getBrain(s.substr(5,q-5)),atoi(s.c_str()+q+1));}return new NetP(getBrain(s));}

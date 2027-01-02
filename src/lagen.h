@@ -26,8 +26,8 @@ static void fein_an(const Game&g,u64 l,std::vector<Reg>&v){Lage x=lage(g);int p=
   u64 geg=0;for(int i=0;i<g.nh;i+=4)if((g.histp[i]^p)&1)geg|=sm(g.hist[i]/9);ADD(std::string("F Farbe der Gegner anspielen | ")+(x.tm?"Trumpf":"ohne Trumpf"),geg&nb,nb&~geg);
   u64 pk=0;int q=(p+2)&3;for(int s=0;s<4;s++)if(!(g.can[q]&sm(s)&~g.played&~x.h))pk|=sm(s);if(x.tm&&(g.can[q]&x.T&~g.played&~x.h))ADD("F Farbe anspielen, die der Partner nicht mehr hat (er kann stechen) | "+wer,pk&nb,nb&~pk);
   u64 pz=0;for(int s=0;s<4;s++)if(!(g.can[q]&sm(s)))pz|=sm(s);if(x.tm&&(g.can[q]&x.T&~g.played&~x.h))ADD("F Farbe anspielen, in der der Partner nicht bekannt hat (er kann stechen) | "+wer,pz&nb,nb&~pz);
-  for(int i=0;i<g.nh;i++)if(g.histp[i]==q){int L=g.hist[i/4*4]/9,c=g.hist[i],f=c/9;if(f==L||f==g.trump||L==g.trump)continue;u64 o=nb&~B; // erste Farbe, die der Partner weggeworfen hat
-    ADD(std::string("F Weggeworfene Farbe des Partners meiden (Karten ohne Bock) | ")+(x.tm?"Trumpf":"ohne Trumpf")+(TB.pts[g.mode][c]>=10?", teure Karte":", billige Karte"),o&~sm(f),o&sm(f));break;}
+  for(int i=0;i<g.nh;i++)if(g.histp[i]==q){int L=g.hist[i/4*4]/9,c=g.hist[i],f=c/9;if(f==L||f==g.trump||L==g.trump)continue;if(x.h&B&sm(f))break;u64 si=0;for(int s=0;s<4;s++)for(int k=8;k>=0;k--){u64 b=1ULL<<(s*9+k);if(x.h&b)si|=b;else if(!(g.played&b))break;}u64 o=nb&~si; // erste Farbe, die der Partner weggeworfen hat; ohne sichere Karten, ohne eigenen Bock dort
+    ADD(std::string("F Weggeworfene Farbe des Partners meiden, ohne sichere Karten | ")+(x.tm?"Trumpf":"ohne Trumpf")+(TB.pts[g.mode][c]>=10?", teure Karte":", billige Karte"),o&~sm(f),o&sm(f));break;}
   if(g.trick==6||g.trick==7){ADD(std::string("F Ende | Stich ")+(g.trick==6?"7":"8")+", Bock zuerst statt spaeter | "+(x.tm?"Trumpf":"ohne Trumpf"),x.bock,ALL36&~x.bock);}
   // Farbe des Partners nach Hoehe der angespielten Karte
   for(int i=0;i<g.nh;i+=4)if(g.histp[i]==q&&g.hist[i]/9!=g.trump){int c=g.hist[i],s=c/9;bool gew=g.hist[i]%9>=6;if((x.h&sm(s)))ADD(std::string("F Partnerfarbe zurueck | Partner hat ")+(gew?"hoch":"tief")+" angespielt, "+(x.tm?"Trumpf":"ohne Trumpf"),sm(s),nb&~sm(s));break;}}

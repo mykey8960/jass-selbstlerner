@@ -17,7 +17,7 @@ int main(int ac,char**av){const Brain*B=getBrain(av[1]);double sek=atof(av[2]),t
       for(int t=0;t<4;t++){if(t==g.trump||t==L)continue;u64 rest=sm(t)&~g.played&~(1ULL<<c);if(!rest)continue;u64 b=1ULL<<hi(rest);if(g.hand[q]&b)continue; // aus Sicht des Partners offen
         m["A Werfer hat den Bock | "+w+" | "+(t==s?"weggeworfene Farbe":"andere Farbe")].add((g.hand[p]&b)!=0);}}}
     if(g.np==0&&wf[q]>=0&&!fertig[q]){int s=wf[q];u64 nt=l;if(g.trump>=0)nt&=~sm(g.trump);bool ja=nt&sm(s);int and_=0;for(int t=0;t<4;t++)if(t!=s&&t!=g.trump&&(nt&sm(t)))and_++;
-      if(ja&&and_&&c/9!=g.trump){fertig[q]=1;u64 rest=sm(s)&~g.played;bool bs=g.hand[p]&(1ULL<<hi(rest));std::string w=mo+(art[q]?", teure Karte":", billige Karte")+(bs?", ich habe Bock":", kein Bock in der Farbe");m["B Partner spielt die weggeworfene Farbe an | "+w].add(c/9==s);double e=1.0/(1+and_);auto&x=m["C ... bei blindem Zufall unter den Farben | "+w];x.n++;x.s+=e;}}
+      if(ja&&and_&&c/9!=g.trump){fertig[q]=1;u64 rest=sm(s)&~g.played;bool bs=g.hand[p]&(1ULL<<hi(rest));bool an=false;for(int t=0;t<4;t++)if(t!=s&&t!=g.trump){u64 y=sm(t)&~g.played;if(y&&(g.hand[p]&(1ULL<<hi(y))))an=true;}std::string w=mo+(bs?", Bock in der weggeworfenen Farbe":an?", Bock nur in anderer Farbe":", nirgends Bock");m["B Partner spielt die weggeworfene Farbe an | "+w].add(c/9==s);double e=1.0/(1+and_);auto&x=m["C ... bei blindem Zufall unter den Farben | "+w];x.n++;x.s+=e;}}
     g.play(c);}}
   #pragma omp critical
   for(auto&x:m){M[x.first].n+=x.second.n;M[x.first].s+=x.second.s;}}

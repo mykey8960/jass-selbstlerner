@@ -1,11 +1,12 @@
 PUNKTE=[[90112,-29.47,1.36],[344064,-4.85,1.21],[831488,0.61,1.24],[3802112,1.69,1.14],[9654272,5.0,1.11],[21553152,8.88,0.57],[32362480,9.22,0.56],[45510656,9.80,0.55],[48721920,11.29,0.56],[59470643,11.13,0.52]]
 KOPF="""Die KI macht rund 11 Punkte pro Spiel mehr als die starke Messlatte, noch ohne Vorausdenken. Mit dem bisherigen Lernweg kommt sie kaum noch weiter, darum lernt die erste Gruppe jetzt auf einem neuen."""
-STAND="""Stand: 2. Januar 2027, 07:00 Uhr. Die Zahlen sind vorläufig."""
-ZAHLEN="""<div><b>528 Mio</b><span>Spiele haben alle Schüler zusammen gegen sich selbst gespielt</span></div>
+STAND="""Stand: 2. Januar 2027, 08:10 Uhr. Die Zahlen sind vorläufig."""
+ZAHLEN="""<div><b>651 Mio</b><span>Spiele haben alle Schüler zusammen gegen sich selbst gespielt</span></div>
 <div><b>2</b><span>Gruppen lernen weiter, auf neun Rechnern. Die erste nutzt den neuen Lernweg</span></div>
 <div><b>+11</b><span>Punkte pro Spiel mehr als die starke Messlatte, ohne Vorausdenken (± 0,5)</span></div>"""
 KURVENTEXT="""<p>Die Kurve zeigt die KI ohne Vorausdenken: zuerst den ersten Versuch, dann den Durchschnitt der Schüler auf dem ersten Rechner. Danach folgt der Durchschnitt von je zwei starken Schülern. Der letzte Punkt ist die erste Gruppe allein: 11,1 Punkte (± 0,5).</p>
 <p>Im direkten Vergleich schlägt die erste Gruppe ihren eigenen Stand von 3 Uhr nur noch um rund 0,2 Punkte pro Spiel. Die zweite Gruppe mit dem grösseren Netz hat 0,7 Punkte gewonnen, liegt aber noch 0,8 Punkte hinter der ersten.</p>
+<p><b>Zwischenstand um 8 Uhr:</b> Die erste Gruppe schlägt auf dem neuen Lernweg ihren Stand von 7 Uhr um 0,2 Punkte pro Spiel (± 0,04). Die zweite Gruppe auf dem bisherigen Weg hat seit 5 Uhr 0,6 Punkte gewonnen (± 0,06) und liegt noch 0,5 Punkte hinter der ersten.</p>
 <h3>Vorausdenken bringt noch einmal rund 4 Punkte</h3>
 <p>Vor jeder Karte stellt sich die KI 100 mögliche Verteilungen vor und spielt sie in Gedanken zu Ende. Gemessen um Mitternacht: Ohne Vorausdenken lag der gemeinsame Schüler bei 9,4 Punkten (± 0,8), mit Vorausdenken bei 13,8 (± 1,3). Das ist mit neuen Karten bestätigt.</p>"""
 ERKENNTNISSE="""<h3>Ohne den Trumpf-Bauer sagt sie vierblättrig nicht an</h3>

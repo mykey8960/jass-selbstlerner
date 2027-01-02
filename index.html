@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de-CH"><head><meta charset="utf-8"><title>Die KI lernt jassen</title>
+<meta name="claude:search" content="Bericht über eine KI, die den Schieber nur aus den Spielregeln lernt, indem sie gegen sich selbst spielt. Zeigt Stand, Stärkekurve, erste Erkenntnisse mit Kartenbildern, Misserfolge, nächste Schritte und offene Fragen. Helle Seite mit grüner Kopffläche wie ein Jassteppich.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#16201b;--mut:#4e5b54;--felt:#14613f;--felt2:#0f4d32;--rot:#c8202f;--gelb:#f5c518;--hell:#eef4f0;--lin:#cfd9d3}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Bitter,Georgia,serif;line-height:1.1;margin:0 0 .5em;text-wrap:balance}h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(27px,4vw,36px)}h3{font-size:22px}
+p,li{max-width:66ch}p{margin:0 0 1em}section,header{padding:clamp(30px,5vw,60px) max(5vw,18px)}section>*,header>*{max-width:1100px;margin-inline:auto}
+header{background:var(--felt);color:#fff}header p{font-size:22px;max-width:1100px}header .stand{font-size:17px;color:#d5e8dd}
+.zahlen{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;margin-top:26px}.zahlen b{display:block;font:700 40px/1.1 Bitter,Georgia,serif}.zahlen span{font-size:17px}
+.hell{background:var(--hell)}.vor{display:inline-block;background:var(--gelb);color:#16201b;font-weight:700;font-size:15px;border-radius:4px;padding:1px 9px;margin-bottom:12px}
+.hand{display:flex;flex-wrap:wrap;gap:8px;margin:14px auto 16px}.k{width:74px;height:106px;background:#fff;border:1px solid #9fada5;border-radius:8px;padding:6px 4px;text-align:center;font-size:14px;line-height:1.15;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 2px 0 #b9c6be}.k i{font-style:normal;font-size:34px;line-height:1}.k b{font-size:17px}.r{color:var(--rot)}
+.bal{margin:8px auto;display:grid;gap:7px}.bal div{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3.2em;gap:10px;align-items:center;font-size:17px}.bal s{display:block;height:20px;background:var(--hell);border-radius:0 4px 4px 0;text-decoration:none}.hell .bal s{background:#dbe6df}.bal u{display:block;height:20px;background:var(--felt);border-radius:0 4px 4px 0;text-decoration:none}.bal b{text-align:right}
+.zwei{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px}svg{display:block;width:100%;height:330px}svg text{font:15px "Source Sans 3",sans-serif;fill:var(--ink)}
+footer{padding:26px max(5vw,18px);background:var(--felt2);color:#d5e8dd;font-size:16px}
+</style></head><body>
+<header><h1>Die KI lernt jassen</h1>
+<p>Die KI macht rund 11 Punkte pro Spiel mehr als die starke Messlatte, noch ohne Vorausdenken. Mit dem bisherigen Lernweg kommt sie kaum noch weiter, darum lernt die erste Gruppe jetzt auf einem neuen.</p><p class="stand">Stand: 2. Januar 2027, 08:10 Uhr. Die Zahlen sind vorläufig.</p>
+<div class="zahlen"><div><b>651 Mio</b><span>Spiele haben alle Schüler zusammen gegen sich selbst gespielt</span></div>
+<div><b>2</b><span>Gruppen lernen weiter, auf neun Rechnern. Die erste nutzt den neuen Lernweg</span></div>
+<div><b>+11</b><span>Punkte pro Spiel mehr als die starke Messlatte, ohne Vorausdenken (± 0,5)</span></div></div></header>
+<section><h2>Wie stark ist sie?</h2><p>Null heisst: gleich stark wie die starke Messlatte. Sie ist ein Rechner, der die verdeckten Karten 100-mal passend verteilt und für jede Verteilung die beste Karte sucht. Die Zahl sagt, wie viele Punkte pro Spiel die KI mehr oder weniger macht als dieser Gegner.</p>
+<svg id="kurve" role="img" aria-label="Stärke der KI gegen die Messlatte nach Anzahl Spielen"></svg>
+<p style="margin-top:14px">Der senkrechte Strich bei jedem Punkt ist die Unsicherheit (zwei Standardfehler nach oben und unten). Beide Parteien spielen immer dieselben Karten, damit das Glück nicht zählt.</p><p>Die Kurve zeigt die KI ohne Vorausdenken: zuerst den ersten Versuch, dann den Durchschnitt der Schüler auf dem ersten Rechner. Danach folgt der Durchschnitt von je zwei starken Schülern. Der letzte Punkt ist die erste Gruppe allein: 11,1 Punkte (± 0,5).</p>
+<p>Im direkten Vergleich schlägt die erste Gruppe ihren eigenen Stand von 3 Uhr nur noch um rund 0,2 Punkte pro Spiel. Die zweite Gruppe mit dem grösseren Netz hat 0,7 Punkte gewonnen, liegt aber noch 0,8 Punkte hinter der ersten.</p>
+<p><b>Zwischenstand um 8 Uhr:</b> Die erste Gruppe schlägt auf dem neuen Lernweg ihren Stand von 7 Uhr um 0,2 Punkte pro Spiel (± 0,04). Die zweite Gruppe auf dem bisherigen Weg hat seit 5 Uhr 0,6 Punkte gewonnen (± 0,06) und liegt noch 0,5 Punkte hinter der ersten.</p>
+<h3>Vorausdenken bringt noch einmal rund 4 Punkte</h3>
+<p>Vor jeder Karte stellt sich die KI 100 mögliche Verteilungen vor und spielt sie in Gedanken zu Ende. Gemessen um Mitternacht: Ohne Vorausdenken lag der gemeinsame Schüler bei 9,4 Punkten (± 0,8), mit Vorausdenken bei 13,8 (± 1,3). Das ist mit neuen Karten bestätigt.</p></section>
+<section class="hell"><h2>Erste Erkenntnisse</h2><span class="vor">vorläufig</span><h3>Ohne den Trumpf-Bauer sagt sie vierblättrig nicht an</h3>
+<p>So oft wählt die Vorhand eine Farbe mit genau vier Karten als Trumpf. Gezeigt ist der Durchschnitt von sechs Schülern, die unabhängig voneinander bei null begonnen haben. Sie weichen höchstens 2 von 100 davon ab. Gemessen an 100'000 Händen.</p>
+<div class="bal" data-max="100" data-e="%" data-w="Bauer und Nell=98.6;Nur Bauer=88.4;Nur Nell=1.6;Keines von beiden=0"></div>
+<p>Muss der Partner nach dem Schieben wählen, ist es anders: Dann nimmt er die vierblättrige Farbe mit Nell ohne Bauer in 59 bis 64 von 100 Fällen.</p>
+<h3 style="margin-top:36px">Sie schiebt mehr als jedes zweite Mal</h3>
+<p>Die Vorhand schiebt je nach Schüler in 56 bis 60 von 100 Spielen. Obenabe sagt sie fast nie selbst an (1 von 100), Undenufe in 6 bis 8 von 100.</p>
+<div class="zwei" style="margin-top:26px"><div><h3>Diese Hand schiebt sie</h3><div class="hand" data-k="SAss,S6,HAss,HKönig,H8,H6,KKönig,K7,E7"></div>
+<p>So viele eigene Punkte erwartet sie je Ansage:</p><div class="bal" data-max="157" data-w="Schieben=116;Obenabe=111;Undenufe=104;Herz=99;Schaufel=77;Kreuz=73;Ecken=58"></div></div>
+<div><h3>Hier macht sie Schaufel</h3><div class="hand" data-k="SAss,SBauer,S9,KBauer,K10,EAss,EDame,E10,E8"></div>
+<p>So viele eigene Punkte erwartet sie je Ansage:</p><div class="bal" data-max="157" data-w="Schaufel=123;Schieben=105;Ecken=99;Obenabe=97;Kreuz=94;Undenufe=53;Herz=50"></div></div></div>
+<p>Die erwarteten Punkte sind die eigene Schätzung eines der beiden stärksten Schüler. Drei Karten mit Bauer, Nell und Ass genügen ihr also.</p>
+<h3 style="margin-top:36px">Fremde Partner verstehen sich fast sofort</h3>
+<p>Die beiden stärksten Schüler sind sich nie begegnet. Als Partner spielen sie gleich gut wie ein eingespieltes Paar (Unterschied 0,0 ± 0,1 Punkte pro Spiel). Die KI hat also keine Geheimsprache gelernt. Das ist wichtig, damit ihre Erkenntnisse auch Dir etwas nützen.</p></section>
+<section><div class="zwei"><div><h2>Was nicht geklappt hat</h2><ul><li><b>Der neue Lernweg scheiterte zuerst.</b> In der ersten Fassung sollte der Schüler für jede Karte die Punkte schätzen, statt nur die beste zu wählen. Danach spielte er 3,3 Punkte pro Spiel schlechter (± 0,1). Die zweite, sanftere Fassung brachte im kurzen Test 0,1 Punkte (± 0,05), mit einem Zehntel der Rechenzeit der ersten Gruppe.</li>
+<li><b>Zu festes Vorausdenken schadet.</b> In der ersten Fassung nahm die KI an, dass alle so spielen wie sie selbst. Gegen die Messlatte fiel ihr Vorsprung damit von 8,7 auf 1,3 Punkte (± 1,2). Seit sie vorsichtiger annimmt, hilft das Vorausdenken.</li>
+<li><b>Gemeinsames Lernen mit grossen Schritten brachte nichts.</b> Erst mit viel kleineren Schritten hat es geholfen. Jetzt liegt der gemeinsame Schüler vor allen anderen.</li>
+<li>Die Messlatte sollte jede Verteilung exakt durchrechnen. Bei vollen Händen dauert das mehrere Sekunden pro Verteilung. In den ersten vier Stichen spielt sie die Karten darum sehr oft durch und rechnet erst danach exakt.</li>
+<li>Vier Lernvarianten sind angetreten. Die schwächste verlor gegen die beste mit 3,1 Punkten pro Spiel (± 0,2) und ist ausgeschieden.</li>
+<li>Grössere Netze bringen bisher nur wenig. Mit gleich vielen Spielen sind sie leicht besser, dafür brauchen sie mehr Zeit pro Spiel.</li>
+<li>Das zweite Lernverfahren (Deep Monte Carlo) ist ausgeschieden. Es verlor nach 18 Mio Spielen mit 1,6 Punkten pro Spiel (± 0,2) gegen Schüler 1, der nur 5 Mio gespielt hatte.</li></ul></div><div><h2>Was als Nächstes kommt</h2><ul><li><b>Neuer Lernweg für die erste Gruppe:</b> Bisher probierte die KI Karten, die sie für schlecht hält, fast nie aus. Neu spielt sie an vielen Stellen jede erlaubte Karte einmal zu Ende und vergleicht die Punkte. Auch hier zählen nur die Endpunkte.</li>
+<li>Die zweite Gruppe bleibt zum Vergleich beim bisherigen Weg. Die nächste Messung kommt gegen 9 Uhr.</li>
+<li>Die zehn einzelnen Schüler bleiben auf ihrem letzten Stand stehen. Am Schluss zeigen sie, welche Gewohnheiten unabhängig voneinander entstanden sind.</li>
+<li>Deine Jassregeln prüfe ich erst, wenn der beste Spieler feststeht.</li></ul></div></div></section>
+<section class="hell"><h2>Fragen an Dich</h2><p>Im Moment keine. Deine zwei Regelfragen sind beantwortet: Beide Male ist die Regel richtig, mit der die KI schon lernt. Sie muss also nicht neu anfangen.</p></section>
+<footer>Alle Stärken und Häufigkeiten sind gemessen. Nur die erwarteten Punkte je Ansage schätzt die KI selbst. Die KI kennt nur die Spielregeln, die Karten und die Punkte.</footer>
+<script>{
+const P=[[90112, -29.47, 1.36], [344064, -4.85, 1.21], [831488, 0.61, 1.24], [3802112, 1.69, 1.14], [9654272, 5.0, 1.11], [21553152, 8.88, 0.57], [32362480, 9.22, 0.56], [45510656, 9.8, 0.55], [48721920, 11.29, 0.56], [59470643, 11.13, 0.52]];
+const F={S:['♠','Schaufel',0],H:['♥','Herz',1],K:['♣','Kreuz',0],E:['♦','Ecken',1]};
+document.querySelectorAll('.hand').forEach(h=>h.innerHTML=h.dataset.k.split(',').map(c=>{const f=F[c[0]],r=c.slice(1);return `<div class="k ${f[2]?'r':''}"><b>${r}</b><i>${f[0]}</i><span>${f[1]}</span></div>`}).join(''));
+document.querySelectorAll('.bal').forEach(b=>{const mx=+b.dataset.max;b.innerHTML=b.dataset.w.split(';').map(x=>{const[n,v]=x.split('=');return `<div><span>${n}</span><s><u style="width:${100*v/mx}%"></u></s><b>${v.replace('.',',')}${b.dataset.e||''}</b></div>`}).join('')});
+const s=document.getElementById('kurve'),fm=g=>g>=1e6?(g/1e6).toFixed(1).replace('.',',')+' Mio':Math.round(g/1000)+"'000";
+const draw=()=>{const W=s.clientWidth,H=330,l=46,r=26,t=24,b=44,lx=P.map(p=>Math.log10(p[0])),x0=Math.min(...lx)-.12,x1=Math.max(...lx)+.12,lo=Math.min(-10,...P.map(p=>p[1]-2*p[2]))-3,hi=Math.max(6,...P.map(p=>p[1]+2*p[2]))+4;
+const X=v=>l+(Math.log10(v)-x0)/(x1-x0)*(W-l-r),Y=v=>t+(hi-v)/(hi-lo)*(H-t-b);let o='';
+for(let v=Math.ceil(lo/10)*10;v<=hi;v+=10)o+=`<line x1="${l}" x2="${W-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v?'#dfe7e2':'#16201b'}" stroke-width="${v?1:2}"/><text x="${l-8}" y="${Y(v)+5}" text-anchor="end">${v>0?'+'+v:v}</text>`;
+o+=`<text x="${l+6}" y="${Y(0)-8}" font-weight="700">starke Messlatte</text><polyline fill="none" stroke="#14613f" stroke-width="3" points="${P.map(p=>X(p[0])+','+Y(p[1])).join(' ')}"/>`;
+let last=-99;for(const p of P){const x=X(p[0]),y=Y(p[1]);o+=`<line x1="${x}" x2="${x}" y1="${Y(p[1]-2*p[2])}" y2="${Y(p[1]+2*p[2])}" stroke="#14613f" stroke-width="2"/><circle cx="${x}" cy="${y}" r="7" fill="#c8202f" stroke="#fff" stroke-width="2"><title>${fm(p[0])} Spiele: ${p[1]} Punkte pro Spiel (± ${p[2]})</title></circle>`;
+if(x-last>72){const e=x>W-60?'end':x<l+36?'start':'middle';o+=`<text x="${x}" y="${H-22}" text-anchor="${e}">${fm(p[0])}</text>`;last=x}}
+o+=`<text x="${(l+W-r)/2}" y="${H-3}" text-anchor="middle">Spiele gegen sich selbst</text>`;const q=P[P.length-1];o+=`<text x="${X(q[0])+16}" y="${Y(q[1]+2*q[2])-10}" text-anchor="end" font-weight="700">${(q[1]>0?'+':'')+String(q[1]).replace('.',',').replace('-','−')} Punkte</text>`;s.innerHTML=o};
+const ro=new ResizeObserver(draw);ro.observe(s);
+}</script></body></html>

@@ -1,0 +1,25 @@
+Anfang: 67.52 ± 0.06 eigene Punkte gegen die KI
+-- Runde 1
+Partner zieht weiter ab so vielen (6=nie): 6 -> 2  +0.023 ± 0.010
+Bock aus: 0 laengster 1 kuerzester 2 teuerster 3 billigster: 1 -> 3  +0.031 ± 0.009
+ohne Trumpf: Partner Bock ab Stich: 3 -> 1  +0.089 ± 0.014
+ohne Trumpf: Bock aus 0 laengster 1 kuerzester: 0 -> 1  +0.042 ± 0.010
+Partner anspielen, was er stechen kann (1 Partnerrolle 2 alle): 1 -> 0  +0.034 ± 0.007
+sonst 0 tief 1 hoch (ohne): 1 -> 0  +0.103 ± 0.038
+Partner unsicher, Dritter: Bock legen (0 nie 1 Trumpf 2 ohne 3 immer): 2 -> 3  +0.327 ± 0.024
+Partner unsicher, Dritter: stechen ab Punkten: 30 -> 6  +0.127 ± 0.009
+Letzter: Bock nehmen ab Punkten: 4 -> 2  +0.138 ± 0.013
+Letzter: stechen ab Punkten: 10 -> 8  +0.037 ± 0.006
+Dritter: Bock nehmen ab Punkten Trumpf: 5 -> 0  +0.071 ± 0.007
+Dritter: stechen ab Punkten: 8 -> 2  +0.220 ± 0.018
+Zweiter: mittlere Karte nehmen ab Punkten: 11 -> 0  +0.128 ± 0.032
+Zweiter: Bock nehmen ab Punkten Trumpf: 10 -> 0  +0.236 ± 0.026
+Zweiter: stechen ab Punkten: 10 -> 4  +0.048 ± 0.014
+wegwerfen: Farbe mit Bock schuetzen: 1 -> 0  +0.078 ± 0.023
+Trumpf verlangt: Bauer sparen unter Punkten: 0 -> 2  +0.010 ± 0.003
+-- Runde 2
+Partner zieht weiter ab so vielen (6=nie): 2 -> 3  +0.033 ± 0.009
+Ansager Bock ab Stich: 3 -> 2  +0.032 ± 0.013
+sonst 0 tief 1 hoch (Trumpf): 1 -> 0  +0.254 ± 0.041
+-- Runde 3
+Ende (neue Karten): 69.73 zu 87.27 ± 0.04 gegen die KI, 1818 s

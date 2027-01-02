@@ -1,0 +1,25 @@
+0.05 Mio Spiele | 685/s | Spielen 18% | Unordnung 1.052 | Bewerterfehler 18.3 | KL 0.0086 | lr 0.00050 | Pool 0
+0.09 Mio Spiele | 698/s | Spielen 18% | Unordnung 0.712 | Bewerterfehler 14.8 | KL 0.0072 | lr 0.00050 | Pool 0
+0.13 Mio Spiele | 685/s | Spielen 18% | Unordnung 0.604 | Bewerterfehler 14.3 | KL 0.0061 | lr 0.00050 | Pool 0
+0.18 Mio Spiele | 686/s | Spielen 18% | Unordnung 0.516 | Bewerterfehler 14.0 | KL 0.0058 | lr 0.00050 | Pool 0
+0.22 Mio Spiele | 686/s | Spielen 18% | Unordnung 0.455 | Bewerterfehler 13.5 | KL 0.0056 | lr 0.00050 | Pool 0
+0.27 Mio Spiele | 688/s | Spielen 18% | Unordnung 0.400 | Bewerterfehler 13.2 | KL 0.0045 | lr 0.00050 | Pool 0
+0.31 Mio Spiele | 688/s | Spielen 18% | Unordnung 0.372 | Bewerterfehler 13.7 | KL 0.0050 | lr 0.00049 | Pool 0
+0.35 Mio Spiele | 687/s | Spielen 18% | Unordnung 0.365 | Bewerterfehler 13.2 | KL 0.0058 | lr 0.00049 | Pool 0
+0.40 Mio Spiele | 687/s | Spielen 18% | Unordnung 0.344 | Bewerterfehler 13.2 | KL 0.0046 | lr 0.00049 | Pool 0
+0.44 Mio Spiele | 687/s | Spielen 18% | Unordnung 0.329 | Bewerterfehler 12.9 | KL 0.0044 | lr 0.00049 | Pool 0
+0.48 Mio Spiele | 688/s | Spielen 18% | Unordnung 0.322 | Bewerterfehler 13.4 | KL 0.0044 | lr 0.00049 | Pool 0
+0.52 Mio Spiele | 686/s | Spielen 18% | Unordnung 0.313 | Bewerterfehler 12.8 | KL 0.0055 | lr 0.00049 | Pool 0
+0.57 Mio Spiele | 684/s | Spielen 18% | Unordnung 0.313 | Bewerterfehler 13.0 | KL 0.0050 | lr 0.00049 | Pool 0
+0.61 Mio Spiele | 685/s | Spielen 18% | Unordnung 0.315 | Bewerterfehler 12.7 | KL 0.0053 | lr 0.00049 | Pool 0
+0.66 Mio Spiele | 688/s | Spielen 18% | Unordnung 0.309 | Bewerterfehler 12.6 | KL 0.0042 | lr 0.00049 | Pool 0
+0.70 Mio Spiele | 686/s | Spielen 18% | Unordnung 0.300 | Bewerterfehler 13.1 | KL 0.0040 | lr 0.00049 | Pool 0
+0.74 Mio Spiele | 685/s | Spielen 18% | Unordnung 0.293 | Bewerterfehler 12.8 | KL 0.0048 | lr 0.00049 | Pool 0
+0.78 Mio Spiele | 684/s | Spielen 18% | Unordnung 0.293 | Bewerterfehler 12.8 | KL 0.0044 | lr 0.00049 | Pool 0
+0.82 Mio Spiele | 684/s | Spielen 18% | Unordnung 0.290 | Bewerterfehler 12.3 | KL 0.0044 | lr 0.00049 | Pool 0
+0.86 Mio Spiele | 683/s | Spielen 18% | Unordnung 0.278 | Bewerterfehler 12.8 | KL 0.0045 | lr 0.00049 | Pool 0
+0.90 Mio Spiele | 683/s | Spielen 18% | Unordnung 0.287 | Bewerterfehler 12.4 | KL 0.0039 | lr 0.00048 | Pool 0
+0.94 Mio Spiele | 683/s | Spielen 18% | Unordnung 0.279 | Bewerterfehler 12.4 | KL 0.0043 | lr 0.00048 | Pool 0
+0.98 Mio Spiele | 682/s | Spielen 18% | Unordnung 0.274 | Bewerterfehler 12.7 | KL 0.0044 | lr 0.00048 | Pool 0
+1.02 Mio Spiele | 681/s | Spielen 18% | Unordnung 0.272 | Bewerterfehler 13.1 | KL 0.0040 | lr 0.00048 | Pool 0
+fertig: 1024000 Spiele, 1503 s gesamt

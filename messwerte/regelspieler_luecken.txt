@@ -1,60 +1,233 @@
 A Ansage Vorhand                                     anders   0.0% (      0 von    15000)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
-A Ansage nach dem Schieben                           anders   0.0% (      0 von     8558)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
-B alle Karten                                        anders  42.9% ( 174090 von   405426)  pro Fall +2.05 ± 0.03  pro Spiel +23.782
-C Obenabe, Abwerfen                                  anders  46.0% (   4233 von     9202)  pro Fall +1.30 ± 0.21  pro Spiel +0.367
-C Obenabe, Ausspielen                                anders  50.8% (   3685 von     7256)  pro Fall +3.11 ± 0.33  pro Spiel +0.763
-C Obenabe, Farbe bekennen                            anders  38.9% (   2651 von     6821)  pro Fall +1.28 ± 0.33  pro Spiel +0.226
-C Trumpf, Abwerfen                                   anders  50.9% (  34070 von    66902)  pro Fall +1.23 ± 0.05  pro Spiel +2.799
-C Trumpf, Ausspielen                                 anders  46.2% (  42984 von    92976)  pro Fall +2.13 ± 0.07  pro Spiel +6.107
-C Trumpf, Farbe bekennen                             anders  33.8% (  44123 von   130621)  pro Fall +2.57 ± 0.06  pro Spiel +7.546
-C Trumpf, Stechen oder abwerfen                      anders  46.0% (  12707 von    27610)  pro Fall +2.39 ± 0.10  pro Spiel +2.021
-C Undenufe, Abwerfen                                 anders  54.3% (  13804 von    25427)  pro Fall +1.04 ± 0.12  pro Spiel +0.956
-C Undenufe, Ausspielen                               anders  48.6% (   9607 von    19768)  pro Fall +3.29 ± 0.22  pro Spiel +2.110
-C Undenufe, Farbe bekennen                           anders  33.0% (   6226 von    18843)  pro Fall +2.14 ± 0.21  pro Spiel +0.887
-D Ansager, Abwerfen, Stich 1                         anders  71.7% (     66 von       92)  pro Fall +3.91 ± 2.31  pro Spiel +0.017
-D Ansager, Abwerfen, Stich 2-3                       anders  68.5% (    501 von      731)  pro Fall +3.43 ± 0.93  pro Spiel +0.115
-D Ansager, Abwerfen, Stich 4-6                       anders  47.3% (   1071 von     2266)  pro Fall +2.83 ± 0.47  pro Spiel +0.202
-D Ansager, Abwerfen, Stich 7-9                       anders  22.6% (    710 von     3144)  pro Fall +0.92 ± 0.27  pro Spiel +0.044
-D Ansager, Ausspielen, Stich 1                       anders  43.6% (   2807 von     6442)  pro Fall +3.33 ± 0.41  pro Spiel +0.624
-D Ansager, Ausspielen, Stich 2-3                     anders  59.5% (  10240 von    17211)  pro Fall +3.20 ± 0.18  pro Spiel +2.182
-D Ansager, Ausspielen, Stich 4-6                     anders  47.6% (   9366 von    19675)  pro Fall +2.49 ± 0.15  pro Spiel +1.557
-D Ansager, Ausspielen, Stich 7-9                     anders  25.5% (   3169 von    12406)  pro Fall +2.12 ± 0.20  pro Spiel +0.447
-D Ansager, Farbe bekennen, Stich 1                   anders  48.1% (   3745 von     7782)  pro Fall +3.00 ± 0.29  pro Spiel +0.750
-D Ansager, Farbe bekennen, Stich 2-3                 anders  39.0% (   3820 von     9793)  pro Fall +2.96 ± 0.26  pro Spiel +0.754
-D Ansager, Farbe bekennen, Stich 4-6                 anders  34.5% (   4739 von    13752)  pro Fall +3.02 ± 0.18  pro Spiel +0.955
-D Ansager, Farbe bekennen, Stich 7-9                 anders  27.6% (   1276 von     4616)  pro Fall +3.91 ± 0.28  pro Spiel +0.332
-D Ansager, Stechen oder abwerfen, Stich 1            anders  82.6% (    114 von      138)  pro Fall +1.33 ± 1.49  pro Spiel +0.010
-D Ansager, Stechen oder abwerfen, Stich 2-3          anders  63.5% (    893 von     1407)  pro Fall +1.90 ± 0.47  pro Spiel +0.113
-D Ansager, Stechen oder abwerfen, Stich 4-6          anders  47.3% (   3411 von     7217)  pro Fall +1.95 ± 0.18  pro Spiel +0.444
-D Ansager, Stechen oder abwerfen, Stich 7-9          anders  35.6% (   2642 von     7414)  pro Fall +2.50 ± 0.14  pro Spiel +0.440
-D Gegner, Abwerfen, Stich 1                          anders  77.6% (   2120 von     2731)  pro Fall +0.22 ± 0.30  pro Spiel +0.031
-D Gegner, Abwerfen, Stich 2-3                        anders  74.7% (  10250 von    13719)  pro Fall +0.73 ± 0.13  pro Spiel +0.496
-D Gegner, Abwerfen, Stich 4-6                        anders  56.4% (  15270 von    27057)  pro Fall +0.82 ± 0.08  pro Spiel +0.838
-D Gegner, Abwerfen, Stich 7-9                        anders  33.8% (   8565 von    25314)  pro Fall +0.87 ± 0.05  pro Spiel +0.496
-D Gegner, Ausspielen, Stich 2-3                      anders  69.1% (   5446 von     7887)  pro Fall +1.73 ± 0.23  pro Spiel +0.630
-D Gegner, Ausspielen, Stich 4-6                      anders  63.2% (   8441 von    13357)  pro Fall +2.21 ± 0.15  pro Spiel +1.242
-D Gegner, Ausspielen, Stich 7-9                      anders  29.8% (   2653 von     8909)  pro Fall +1.41 ± 0.18  pro Spiel +0.250
-D Gegner, Farbe bekennen, Stich 1                    anders  31.9% (   5900 von    18519)  pro Fall +1.87 ± 0.21  pro Spiel +0.734
-D Gegner, Farbe bekennen, Stich 2-3                  anders  34.8% (   8404 von    24166)  pro Fall +2.31 ± 0.16  pro Spiel +1.297
-D Gegner, Farbe bekennen, Stich 4-6                  anders  31.0% (   8986 von    29031)  pro Fall +2.07 ± 0.12  pro Spiel +1.241
-D Gegner, Farbe bekennen, Stich 7-9                  anders  27.1% (   3142 von    11587)  pro Fall +2.44 ± 0.16  pro Spiel +0.510
-D Gegner, Stechen oder abwerfen, Stich 1             anders  73.4% (    113 von      154)  pro Fall +1.81 ± 1.60  pro Spiel +0.014
-D Gegner, Stechen oder abwerfen, Stich 2-3           anders  69.6% (    904 von     1299)  pro Fall +2.65 ± 0.48  pro Spiel +0.160
-D Gegner, Stechen oder abwerfen, Stich 4-6           anders  52.9% (   1976 von     3733)  pro Fall +2.77 ± 0.27  pro Spiel +0.364
-D Gegner, Stechen oder abwerfen, Stich 7-9           anders  37.7% (    738 von     1956)  pro Fall +4.23 ± 0.32  pro Spiel +0.208
-D Partner, Abwerfen, Stich 1                         anders  52.0% (    345 von      664)  pro Fall +2.73 ± 0.87  pro Spiel +0.063
-D Partner, Abwerfen, Stich 2-3                       anders  74.9% (   4454 von     5947)  pro Fall +3.43 ± 0.23  pro Spiel +1.018
-D Partner, Abwerfen, Stich 4-6                       anders  56.8% (   5672 von     9978)  pro Fall +1.77 ± 0.16  pro Spiel +0.670
-D Partner, Abwerfen, Stich 7-9                       anders  31.2% (   3083 von     9888)  pro Fall +0.65 ± 0.10  pro Spiel +0.133
-D Partner, Ausspielen, Stich 1                       anders  49.7% (   4252 von     8558)  pro Fall +2.80 ± 0.31  pro Spiel +0.793
-D Partner, Ausspielen, Stich 2-3                     anders  64.1% (   3142 von     4902)  pro Fall +2.79 ± 0.30  pro Spiel +0.585
-D Partner, Ausspielen, Stich 4-6                     anders  40.0% (   4784 von    11968)  pro Fall +1.76 ± 0.20  pro Spiel +0.560
-D Partner, Ausspielen, Stich 7-9                     anders  22.8% (   1976 von     8685)  pro Fall +0.83 ± 0.20  pro Spiel +0.110
-D Partner, Farbe bekennen, Stich 1                   anders  27.9% (   1013 von     3634)  pro Fall +2.62 ± 0.46  pro Spiel +0.177
-D Partner, Farbe bekennen, Stich 2-3                 anders  41.9% (   5877 von    14020)  pro Fall +2.47 ± 0.19  pro Spiel +0.969
-D Partner, Farbe bekennen, Stich 4-6                 anders  32.5% (   4689 von    14428)  pro Fall +2.16 ± 0.17  pro Spiel +0.674
-D Partner, Farbe bekennen, Stich 7-9                 anders  28.4% (   1409 von     4957)  pro Fall +2.85 ± 0.26  pro Spiel +0.267
-D Partner, Stechen oder abwerfen, Stich 1            anders  58.3% (      7 von       12)  pro Fall +3.71 ± 6.18  pro Spiel +0.002
-D Partner, Stechen oder abwerfen, Stich 2-3          anders  67.6% (    377 von      558)  pro Fall +2.70 ± 0.66  pro Spiel +0.068
-D Partner, Stechen oder abwerfen, Stich 4-6          anders  50.3% (   1131 von     2250)  pro Fall +1.59 ± 0.30  pro Spiel +0.120
-D Partner, Stechen oder abwerfen, Stich 7-9          anders  27.2% (    401 von     1472)  pro Fall +2.92 ± 0.39  pro Spiel +0.078
+A Ansage nach dem Schieben                           anders   0.0% (      0 von     8553)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+B alle Karten                                        anders  42.1% ( 170897 von   406116)  pro Fall +1.97 ± 0.03  pro Spiel +22.412
+C Obenabe, Abwerfen                                  anders  46.5% (   4267 von     9167)  pro Fall +1.23 ± 0.22  pro Spiel +0.351
+C Obenabe, Ausspielen                                anders  50.7% (   3596 von     7096)  pro Fall +2.87 ± 0.35  pro Spiel +0.688
+C Obenabe, Farbe bekennen                            anders  35.4% (   2308 von     6517)  pro Fall +1.52 ± 0.34  pro Spiel +0.233
+C Trumpf, Abwerfen                                   anders  50.6% (  33892 von    67030)  pro Fall +1.10 ± 0.05  pro Spiel +2.477
+C Trumpf, Ausspielen                                 anders  46.4% (  43446 von    93608)  pro Fall +2.02 ± 0.07  pro Spiel +5.845
+C Trumpf, Farbe bekennen                             anders  32.0% (  42305 von   132365)  pro Fall +2.48 ± 0.06  pro Spiel +6.983
+C Trumpf, Stechen oder abwerfen                      anders  47.0% (  13137 von    27925)  pro Fall +2.50 ± 0.10  pro Spiel +2.188
+C Undenufe, Abwerfen                                 anders  53.7% (  13330 von    24806)  pro Fall +1.18 ± 0.12  pro Spiel +1.050
+C Undenufe, Ausspielen                               anders  49.0% (   9461 von    19296)  pro Fall +3.02 ± 0.21  pro Spiel +1.905
+C Undenufe, Farbe bekennen                           anders  28.2% (   5155 von    18306)  pro Fall +2.01 ± 0.23  pro Spiel +0.692
+D Ansager, Abwerfen, Stich 1                         anders  84.3% (     75 von       89)  pro Fall +0.72 ± 2.28  pro Spiel +0.004
+D Ansager, Abwerfen, Stich 2-3                       anders  67.2% (    527 von      784)  pro Fall +2.47 ± 0.72  pro Spiel +0.087
+D Ansager, Abwerfen, Stich 4-6                       anders  46.7% (   1061 von     2273)  pro Fall +2.49 ± 0.47  pro Spiel +0.176
+D Ansager, Abwerfen, Stich 7-9                       anders  24.1% (    772 von     3197)  pro Fall +0.93 ± 0.26  pro Spiel +0.048
+D Ansager, Ausspielen, Stich 1                       anders  43.8% (   2821 von     6447)  pro Fall +3.30 ± 0.41  pro Spiel +0.621
+D Ansager, Ausspielen, Stich 2-3                     anders  59.8% (  10176 von    17014)  pro Fall +2.87 ± 0.18  pro Spiel +1.945
+D Ansager, Ausspielen, Stich 4-6                     anders  47.1% (   9219 von    19567)  pro Fall +2.39 ± 0.15  pro Spiel +1.470
+D Ansager, Ausspielen, Stich 7-9                     anders  25.2% (   3105 von    12302)  pro Fall +1.89 ± 0.20  pro Spiel +0.391
+D Ansager, Farbe bekennen, Stich 1                   anders  47.8% (   3699 von     7734)  pro Fall +2.92 ± 0.30  pro Spiel +0.720
+D Ansager, Farbe bekennen, Stich 2-3                 anders  38.1% (   3764 von     9892)  pro Fall +3.49 ± 0.26  pro Spiel +0.877
+D Ansager, Farbe bekennen, Stich 4-6                 anders  33.7% (   4709 von    13960)  pro Fall +2.85 ± 0.19  pro Spiel +0.895
+D Ansager, Farbe bekennen, Stich 7-9                 anders  27.8% (   1314 von     4725)  pro Fall +3.77 ± 0.29  pro Spiel +0.331
+D Ansager, Stechen oder abwerfen, Stich 1            anders  79.0% (    109 von      138)  pro Fall +3.34 ± 1.57  pro Spiel +0.024
+D Ansager, Stechen oder abwerfen, Stich 2-3          anders  64.0% (    883 von     1380)  pro Fall +1.53 ± 0.48  pro Spiel +0.090
+D Ansager, Stechen oder abwerfen, Stich 4-6          anders  48.8% (   3485 von     7139)  pro Fall +2.00 ± 0.18  pro Spiel +0.464
+D Ansager, Stechen oder abwerfen, Stich 7-9          anders  36.4% (   2677 von     7363)  pro Fall +2.44 ± 0.13  pro Spiel +0.435
+D Gegner, Abwerfen, Stich 1                          anders  77.3% (   2196 von     2840)  pro Fall -0.07 ± 0.30  pro Spiel -0.010
+D Gegner, Abwerfen, Stich 2-3                        anders  74.0% (   9932 von    13429)  pro Fall +1.03 ± 0.14  pro Spiel +0.679
+D Gegner, Abwerfen, Stich 4-6                        anders  56.5% (  15130 von    26783)  pro Fall +0.63 ± 0.08  pro Spiel +0.634
+D Gegner, Abwerfen, Stich 7-9                        anders  33.2% (   8364 von    25183)  pro Fall +0.76 ± 0.05  pro Spiel +0.425
+D Gegner, Ausspielen, Stich 2-3                      anders  69.4% (   5595 von     8058)  pro Fall +1.28 ± 0.23  pro Spiel +0.477
+D Gegner, Ausspielen, Stich 4-6                      anders  63.9% (   8668 von    13560)  pro Fall +2.27 ± 0.15  pro Spiel +1.314
+D Gegner, Ausspielen, Stich 7-9                      anders  29.3% (   2633 von     8995)  pro Fall +1.30 ± 0.19  pro Spiel +0.229
+D Gegner, Farbe bekennen, Stich 1                    anders  28.2% (   5239 von    18553)  pro Fall +1.42 ± 0.22  pro Spiel +0.496
+D Gegner, Farbe bekennen, Stich 2-3                  anders  29.8% (   7259 von    24371)  pro Fall +2.28 ± 0.17  pro Spiel +1.103
+D Gegner, Farbe bekennen, Stich 4-6                  anders  27.4% (   8003 von    29220)  pro Fall +2.07 ± 0.13  pro Spiel +1.103
+D Gegner, Farbe bekennen, Stich 7-9                  anders  25.9% (   2983 von    11532)  pro Fall +2.13 ± 0.15  pro Spiel +0.424
+D Gegner, Stechen oder abwerfen, Stich 1             anders  78.4% (    127 von      162)  pro Fall +3.13 ± 1.47  pro Spiel +0.026
+D Gegner, Stechen oder abwerfen, Stich 2-3           anders  71.7% (   1042 von     1454)  pro Fall +3.55 ± 0.47  pro Spiel +0.246
+D Gegner, Stechen oder abwerfen, Stich 4-6           anders  53.8% (   2050 von     3810)  pro Fall +3.02 ± 0.27  pro Spiel +0.412
+D Gegner, Stechen oder abwerfen, Stich 7-9           anders  38.5% (    788 von     2048)  pro Fall +4.63 ± 0.31  pro Spiel +0.243
+D Partner, Abwerfen, Stich 1                         anders  51.9% (    378 von      729)  pro Fall +2.35 ± 0.78  pro Spiel +0.059
+D Partner, Abwerfen, Stich 2-3                       anders  74.9% (   4438 von     5927)  pro Fall +2.93 ± 0.22  pro Spiel +0.868
+D Partner, Abwerfen, Stich 4-6                       anders  56.1% (   5567 von     9919)  pro Fall +2.02 ± 0.17  pro Spiel +0.748
+D Partner, Abwerfen, Stich 7-9                       anders  31.0% (   3049 von     9850)  pro Fall +0.79 ± 0.09  pro Spiel +0.160
+D Partner, Ausspielen, Stich 1                       anders  49.4% (   4226 von     8553)  pro Fall +3.36 ± 0.30  pro Spiel +0.947
+D Partner, Ausspielen, Stich 2-3                     anders  63.3% (   3119 von     4928)  pro Fall +2.32 ± 0.29  pro Spiel +0.482
+D Partner, Ausspielen, Stich 4-6                     anders  40.7% (   4835 von    11873)  pro Fall +1.35 ± 0.20  pro Spiel +0.435
+D Partner, Ausspielen, Stich 7-9                     anders  24.2% (   2106 von     8703)  pro Fall +0.91 ± 0.17  pro Spiel +0.128
+D Partner, Farbe bekennen, Stich 1                   anders  26.0% (    963 von     3709)  pro Fall +1.66 ± 0.46  pro Spiel +0.107
+D Partner, Farbe bekennen, Stich 2-3                 anders  38.3% (   5355 von    13971)  pro Fall +2.46 ± 0.20  pro Spiel +0.879
+D Partner, Farbe bekennen, Stich 4-6                 anders  34.0% (   4940 von    14538)  pro Fall +1.99 ± 0.16  pro Spiel +0.656
+D Partner, Farbe bekennen, Stich 7-9                 anders  30.9% (   1540 von     4983)  pro Fall +3.11 ± 0.25  pro Spiel +0.319
+D Partner, Stechen oder abwerfen, Stich 1            anders  90.0% (      9 von       10)  pro Fall +2.56 ± 8.97  pro Spiel +0.002
+D Partner, Stechen oder abwerfen, Stich 2-3          anders  64.0% (    383 von      598)  pro Fall +1.57 ± 0.71  pro Spiel +0.040
+D Partner, Stechen oder abwerfen, Stich 4-6          anders  51.4% (   1196 von     2328)  pro Fall +1.52 ± 0.29  pro Spiel +0.121
+D Partner, Stechen oder abwerfen, Stich 7-9          anders  26.0% (    388 von     1495)  pro Fall +3.29 ± 0.42  pro Spiel +0.085
+E Neben, Gegner hat, 2.: Heft Bock unter / KI Bock unter anders   0.0% (      0 von      172)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Neben, Gegner hat, 2.: Heft Bock unter / KI Zehner+ unter anders 100.0% (    177 von      177)  pro Fall +2.27 ± 0.68  pro Spiel +0.027
+E Neben, Gegner hat, 2.: Heft Bock unter / KI nimmt mit Bock anders 100.0% (     31 von       31)  pro Fall +7.58 ± 1.79  pro Spiel +0.016
+E Neben, Gegner hat, 2.: Heft Bock unter / KI nimmt mittel anders 100.0% (     42 von       42)  pro Fall +5.31 ± 1.24  pro Spiel +0.015
+E Neben, Gegner hat, 2.: Heft Zehner+ unter / KI Zehner+ unter anders   0.0% (      0 von      177)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Neben, Gegner hat, 2.: Heft Zehner+ unter / KI nimmt mit Bock anders 100.0% (     15 von       15)  pro Fall +9.47 ± 4.04  pro Spiel +0.009
+E Neben, Gegner hat, 2.: Heft Zehner+ unter / KI nimmt mittel anders 100.0% (     34 von       34)  pro Fall +2.65 ± 2.38  pro Spiel +0.006
+E Neben, Gegner hat, 2.: Heft klein unter / KI Bock unter anders 100.0% (    139 von      139)  pro Fall +0.27 ± 0.40  pro Spiel +0.003
+E Neben, Gegner hat, 2.: Heft klein unter / KI Zehner+ unter anders 100.0% (    646 von      646)  pro Fall +1.24 ± 0.36  pro Spiel +0.053
+E Neben, Gegner hat, 2.: Heft klein unter / KI klein unter anders  12.0% (    883 von     7356)  pro Fall +0.00 ± 0.18  pro Spiel +0.000
+E Neben, Gegner hat, 2.: Heft klein unter / KI nimmt mit Bock anders 100.0% (     71 von       71)  pro Fall +3.80 ± 1.70  pro Spiel +0.018
+E Neben, Gegner hat, 2.: Heft klein unter / KI nimmt mittel anders 100.0% (    168 von      168)  pro Fall +0.07 ± 1.00  pro Spiel +0.001
+E Neben, Gegner hat, 2.: Heft nimmt mit Bock / KI Bock unter anders 100.0% (     39 von       39)  pro Fall +2.77 ± 2.02  pro Spiel +0.007
+E Neben, Gegner hat, 2.: Heft nimmt mit Bock / KI Zehner+ unter anders 100.0% (    221 von      221)  pro Fall +2.80 ± 0.91  pro Spiel +0.041
+E Neben, Gegner hat, 2.: Heft nimmt mit Bock / KI klein unter anders 100.0% (   1660 von     1660)  pro Fall +2.46 ± 0.35  pro Spiel +0.272
+E Neben, Gegner hat, 2.: Heft nimmt mit Bock / KI nimmt mit Bock anders   1.6% (     51 von     3172)  pro Fall -0.90 ± 0.73  pro Spiel -0.003
+E Neben, Gegner hat, 2.: Heft nimmt mit Bock / KI nimmt mittel anders 100.0% (     67 von       67)  pro Fall +5.64 ± 2.01  pro Spiel +0.025
+E Neben, Gegner hat, 2.: Heft nimmt mittel / KI Bock unter anders 100.0% (     24 von       24)  pro Fall -0.79 ± 2.28  pro Spiel -0.001
+E Neben, Gegner hat, 2.: Heft nimmt mittel / KI Zehner+ unter anders 100.0% (    196 von      196)  pro Fall +2.61 ± 1.07  pro Spiel +0.034
+E Neben, Gegner hat, 2.: Heft nimmt mittel / KI klein unter anders 100.0% (   2754 von     2754)  pro Fall +1.89 ± 0.24  pro Spiel +0.347
+E Neben, Gegner hat, 2.: Heft nimmt mittel / KI nimmt mit Bock anders 100.0% (   2448 von     2448)  pro Fall +1.66 ± 0.23  pro Spiel +0.270
+E Neben, Gegner hat, 2.: Heft nimmt mittel / KI nimmt mittel anders  24.4% (   3327 von    13655)  pro Fall +1.02 ± 0.20  pro Spiel +0.227
+E Neben, Gegner hat, 3.: Heft Bock unter / KI Bock unter anders   0.0% (      0 von       72)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Neben, Gegner hat, 3.: Heft Bock unter / KI Zehner+ unter anders 100.0% (      7 von        7)  pro Fall -5.57 ± 1.65  pro Spiel -0.003
+E Neben, Gegner hat, 3.: Heft Bock unter / KI nimmt mit Bock anders 100.0% (      1 von        1)  pro Fall -3.00 ± 0.00  pro Spiel -0.000
+E Neben, Gegner hat, 3.: Heft Bock unter / KI nimmt mittel anders 100.0% (      1 von        1)  pro Fall +13.00 ± 0.00  pro Spiel +0.001
+E Neben, Gegner hat, 3.: Heft Zehner+ unter / KI Zehner+ unter anders   0.0% (      0 von       20)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Neben, Gegner hat, 3.: Heft klein unter / KI Bock unter anders 100.0% (     19 von       19)  pro Fall -0.26 ± 0.18  pro Spiel -0.000
+E Neben, Gegner hat, 3.: Heft klein unter / KI klein unter anders  11.0% (    402 von     3652)  pro Fall +0.38 ± 0.24  pro Spiel +0.010
+E Neben, Gegner hat, 3.: Heft klein unter / KI nimmt mit Bock anders 100.0% (      1 von        1)  pro Fall +10.00 ± 0.00  pro Spiel +0.001
+E Neben, Gegner hat, 3.: Heft klein unter / KI nimmt mittel anders 100.0% (     26 von       26)  pro Fall +1.31 ± 3.22  pro Spiel +0.002
+E Neben, Gegner hat, 3.: Heft nimmt mit Bock / KI Bock unter anders 100.0% (     28 von       28)  pro Fall +8.36 ± 3.12  pro Spiel +0.016
+E Neben, Gegner hat, 3.: Heft nimmt mit Bock / KI Zehner+ unter anders 100.0% (     26 von       26)  pro Fall +9.73 ± 1.59  pro Spiel +0.017
+E Neben, Gegner hat, 3.: Heft nimmt mit Bock / KI klein unter anders 100.0% (    632 von      632)  pro Fall +3.32 ± 0.68  pro Spiel +0.140
+E Neben, Gegner hat, 3.: Heft nimmt mit Bock / KI nimmt mit Bock anders   1.4% (     59 von     4230)  pro Fall +1.36 ± 0.64  pro Spiel +0.005
+E Neben, Gegner hat, 3.: Heft nimmt mit Bock / KI nimmt mittel anders 100.0% (   1340 von     1340)  pro Fall +3.02 ± 0.37  pro Spiel +0.270
+E Neben, Gegner hat, 3.: Heft nimmt mittel / KI Bock unter anders 100.0% (     17 von       17)  pro Fall -0.35 ± 2.95  pro Spiel -0.000
+E Neben, Gegner hat, 3.: Heft nimmt mittel / KI Zehner+ unter anders 100.0% (     40 von       40)  pro Fall +4.17 ± 2.34  pro Spiel +0.011
+E Neben, Gegner hat, 3.: Heft nimmt mittel / KI klein unter anders 100.0% (   1358 von     1358)  pro Fall +3.47 ± 0.48  pro Spiel +0.315
+E Neben, Gegner hat, 3.: Heft nimmt mittel / KI nimmt mit Bock anders 100.0% (    363 von      363)  pro Fall +1.42 ± 0.54  pro Spiel +0.034
+E Neben, Gegner hat, 3.: Heft nimmt mittel / KI nimmt mittel anders  27.6% (   1678 von     6069)  pro Fall +1.70 ± 0.31  pro Spiel +0.190
+E Neben, Gegner hat, 4.: Heft Bock unter / KI Bock unter anders   0.0% (      0 von      469)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Neben, Gegner hat, 4.: Heft Bock unter / KI Zehner+ unter anders 100.0% (    145 von      145)  pro Fall +3.41 ± 0.92  pro Spiel +0.033
+E Neben, Gegner hat, 4.: Heft Bock unter / KI nimmt mit Bock anders 100.0% (    106 von      106)  pro Fall +7.27 ± 0.86  pro Spiel +0.051
+E Neben, Gegner hat, 4.: Heft Bock unter / KI nimmt mittel anders 100.0% (    132 von      132)  pro Fall +7.00 ± 1.02  pro Spiel +0.062
+E Neben, Gegner hat, 4.: Heft Zehner+ unter / KI Bock unter anders 100.0% (      3 von        3)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Neben, Gegner hat, 4.: Heft Zehner+ unter / KI Zehner+ unter anders   0.0% (      0 von      222)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Neben, Gegner hat, 4.: Heft Zehner+ unter / KI nimmt mit Bock anders 100.0% (     27 von       27)  pro Fall +2.48 ± 2.59  pro Spiel +0.004
+E Neben, Gegner hat, 4.: Heft Zehner+ unter / KI nimmt mittel anders 100.0% (    117 von      117)  pro Fall +4.06 ± 1.44  pro Spiel +0.032
+E Neben, Gegner hat, 4.: Heft klein unter / KI Bock unter anders 100.0% (     97 von       97)  pro Fall -0.13 ± 0.44  pro Spiel -0.001
+E Neben, Gegner hat, 4.: Heft klein unter / KI Zehner+ unter anders 100.0% (     23 von       23)  pro Fall +2.74 ± 1.95  pro Spiel +0.004
+E Neben, Gegner hat, 4.: Heft klein unter / KI klein unter anders   7.4% (    908 von    12262)  pro Fall +0.07 ± 0.16  pro Spiel +0.004
+E Neben, Gegner hat, 4.: Heft klein unter / KI nimmt mit Bock anders 100.0% (     63 von       63)  pro Fall +1.16 ± 1.39  pro Spiel +0.005
+E Neben, Gegner hat, 4.: Heft klein unter / KI nimmt mittel anders 100.0% (    415 von      415)  pro Fall +2.79 ± 0.73  pro Spiel +0.077
+E Neben, Gegner hat, 4.: Heft nimmt mit Bock / KI Bock unter anders 100.0% (     91 von       91)  pro Fall +3.57 ± 1.13  pro Spiel +0.022
+E Neben, Gegner hat, 4.: Heft nimmt mit Bock / KI Zehner+ unter anders 100.0% (     60 von       60)  pro Fall -0.47 ± 1.76  pro Spiel -0.002
+E Neben, Gegner hat, 4.: Heft nimmt mit Bock / KI klein unter anders 100.0% (    939 von      939)  pro Fall +4.00 ± 0.45  pro Spiel +0.250
+E Neben, Gegner hat, 4.: Heft nimmt mit Bock / KI nimmt mit Bock anders   0.7% (     31 von     4589)  pro Fall +0.84 ± 1.26  pro Spiel +0.002
+E Neben, Gegner hat, 4.: Heft nimmt mit Bock / KI nimmt mittel anders 100.0% (     41 von       41)  pro Fall +1.37 ± 1.33  pro Spiel +0.004
+E Neben, Gegner hat, 4.: Heft nimmt mittel / KI Bock unter anders 100.0% (      6 von        6)  pro Fall +0.50 ± 4.71  pro Spiel +0.000
+E Neben, Gegner hat, 4.: Heft nimmt mittel / KI Zehner+ unter anders 100.0% (      3 von        3)  pro Fall -5.67 ± 1.44  pro Spiel -0.001
+E Neben, Gegner hat, 4.: Heft nimmt mittel / KI klein unter anders 100.0% (    260 von      260)  pro Fall +1.17 ± 0.94  pro Spiel +0.020
+E Neben, Gegner hat, 4.: Heft nimmt mittel / KI nimmt mit Bock anders 100.0% (   1019 von     1019)  pro Fall +2.48 ± 0.29  pro Spiel +0.168
+E Neben, Gegner hat, 4.: Heft nimmt mittel / KI nimmt mittel anders  17.5% (    800 von     4584)  pro Fall +1.58 ± 0.41  pro Spiel +0.084
+E Neben, Partner hat, 3.: Heft Bock unter / KI Bock unter anders   0.0% (      0 von      971)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Neben, Partner hat, 3.: Heft Bock unter / KI nimmt mit Bock anders 100.0% (     22 von       22)  pro Fall +5.55 ± 1.57  pro Spiel +0.008
+E Neben, Partner hat, 3.: Heft Bock unter / KI nimmt mittel anders 100.0% (     32 von       32)  pro Fall -0.19 ± 1.62  pro Spiel -0.000
+E Neben, Partner hat, 3.: Heft Zehner+ unter / KI Bock unter anders 100.0% (     34 von       34)  pro Fall +2.71 ± 0.90  pro Spiel +0.006
+E Neben, Partner hat, 3.: Heft Zehner+ unter / KI Zehner+ unter anders   0.0% (      0 von     1217)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Neben, Partner hat, 3.: Heft Zehner+ unter / KI klein unter anders 100.0% (    175 von      175)  pro Fall +1.62 ± 0.62  pro Spiel +0.019
+E Neben, Partner hat, 3.: Heft Zehner+ unter / KI nimmt mit Bock anders 100.0% (      7 von        7)  pro Fall +10.00 ± 3.34  pro Spiel +0.005
+E Neben, Partner hat, 3.: Heft Zehner+ unter / KI nimmt mittel anders 100.0% (     35 von       35)  pro Fall +8.37 ± 2.51  pro Spiel +0.020
+E Neben, Partner hat, 3.: Heft klein unter / KI Bock unter anders 100.0% (    310 von      310)  pro Fall -0.08 ± 0.50  pro Spiel -0.002
+E Neben, Partner hat, 3.: Heft klein unter / KI Zehner+ unter anders 100.0% (    139 von      139)  pro Fall +0.77 ± 1.02  pro Spiel +0.007
+E Neben, Partner hat, 3.: Heft klein unter / KI klein unter anders  25.1% (   1598 von     6355)  pro Fall +0.89 ± 0.17  pro Spiel +0.095
+E Neben, Partner hat, 3.: Heft klein unter / KI nimmt mit Bock anders 100.0% (    157 von      157)  pro Fall +7.76 ± 1.02  pro Spiel +0.081
+E Neben, Partner hat, 3.: Heft klein unter / KI nimmt mittel anders 100.0% (    366 von      366)  pro Fall +6.01 ± 0.74  pro Spiel +0.147
+E Neben, Partner hat, 3.: Heft nimmt mit Bock / KI Zehner+ unter anders 100.0% (    172 von      172)  pro Fall +2.47 ± 0.95  pro Spiel +0.028
+E Neben, Partner hat, 3.: Heft nimmt mit Bock / KI klein unter anders 100.0% (    744 von      744)  pro Fall +3.15 ± 0.49  pro Spiel +0.156
+E Neben, Partner hat, 3.: Heft nimmt mit Bock / KI nimmt mit Bock anders   1.3% (     58 von     4387)  pro Fall +0.67 ± 0.58  pro Spiel +0.003
+E Neben, Partner hat, 3.: Heft nimmt mit Bock / KI nimmt mittel anders 100.0% (   1059 von     1059)  pro Fall +1.76 ± 0.35  pro Spiel +0.124
+E Neben, Partner hat, 3.: Heft nimmt mittel / KI Zehner+ unter anders 100.0% (     33 von       33)  pro Fall +3.52 ± 1.83  pro Spiel +0.008
+E Neben, Partner hat, 3.: Heft nimmt mittel / KI klein unter anders 100.0% (    601 von      601)  pro Fall +1.73 ± 0.45  pro Spiel +0.069
+E Neben, Partner hat, 3.: Heft nimmt mittel / KI nimmt mit Bock anders 100.0% (    275 von      275)  pro Fall +8.51 ± 0.81  pro Spiel +0.156
+E Neben, Partner hat, 3.: Heft nimmt mittel / KI nimmt mittel anders  42.7% (   1267 von     2970)  pro Fall +4.01 ± 0.35  pro Spiel +0.338
+E Neben, Partner hat, 4.: Heft Bock unter / KI Bock unter anders   0.0% (      0 von      180)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Neben, Partner hat, 4.: Heft Bock unter / KI nimmt mit Bock anders 100.0% (      1 von        1)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Neben, Partner hat, 4.: Heft Bock unter / KI nimmt mittel anders 100.0% (      2 von        2)  pro Fall +6.50 ± 6.01  pro Spiel +0.001
+E Neben, Partner hat, 4.: Heft Zehner+ unter / KI Zehner+ unter anders   0.0% (      0 von     1074)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Neben, Partner hat, 4.: Heft Zehner+ unter / KI nimmt mit Bock anders 100.0% (     35 von       35)  pro Fall -0.51 ± 1.51  pro Spiel -0.001
+E Neben, Partner hat, 4.: Heft klein unter / KI Bock unter anders 100.0% (    304 von      304)  pro Fall +0.80 ± 0.40  pro Spiel +0.016
+E Neben, Partner hat, 4.: Heft klein unter / KI klein unter anders  13.8% (    344 von     2488)  pro Fall +0.01 ± 0.31  pro Spiel +0.000
+E Neben, Partner hat, 4.: Heft klein unter / KI nimmt mit Bock anders 100.0% (    383 von      383)  pro Fall +4.03 ± 0.79  pro Spiel +0.103
+E Neben, Partner hat, 4.: Heft klein unter / KI nimmt mittel anders 100.0% (     20 von       20)  pro Fall +6.90 ± 3.78  pro Spiel +0.009
+E Neben, Partner hat, 4.: Heft nimmt mit Bock / KI nimmt mit Bock anders   1.0% (      2 von      197)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Neben, Partner hat, 4.: Heft nimmt mit Bock / KI nimmt mittel anders 100.0% (      2 von        2)  pro Fall +8.50 ± 6.01  pro Spiel +0.001
+E Neben, Partner hat, 4.: Heft nimmt mittel / KI klein unter anders 100.0% (     33 von       33)  pro Fall +1.18 ± 2.83  pro Spiel +0.003
+E Neben, Partner hat, 4.: Heft nimmt mittel / KI nimmt mit Bock anders 100.0% (    379 von      379)  pro Fall +3.30 ± 0.55  pro Spiel +0.083
+E Neben, Partner hat, 4.: Heft nimmt mittel / KI nimmt mittel anders   7.3% (     56 von      763)  pro Fall -1.50 ± 1.21  pro Spiel -0.006
+E Trumpf, Gegner hat, 2.: Heft Bock unter / KI Bock unter anders   0.0% (      0 von       37)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Gegner hat, 2.: Heft Bock unter / KI Zehner+ unter anders 100.0% (     22 von       22)  pro Fall +12.45 ± 4.37  pro Spiel +0.018
+E Trumpf, Gegner hat, 2.: Heft Zehner+ unter / KI Zehner+ unter anders   0.0% (      0 von      309)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Gegner hat, 2.: Heft Zehner+ unter / KI nimmt mit Bock anders 100.0% (     20 von       20)  pro Fall +6.95 ± 2.80  pro Spiel +0.009
+E Trumpf, Gegner hat, 2.: Heft klein unter / KI Bock unter anders 100.0% (      1 von        1)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Gegner hat, 2.: Heft klein unter / KI Zehner+ unter anders 100.0% (    142 von      142)  pro Fall +1.49 ± 1.03  pro Spiel +0.014
+E Trumpf, Gegner hat, 2.: Heft klein unter / KI klein unter anders   6.9% (    312 von     4548)  pro Fall -0.68 ± 0.40  pro Spiel -0.014
+E Trumpf, Gegner hat, 2.: Heft klein unter / KI nimmt mit Bock anders 100.0% (     17 von       17)  pro Fall +2.35 ± 2.84  pro Spiel +0.003
+E Trumpf, Gegner hat, 2.: Heft nimmt mit Bock / KI Bock unter anders 100.0% (     21 von       21)  pro Fall +3.90 ± 3.27  pro Spiel +0.005
+E Trumpf, Gegner hat, 2.: Heft nimmt mit Bock / KI Zehner+ unter anders 100.0% (     51 von       51)  pro Fall +13.88 ± 2.41  pro Spiel +0.047
+E Trumpf, Gegner hat, 2.: Heft nimmt mit Bock / KI klein unter anders 100.0% (    400 von      400)  pro Fall +7.51 ± 0.87  pro Spiel +0.200
+E Trumpf, Gegner hat, 2.: Heft nimmt mit Bock / KI nimmt mit Bock anders   0.0% (      0 von      262)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Gegner hat, 2.: Heft nimmt mittel / KI Zehner+ unter anders 100.0% (     28 von       28)  pro Fall -10.61 ± 3.58  pro Spiel -0.020
+E Trumpf, Gegner hat, 2.: Heft nimmt mittel / KI klein unter anders 100.0% (    908 von      908)  pro Fall +2.45 ± 0.58  pro Spiel +0.148
+E Trumpf, Gegner hat, 2.: Heft nimmt mittel / KI nimmt mit Bock anders 100.0% (     62 von       62)  pro Fall +2.37 ± 1.25  pro Spiel +0.010
+E Trumpf, Gegner hat, 2.: Heft nimmt mittel / KI nimmt mittel anders  21.8% (    483 von     2214)  pro Fall +0.86 ± 0.68  pro Spiel +0.028
+E Trumpf, Gegner hat, 3.: Heft Bock unter / KI Bock unter anders   0.0% (      0 von        4)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Gegner hat, 3.: Heft Zehner+ unter / KI Zehner+ unter anders   0.0% (      0 von       11)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Gegner hat, 3.: Heft klein unter / KI klein unter anders   6.0% (     16 von      265)  pro Fall -2.44 ± 1.87  pro Spiel -0.003
+E Trumpf, Gegner hat, 3.: Heft nimmt mit Bock / KI Zehner+ unter anders 100.0% (      5 von        5)  pro Fall +16.20 ± 6.42  pro Spiel +0.005
+E Trumpf, Gegner hat, 3.: Heft nimmt mit Bock / KI klein unter anders 100.0% (    288 von      288)  pro Fall +5.45 ± 1.13  pro Spiel +0.105
+E Trumpf, Gegner hat, 3.: Heft nimmt mit Bock / KI nimmt mit Bock anders   0.0% (      0 von      583)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Gegner hat, 3.: Heft nimmt mittel / KI klein unter anders 100.0% (    139 von      139)  pro Fall +1.14 ± 1.38  pro Spiel +0.011
+E Trumpf, Gegner hat, 3.: Heft nimmt mittel / KI nimmt mit Bock anders 100.0% (     75 von       75)  pro Fall -1.45 ± 2.30  pro Spiel -0.007
+E Trumpf, Gegner hat, 3.: Heft nimmt mittel / KI nimmt mittel anders  34.2% (    482 von     1411)  pro Fall +4.54 ± 0.79  pro Spiel +0.146
+E Trumpf, Gegner hat, 4.: Heft Bock unter / KI Bock unter anders   0.0% (      0 von       59)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Gegner hat, 4.: Heft Bock unter / KI Zehner+ unter anders 100.0% (     26 von       26)  pro Fall +10.50 ± 3.24  pro Spiel +0.018
+E Trumpf, Gegner hat, 4.: Heft Zehner+ unter / KI Zehner+ unter anders  11.4% (     43 von      376)  pro Fall -1.16 ± 1.43  pro Spiel -0.003
+E Trumpf, Gegner hat, 4.: Heft Zehner+ unter / KI nimmt mit Bock anders 100.0% (      4 von        4)  pro Fall +4.75 ± 3.58  pro Spiel +0.001
+E Trumpf, Gegner hat, 4.: Heft klein unter / KI Bock unter anders 100.0% (      2 von        2)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Gegner hat, 4.: Heft klein unter / KI Zehner+ unter anders 100.0% (    471 von      471)  pro Fall +0.29 ± 0.58  pro Spiel +0.009
+E Trumpf, Gegner hat, 4.: Heft klein unter / KI klein unter anders  10.4% (    534 von     5151)  pro Fall +0.21 ± 0.39  pro Spiel +0.008
+E Trumpf, Gegner hat, 4.: Heft klein unter / KI nimmt mit Bock anders 100.0% (      2 von        2)  pro Fall +2.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Gegner hat, 4.: Heft nimmt mit Bock / KI Bock unter anders 100.0% (     22 von       22)  pro Fall +5.59 ± 1.26  pro Spiel +0.008
+E Trumpf, Gegner hat, 4.: Heft nimmt mit Bock / KI Zehner+ unter anders 100.0% (     35 von       35)  pro Fall +4.91 ± 2.37  pro Spiel +0.011
+E Trumpf, Gegner hat, 4.: Heft nimmt mit Bock / KI klein unter anders 100.0% (    405 von      405)  pro Fall +5.40 ± 0.78  pro Spiel +0.146
+E Trumpf, Gegner hat, 4.: Heft nimmt mit Bock / KI nimmt mit Bock anders   0.0% (      0 von      439)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Gegner hat, 4.: Heft nimmt mittel / KI klein unter anders 100.0% (     41 von       41)  pro Fall -2.76 ± 2.98  pro Spiel -0.008
+E Trumpf, Gegner hat, 4.: Heft nimmt mittel / KI nimmt mit Bock anders 100.0% (     39 von       39)  pro Fall -1.21 ± 1.51  pro Spiel -0.003
+E Trumpf, Gegner hat, 4.: Heft nimmt mittel / KI nimmt mittel anders  19.1% (    220 von     1150)  pro Fall +1.94 ± 1.02  pro Spiel +0.028
+E Trumpf, Partner hat, 3.: Heft Bock unter / KI Bock unter anders   0.0% (      0 von      346)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Partner hat, 3.: Heft Bock unter / KI Zehner+ unter anders 100.0% (     86 von       86)  pro Fall +6.90 ± 1.83  pro Spiel +0.040
+E Trumpf, Partner hat, 3.: Heft Bock unter / KI klein unter anders 100.0% (     28 von       28)  pro Fall +4.68 ± 2.30  pro Spiel +0.009
+E Trumpf, Partner hat, 3.: Heft Zehner+ unter / KI Bock unter anders 100.0% (      1 von        1)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Partner hat, 3.: Heft Zehner+ unter / KI Zehner+ unter anders  11.8% (    208 von     1768)  pro Fall +1.94 ± 0.89  pro Spiel +0.027
+E Trumpf, Partner hat, 3.: Heft Zehner+ unter / KI klein unter anders 100.0% (    143 von      143)  pro Fall +0.62 ± 1.32  pro Spiel +0.006
+E Trumpf, Partner hat, 3.: Heft Zehner+ unter / KI nimmt mit Bock anders 100.0% (      9 von        9)  pro Fall +9.33 ± 7.56  pro Spiel +0.006
+E Trumpf, Partner hat, 3.: Heft Zehner+ unter / KI nimmt mittel anders 100.0% (     42 von       42)  pro Fall +4.21 ± 2.96  pro Spiel +0.012
+E Trumpf, Partner hat, 3.: Heft klein unter / KI Bock unter anders 100.0% (     41 von       41)  pro Fall +2.85 ± 1.50  pro Spiel +0.008
+E Trumpf, Partner hat, 3.: Heft klein unter / KI Zehner+ unter anders 100.0% (    540 von      540)  pro Fall +3.06 ± 0.58  pro Spiel +0.110
+E Trumpf, Partner hat, 3.: Heft klein unter / KI klein unter anders  10.0% (    292 von     2927)  pro Fall +0.64 ± 0.62  pro Spiel +0.012
+E Trumpf, Partner hat, 3.: Heft klein unter / KI nimmt mit Bock anders 100.0% (    296 von      296)  pro Fall +3.90 ± 0.91  pro Spiel +0.077
+E Trumpf, Partner hat, 3.: Heft klein unter / KI nimmt mittel anders 100.0% (    641 von      641)  pro Fall +3.27 ± 0.71  pro Spiel +0.140
+E Trumpf, Partner hat, 3.: Heft nimmt mit Bock / KI Bock unter anders 100.0% (      5 von        5)  pro Fall +5.00 ± 4.47  pro Spiel +0.002
+E Trumpf, Partner hat, 3.: Heft nimmt mit Bock / KI Zehner+ unter anders 100.0% (    161 von      161)  pro Fall +20.14 ± 1.33  pro Spiel +0.216
+E Trumpf, Partner hat, 3.: Heft nimmt mit Bock / KI klein unter anders 100.0% (    433 von      433)  pro Fall +14.19 ± 0.90  pro Spiel +0.410
+E Trumpf, Partner hat, 3.: Heft nimmt mit Bock / KI nimmt mit Bock anders   0.0% (      0 von       53)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Partner hat, 3.: Heft nimmt mittel / KI nimmt mit Bock anders 100.0% (    207 von      207)  pro Fall +5.64 ± 0.94  pro Spiel +0.078
+E Trumpf, Partner hat, 3.: Heft nimmt mittel / KI nimmt mittel anders  50.9% (    486 von      955)  pro Fall +3.19 ± 0.75  pro Spiel +0.103
+E Trumpf, Partner hat, 4.: Heft Bock unter / KI Bock unter anders   0.0% (      0 von        6)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Partner hat, 4.: Heft Bock unter / KI Zehner+ unter anders 100.0% (      2 von        2)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Partner hat, 4.: Heft Bock unter / KI klein unter anders 100.0% (      6 von        6)  pro Fall +1.00 ± 2.21  pro Spiel +0.000
+E Trumpf, Partner hat, 4.: Heft Zehner+ unter / KI Zehner+ unter anders   8.9% (     11 von      124)  pro Fall +5.64 ± 2.96  pro Spiel +0.004
+E Trumpf, Partner hat, 4.: Heft Zehner+ unter / KI klein unter anders 100.0% (     20 von       20)  pro Fall +1.10 ± 4.33  pro Spiel +0.001
+E Trumpf, Partner hat, 4.: Heft klein unter / KI Bock unter anders 100.0% (      2 von        2)  pro Fall +0.00 ± 0.00  pro Spiel +0.000
+E Trumpf, Partner hat, 4.: Heft klein unter / KI Zehner+ unter anders 100.0% (     80 von       80)  pro Fall +1.35 ± 1.26  pro Spiel +0.007
+E Trumpf, Partner hat, 4.: Heft klein unter / KI klein unter anders  19.5% (     51 von      262)  pro Fall +2.63 ± 1.89  pro Spiel +0.009
+E Trumpf, Partner hat, 4.: Heft klein unter / KI nimmt mit Bock anders 100.0% (      9 von        9)  pro Fall +12.56 ± 7.22  pro Spiel +0.008
+E Trumpf, Partner hat, 4.: Heft klein unter / KI nimmt mittel anders 100.0% (    115 von      115)  pro Fall +3.04 ± 1.65  pro Spiel +0.023
+E Trumpf, Partner hat, 4.: Heft nimmt mit Bock / KI Bock unter anders 100.0% (     14 von       14)  pro Fall +19.79 ± 3.78  pro Spiel +0.018
+E Trumpf, Partner hat, 4.: Heft nimmt mit Bock / KI Zehner+ unter anders 100.0% (     31 von       31)  pro Fall +16.71 ± 3.54  pro Spiel +0.035
+E Trumpf, Partner hat, 4.: Heft nimmt mit Bock / KI klein unter anders 100.0% (     28 von       28)  pro Fall +18.46 ± 3.39  pro Spiel +0.034
+E Trumpf, Partner hat, 4.: Heft nimmt mittel / KI nimmt mit Bock anders 100.0% (      1 von        1)  pro Fall -4.00 ± 0.00  pro Spiel -0.000
+E Trumpf, Partner hat, 4.: Heft nimmt mittel / KI nimmt mittel anders  44.1% (     78 von      177)  pro Fall -1.27 ± 1.83  pro Spiel -0.007

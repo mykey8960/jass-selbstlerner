@@ -1,6 +1,6 @@
 # Inhalte der Seite. Zahlen kommen wo moeglich direkt aus messwerte/, damit nichts abgeschrieben werden muss.
 import re
-def n1(v,s=1):return f'{v:.{s}f}'.replace('.',',')
+def n1(v,s=1):return f'{v:.{s}f}'.replace('.',',').replace('-','−')
 def paar(d,se):return f'<b>{n1(78.5+d/2)} zu {n1(78.5-d/2)}</b><small>± {n1(se/2,2 if se<.2 else 1)}</small>'
 def ar(f,a,b=None):
     for l in open('messwerte/'+f):

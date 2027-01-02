@@ -1,0 +1,2 @@
++0.07 ± 0.04  (N=60000 Verteilungen x2, 18s)  A=g5_denk2  B=laeufe/staende/g1_0082.bin
++0.10 ± 0.03  (N=100000 Verteilungen x2, 22s)  A=g5_denk3  B=laeufe/staende/g1_0082.bin
